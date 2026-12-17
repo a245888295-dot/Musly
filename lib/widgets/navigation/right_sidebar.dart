@@ -106,7 +106,7 @@ class RightSidebar extends StatelessWidget {
                       const Padding(
                         padding: EdgeInsets.fromLTRB(8, 4, 8, 8),
                         child: Text(
-                          'NOW PLAYING',
+                          '正在播放',
                           style: TextStyle(
                             fontSize: 11,
                             fontWeight: FontWeight.w700,
@@ -151,7 +151,7 @@ class RightSidebar extends StatelessWidget {
                                   ),
                                   const SizedBox(height: 2),
                                   Text(
-                                    currentSong.artist ?? 'Unknown Artist',
+                                    currentSong.artist ?? '未知艺术家',
                                     style: const TextStyle(
                                       fontSize: 11,
                                       color: Color(0xFFB3B3B3),
@@ -170,7 +170,7 @@ class RightSidebar extends StatelessWidget {
                       Padding(
                         padding: const EdgeInsets.fromLTRB(8, 8, 8, 8),
                         child: Text(
-                          'NEXT UP · $upcomingCount songs',
+                          '接下来 · $upcomingCount 首歌曲',
                           style: const TextStyle(
                             fontSize: 11,
                             fontWeight: FontWeight.w700,
@@ -262,7 +262,7 @@ class _UpcomingSongTileState extends State<_UpcomingSongTile> {
                   ),
                   const SizedBox(height: 2),
                   Text(
-                    widget.song.artist ?? 'Unknown Artist',
+                    widget.song.artist ?? '未知艺术家',
                     style: const TextStyle(
                       fontSize: 11,
                       color: Color(0xFFB3B3B3),
@@ -281,7 +281,7 @@ class _UpcomingSongTileState extends State<_UpcomingSongTile> {
                   color: Color(0xFF9CA3AF),
                 ),
                 onPressed: widget.onPlay,
-                tooltip: 'Play',
+                tooltip: '播放',
                 constraints: const BoxConstraints(),
                 padding: const EdgeInsets.all(4),
                 hoverColor: Colors.white.withValues(alpha: 0.1),
@@ -338,13 +338,13 @@ class _DesktopGenerateMoreSongsButton extends StatelessWidget {
                           UiFeedback.showSuccess(
                             context,
                             l10n?.similarSongsAdded(added) ??
-                                'Added $added similar songs to queue',
+                                '已将 $added 首相似歌曲添加到队列',
                           );
                         } else {
                           UiFeedback.showInfo(
                             context,
                             l10n?.noSimilarSongsFound ??
-                                'No similar songs found',
+                                '未找到相似歌曲',
                           );
                         }
                       }

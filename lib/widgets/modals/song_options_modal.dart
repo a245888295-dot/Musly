@@ -193,7 +193,7 @@ class SongOptionsModal extends StatefulWidget {
                                     const SizedBox(width: 8),
                                     Expanded(
                                       child: Text(
-                                        'Added "${song.title}" to ${playlist.name}',
+                                        '已将“${song.title}”添加到 ${playlist.name}',
                                       ),
                                     ),
                                   ],
@@ -339,8 +339,8 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                           ? CupertinoIcons.heart_fill
                           : CupertinoIcons.heart,
                       title: _isStarred
-                          ? 'Remove from Liked Songs'
-                          : 'Add to Liked Songs',
+                          ? '从喜欢的歌曲中移除'
+                          : '添加到喜欢的歌曲',
                       iconColor: _isStarred
                           ? Theme.of(context).colorScheme.primary
                           : null,
@@ -353,7 +353,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                     ),
                     _OptionTile(
                       icon: Icons.play_arrow_rounded,
-                      title: 'Play Next',
+                      title: '下一首播放',
                       onTap: () {
                         playerProvider.addToQueueNext(widget.song);
                         Navigator.pop(context);
@@ -361,7 +361,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                     ),
                     _OptionTile(
                       icon: Icons.queue_music_rounded,
-                      title: 'Add to Queue',
+                      title: '添加到播放队列',
                       onTap: () {
                         playerProvider.addToQueue(widget.song);
                         Navigator.pop(context);
@@ -451,7 +451,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                     ),
                     _OptionTile(
                       icon: Icons.album_rounded,
-                      title: 'Go to Album',
+                      title: '前往专辑',
                       onTap: () {
                         Navigator.pop(context);
                         if (widget.song.albumId != null) {
@@ -464,7 +464,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                     ),
                     _OptionTile(
                       icon: Icons.person_rounded,
-                      title: 'Go to Artist',
+                      title: '前往艺术家',
                       onTap: () {
                         final nav = Navigator.of(context);
                         nav.pop();
@@ -490,7 +490,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
                     if (LidarrService().isEnabled)
                       _OptionTile(
                         icon: Icons.cloud_download_rounded,
-                        title: l10n?.sendToLidarr ?? 'Search on Lidarr',
+                        title: l10n?.sendToLidarr ?? '在 Lidarr 搜索',
                         subtitle: widget.song.album != null
                             ? '${widget.song.album} • ${widget.song.artist ?? ""}'
                             : (widget.song.artist ?? ''),
@@ -589,7 +589,7 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
 
     return _OptionTile(
       icon: Icons.download_rounded,
-      title: 'Download',
+      title: '下载',
       onTap: () => _downloadSong(context),
     );
   }
@@ -663,8 +663,8 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
     return _OptionTile(
       icon: Icons.star_rounded,
       title: rating > 0
-          ? 'Rate Song ($rating ${rating == 1 ? "star" : "stars"})'
-          : 'Rate Song',
+          ? '评价歌曲（$rating ${rating == 1 ? "星" : "星"}）'
+          : '评价歌曲',
       iconColor: rating > 0 ? Colors.amber : null,
       onTap: () => _showRatingDialog(context),
     );
@@ -746,8 +746,8 @@ class _SongOptionsModalState extends State<SongOptionsModal> {
           SnackBar(
             content: Text(
               rating > 0
-                  ? 'Rated $rating ${rating == 1 ? "star" : "stars"}'
-                  : 'Rating removed',
+                  ? '已评 $rating ${rating == 1 ? "星" : "星"}'
+                  : '评分已移除',
             ),
             duration: const Duration(seconds: 2),
           ),

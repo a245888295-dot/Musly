@@ -162,14 +162,14 @@ class _HomeScreenState extends State<HomeScreen> {
                     physics: const BouncingScrollPhysics(),
                     child: Row(
                       children: [
-                        _buildCategoryChip('All', 'All', isDark),
+                        _buildCategoryChip('All', '全部', isDark),
                         const SizedBox(width: 8),
-                        _buildCategoryChip('Music', 'Music', isDark),
+                        _buildCategoryChip('Music', '音乐', isDark),
                         const SizedBox(width: 8),
                         _buildCategoryChip(
-                            'MadeForYou', 'Made For You', isDark),
+                            'MadeForYou', '为你制作', isDark),
                         const SizedBox(width: 8),
-                        _buildCategoryChip('Playlists', 'Playlists', isDark),
+                        _buildCategoryChip('Playlists', '歌单', isDark),
                       ],
                     ),
                   ),
@@ -309,7 +309,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 _selectedCategory == 'Music') &&
                             recentAlbums.isNotEmpty) ...[
                           HorizontalScrollSection(
-                            title: 'Jump back in',
+                            title: '继续聆听',
                             padding: EdgeInsets.symmetric(horizontal: hPad),
                             cardSize: isDesktop ? 180 : 155,
                             children: recentAlbums.take(12).map((album) {
@@ -332,7 +332,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             personalizedFeed.isNotEmpty) ...[
                           _buildMixSection(
                             context: context,
-                            title: 'Made For You',
+                            title: '为你制作',
                             icon: Icons.auto_awesome,
                             songs: personalizedFeed,
                             isDesktop: isDesktop,
@@ -345,7 +345,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             listenAgain.isNotEmpty) ...[
                           _buildMixSection(
                             context: context,
-                            title: 'Listen Again',
+                            title: '再次聆听',
                             icon: Icons.history_rounded,
                             songs: listenAgain,
                             isDesktop: isDesktop,
@@ -358,7 +358,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             topHits.isNotEmpty) ...[
                           _buildMixSection(
                             context: context,
-                            title: 'Your Top Hits',
+                            title: '你的热门金曲',
                             icon: Icons.favorite_rounded,
                             songs: topHits,
                             isDesktop: isDesktop,
@@ -370,14 +370,14 @@ class _HomeScreenState extends State<HomeScreen> {
                                 _selectedCategory == 'Playlists') &&
                             playlists.isNotEmpty) ...[
                           HorizontalScrollSection(
-                            title: 'Your Playlists',
+                            title: '你的歌单',
                             padding: EdgeInsets.symmetric(horizontal: hPad),
                             cardSize: isDesktop ? 180 : 155,
                             children: playlists.take(12).map((playlist) {
                               final cardSize = isDesktop ? 180.0 : 155.0;
                               return MediaCard(
                                 title: playlist.name,
-                                subtitle: 'Playlist • Musly',
+                                subtitle: '歌单 • Musly',
                                 coverArt: playlist.coverArt,
                                 artwork: PlaylistArtwork(
                                   playlist: playlist,
@@ -410,7 +410,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 _selectedCategory == 'Music') &&
                             artists.isNotEmpty) ...[
                           HorizontalScrollSection(
-                            title: 'Artists You Love',
+                            title: '你喜爱的艺术家',
                             padding: EdgeInsets.symmetric(horizontal: hPad),
                             cardSize: isDesktop ? 160 : 140,
                             children: artists.take(10).map((artist) {
@@ -421,7 +421,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       : null);
                               return MediaCard(
                                 title: artist.name,
-                                subtitle: 'Artist',
+                                subtitle: '艺术家',
                                 coverArt: coverArt,
                                 isRound: true,
                                 size: isDesktop ? 160 : 140,
@@ -502,7 +502,7 @@ class _HomeScreenState extends State<HomeScreen> {
               SizedBox(
                 width: cardWidth,
                 child: QuickAccessTile(
-                  title: 'Liked Songs',
+                  title: '喜欢的歌曲',
                   customArtwork: Container(
                     decoration: const BoxDecoration(
                       gradient: LinearGradient(
@@ -785,7 +785,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                       Text(
                         AppLocalizations.of(context)?.yourYearInReviewIsReady ??
-                            'Your Year in Review is ready!',
+                            '你的年度回顾已就绪！',
                         style: const TextStyle(
                           color: Colors.white,
                           fontSize: 16,

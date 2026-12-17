@@ -22,6 +22,12 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>zh-Hans</string>
+		<string>zh</string>
+		<string>en</string>
+	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
@@ -48,7 +54,7 @@
 
 	<!-- Google Cast Support -->
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Musly uses the local network to discover and connect to Google Cast devices.</string>
+	<string>Musly 使用本地网络来发现并连接 Google Cast 设备。</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_googlecast._tcp</string>
@@ -99,9 +105,9 @@
 	
 	<!-- Bluetooth Permissions (iOS 13+) -->
 	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>Musly uses Bluetooth to send song information and album artwork to your connected audio devices (car stereo, headphones, speakers).</string>
+	<string>Musly 使用蓝牙向已连接的音频设备（车载音响、耳机、音箱）发送歌曲信息和专辑封面。</string>
 	<key>NSBluetoothPeripheralUsageDescription</key>
-	<string>Musly uses Bluetooth to connect to audio devices and display current playing music information.</string>
+	<string>Musly 使用蓝牙连接音频设备并显示当前播放的音乐信息。</string>
 	
 	<!-- Network Usage -->
 	<key>NSAppTransportSecurity</key>
@@ -112,17 +118,17 @@
 
 	<!-- Media Library / Music -->
 	<key>NSAppleMusicUsageDescription</key>
-	<string>Musly needs access to your music library to browse and play your songs.</string>
+	<string>Musly 需要访问你的音乐资料库以浏览和播放歌曲。</string>
 
 	<!-- Photo Library (album artwork import) -->
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Musly needs access to your photo library to set custom album artwork.</string>
+	<string>Musly 需要访问你的照片库以设置自定义专辑封面。</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Musly needs permission to save album artwork to your photo library.</string>
+	<string>Musly 需要获取权限以将专辑封面保存到你的照片库。</string>
 
 	<!-- File access via Files app / iCloud Drive -->
 	<key>NSDocumentsFolderUsageDescription</key>
-	<string>Musly needs access to your files to import local music tracks.</string>
+	<string>Musly 需要访问你的文件以导入本地音乐曲目。</string>
 	<key>UIFileSharingEnabled</key>
 	<true/>
 	<key>LSSupportsOpeningDocumentsInPlace</key>
@@ -130,7 +136,7 @@
 
 	<!-- Microphone (required by some audio APIs) -->
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Musly requires microphone access for certain audio features.</string>
+	<string>Musly 需要麦克风权限用于某些音频功能。</string>
 	
 </dict>
 </plist>

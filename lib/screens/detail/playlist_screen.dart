@@ -559,7 +559,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '${_playlist!.songs?.length ?? 0} songs • ${_playlist!.formattedDuration}',
+                    '${_playlist!.songs?.length ?? 0} 首歌曲 • ${_playlist!.formattedDuration}',
                     style: theme.textTheme.bodySmall,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -710,8 +710,8 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
                 IconButton(
                   tooltip:
                       _selectedIndices.length == (_playlist?.songs?.length ?? 0)
-                          ? 'Deselect all'
-                          : 'Select all',
+                          ? '取消全选'
+                          : '全选',
                   icon: Icon(
                     _selectedIndices.length == (_playlist?.songs?.length ?? 0)
                         ? CupertinoIcons.checkmark_square
@@ -888,7 +888,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
                 child: Padding(
                   padding: const EdgeInsets.only(top: 40),
                   child: Text(
-                    'No songs in this playlist',
+                    '此歌单中没有歌曲',
                     style: theme.textTheme.bodyMedium?.copyWith(
                       color: AppTheme.lightSecondaryText,
                     ),

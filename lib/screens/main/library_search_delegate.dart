@@ -12,7 +12,7 @@ class LibrarySearchDelegate extends SearchDelegate<String> {
 
   LibrarySearchDelegate({required this.libraryProvider, required this.isDark})
       : super(
-          searchFieldLabel: 'Search in Library...',
+          searchFieldLabel: '在音乐库中搜索...',
           searchFieldStyle: TextStyle(
             color: isDark ? Colors.white : Colors.black,
           ),
@@ -68,7 +68,7 @@ class LibrarySearchDelegate extends SearchDelegate<String> {
             ),
             const SizedBox(height: 16),
             Text(
-              'Search your library',
+              '搜索你的音乐库',
               style: TextStyle(
                 color: isDark ? Colors.white54 : Colors.black45,
                 fontSize: 16,
@@ -100,7 +100,7 @@ class LibrarySearchDelegate extends SearchDelegate<String> {
             ),
             const SizedBox(height: 16),
             Text(
-              'No playlists found',
+              '未找到歌单',
               style: TextStyle(
                 color: isDark ? Colors.white54 : Colors.black45,
                 fontSize: 16,
@@ -116,7 +116,7 @@ class LibrarySearchDelegate extends SearchDelegate<String> {
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
           child: Text(
-            'Playlists',
+            '歌单',
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,

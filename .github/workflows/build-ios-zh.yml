@@ -1,0 +1,55 @@
+name: Build iOS (Chinese Localized)
+
+on:
+  workflow_dispatch:
+
+env:
+  FLUTTER_VERSION: '3.47.7'
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: 'stable'
+
+      - name: Setup Dart SDK
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 'stable'
+
+      - name: Disable Swift Package Manager (maintain iOS 15 support)
+        run: flutter config --no-enable-swift-package-manager
+
+      - name: Install dependencies
+        run: |
+          flutter pub get
+          cd ios && pod install && cd ..
+
+      - name: Build iOS (no codesign)
+        run: flutter build ios --release --no-codesign
+
+      - name: Create IPA
+        run: |
+          APP_DIR=$(find build/ios -type d -name "Runner.app" | head -1)
+          if [ -z "$APP_DIR" ]; then
+            echo "::error::Runner.app not found"
+            exit 1
+          fi
+          mkdir -p Payload
+          cp -r "$APP_DIR" Payload/
+          zip -r musly-zh-ios.ipa Payload
+          rm -rf Payload
+          ls -lh musly-zh-ios.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: musly-zh-ios
+          path: musly-zh-ios.ipa
+          if-no-files-found: error

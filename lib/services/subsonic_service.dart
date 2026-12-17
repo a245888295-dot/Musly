@@ -299,7 +299,7 @@ class SubsonicService {
   bool get isConfigured => _config != null && _config!.isValid;
 
   Map<String, String> _getAuthParams() {
-    if (_config == null) throw Exception('Server not configured');
+    if (_config == null) throw Exception('未配置服务器');
 
     final params = <String, String>{
       'u': _config!.username,
@@ -348,7 +348,7 @@ class SubsonicService {
   }
 
   String _buildUrl(String endpoint, [Map<String, String>? extraParams]) {
-    if (_config == null) throw Exception('Server not configured');
+    if (_config == null) throw Exception('未配置服务器');
 
     final params = _getAuthParams();
     if (extraParams != null) {
@@ -385,12 +385,12 @@ class SubsonicService {
 
       final subsonicResponse = data['subsonic-response'];
       if (subsonicResponse == null) {
-        throw Exception('Invalid response format');
+        throw Exception('响应格式无效');
       }
 
       if (subsonicResponse['status'] != 'ok') {
         final error = subsonicResponse['error'];
-        throw Exception(error?['message'] ?? 'Unknown error');
+        throw Exception(error?['message'] ?? '未知错误');
       }
 
       return subsonicResponse;
@@ -399,32 +399,32 @@ class SubsonicService {
         case DioExceptionType.connectionTimeout:
         case DioExceptionType.sendTimeout:
         case DioExceptionType.receiveTimeout:
-          throw Exception('Connection timed out. Check your server URL.');
+          throw Exception('连接超时，请检查服务器地址。');
         case DioExceptionType.connectionError:
           final cause = e.error?.toString() ?? '';
           if (cause.contains('HandshakeException') ||
               cause.contains('CERTIFICATE_VERIFY_FAILED') ||
               cause.contains('SSL')) {
             throw Exception(
-                'SSL certificate error. Enable "Allow Self-Signed Certificates" for custom CA servers.');
+                'SSL 证书错误。请为自定义 CA 服务器启用“允许自签名证书”。');
           }
           throw Exception(
-              'Cannot connect to server. Check the URL and your internet connection.');
+              '无法连接到服务器，请检查地址和网络连接。');
         case DioExceptionType.badResponse:
           final status = e.response?.statusCode;
           if (status == 401 || status == 403) {
-            throw Exception('Invalid username or password.');
+            throw Exception('用户名或密码错误。');
           }
           if (status == 404) {
-            throw Exception('Server not found. Check your URL path.');
+            throw Exception('未找到服务器，请检查 URL 路径。');
           }
           if (status != null && status >= 500) {
             throw Exception(
-                'Server error ($status). The server failed to process the request.');
+                '服务器错误 ($status)，服务器无法处理请求。');
           }
-          throw Exception('Request failed (HTTP $status).');
+          throw Exception('请求失败 (HTTP $status)。');
         default:
-          throw Exception('Network error. Check your connection.');
+          throw Exception('网络错误，请检查网络连接。');
       }
     }
   }
@@ -777,12 +777,12 @@ class SubsonicService {
       final decoded = data is String ? json.decode(data) : data;
       final subsonicResponse = decoded['subsonic-response'];
       if (subsonicResponse == null) {
-        throw Exception('Invalid response format');
+        throw Exception('响应格式无效');
       }
 
       if (subsonicResponse['status'] != 'ok') {
         final error = subsonicResponse['error'];
-        throw Exception(error?['message'] ?? 'Unknown error');
+        throw Exception(error?['message'] ?? '未知错误');
       }
     } on DioException catch (e) {
       throw Exception('Network error: ${e.message}');
@@ -833,12 +833,12 @@ class SubsonicService {
       final decoded = data is String ? json.decode(data) : data;
       final subsonicResponse = decoded['subsonic-response'];
       if (subsonicResponse == null) {
-        throw Exception('Invalid response format');
+        throw Exception('响应格式无效');
       }
 
       if (subsonicResponse['status'] != 'ok') {
         final error = subsonicResponse['error'];
-        throw Exception(error?['message'] ?? 'Unknown error');
+        throw Exception(error?['message'] ?? '未知错误');
       }
 
       debugPrint('updatePlaylist successful');
@@ -846,9 +846,9 @@ class SubsonicService {
       final status = e.response?.statusCode;
       if (status != null && status >= 500) {
         throw Exception(
-            'Server error ($status). The server failed to process the request.');
+            '服务器错误 ($status)，服务器无法处理请求。');
       }
-      throw Exception('Network error. Check your connection.');
+      throw Exception('网络错误，请检查网络连接。');
     }
   }
 
@@ -1217,9 +1217,9 @@ class SubsonicService {
       final status = e.response?.statusCode;
       if (status != null && status >= 500) {
         throw Exception(
-            'Server error ($status). The server failed to process the request.');
+            '服务器错误 ($status)，服务器无法处理请求。');
       }
-      throw Exception('Network error. Check your connection.');
+      throw Exception('网络错误，请检查网络连接。');
     }
   }
 

@@ -381,7 +381,7 @@ class _DesktopLyricsPanelState extends State<DesktopLyricsPanel> {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            currentSong.artist ?? 'Unknown Artist',
+                            currentSong.artist ?? '未知艺术家',
                             style: TextStyle(
                               fontSize: 11,
                               color: Colors.white.withValues(alpha: 0.45),
@@ -402,7 +402,7 @@ class _DesktopLyricsPanelState extends State<DesktopLyricsPanel> {
                           borderRadius: BorderRadius.circular(4),
                         ),
                         child: const Text(
-                          'SYNC',
+                          '同步',
                           style: TextStyle(
                             fontSize: 10,
                             fontWeight: FontWeight.w800,
@@ -549,7 +549,7 @@ class _DesktopLyricsPanelState extends State<DesktopLyricsPanel> {
 
     return Center(
       child: Text(
-        'No lyrics available',
+        '暂无歌词',
         style: TextStyle(
           fontSize: 16,
           fontWeight: FontWeight.bold,

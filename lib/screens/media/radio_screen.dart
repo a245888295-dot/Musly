@@ -113,7 +113,7 @@ class _RadioScreenState extends State<RadioScreen> {
                 ListTile(
                   leading: const Icon(CupertinoIcons.globe),
                   title: Text(
-                    'Homepage',
+                    '主页',
                     style:
                         TextStyle(color: isDark ? Colors.white : Colors.black),
                   ),
@@ -353,7 +353,7 @@ class _RadioStationTile extends StatelessWidget {
                       ),
                       const SizedBox(width: 4),
                       Text(
-                        'LIVE',
+                        '直播',
                         style: TextStyle(
                           color: Theme.of(context).colorScheme.primary,
                           fontSize: 12,

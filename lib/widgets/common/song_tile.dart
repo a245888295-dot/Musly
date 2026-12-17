@@ -106,7 +106,7 @@ class SongTile extends StatelessWidget {
                       const SizedBox(width: 10),
                       Expanded(
                         child: Text(
-                          '"${song.title}" added to queue',
+                          '“${song.title}”已添加到队列',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),

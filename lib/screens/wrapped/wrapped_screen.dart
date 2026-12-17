@@ -305,8 +305,8 @@ class _WrappedScreenState extends State<WrappedScreen>
   String _getSuperfanBadge(AppLocalizations? l10n, int topArtistPlays) {
     if (l10n == null) {
       return topArtistPlays >= 30
-          ? 'Top 0.1% Superfan'
-          : (topArtistPlays >= 15 ? 'Top 1% Fan' : 'Top 5% Fan');
+          ? '前 0.1% 超级粉丝'
+          : (topArtistPlays >= 15 ? '前 1% 粉丝' : '前 5% 粉丝');
     }
     return topArtistPlays >= 30
         ? l10n.superfanBadge01
@@ -315,11 +315,11 @@ class _WrappedScreenState extends State<WrappedScreen>
 
   String _getPercentileText(AppLocalizations? l10n, int minutes) {
     if (l10n == null) {
-      if (minutes >= 15000) return 'Top 0.5% Global Listener';
-      if (minutes >= 8000) return 'Top 1% Global Listener';
-      if (minutes >= 4000) return 'Top 5% Global Listener';
-      if (minutes >= 1500) return 'Top 10% Global Listener';
-      return 'Top Music Aficionado';
+      if (minutes >= 15000) return '全球前 0.5% 听众';
+      if (minutes >= 8000) return '全球前 1% 听众';
+      if (minutes >= 4000) return '全球前 5% 听众';
+      if (minutes >= 1500) return '全球前 10% 听众';
+      return '资深音乐爱好者';
     }
     if (minutes >= 15000) return l10n.percentileTop05;
     if (minutes >= 8000) return l10n.percentileTop1;
@@ -424,7 +424,7 @@ class _WrappedScreenState extends State<WrappedScreen>
               const SizedBox(height: 8),
               Text(
                 l10n?.synthesizingUniverse ??
-                    'Synthesizing your listening universe',
+                    '正在合成你的聆听宇宙',
                 style: TextStyle(
                     color: Colors.white.withValues(alpha: 0.65), fontSize: 13),
               ),
@@ -504,7 +504,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                                 color: Colors.white70, size: 12),
                             SizedBox(width: 6),
                             Text(
-                              'PAUSED',
+                              '暂停',
                               style: TextStyle(
                                 color: Colors.white70,
                                 fontSize: 11,
@@ -590,7 +590,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                 },
                 icon: const Icon(CupertinoIcons.sparkles, size: 18),
                 label: Text(
-                    l10n?.muslyPlaybackDev ?? 'Playback Preview (Test Mode)'),
+                    l10n?.muslyPlaybackDev ?? '播放回顾预览（测试模式）'),
                 style: FilledButton.styleFrom(
                   backgroundColor: const Color(0xFFFA243C),
                   foregroundColor: Colors.white,
@@ -762,7 +762,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                             color: Color(0xFFFA243C), size: 12),
                         const SizedBox(width: 6),
                         Text(
-                          'PLAYBACK ${_data!.year}',
+                          '播放回顾 ${_data!.year}',
                           style: const TextStyle(
                             fontSize: 11,
                             fontWeight: FontWeight.w900,
@@ -849,7 +849,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                 const SizedBox(height: 36),
                 Text(
                   l10n?.readyToDiscoverTopSong ??
-                      'Ready to discover\nyour #1 song?',
+                      '准备好揭晓\n你的年度第一首歌了吗？',
                   style: const TextStyle(
                     fontSize: 34,
                     fontWeight: FontWeight.w900,
@@ -987,7 +987,7 @@ class _WrappedScreenState extends State<WrappedScreen>
           padding: const EdgeInsets.symmetric(horizontal: 16),
           child: Text(
             l10n?.yourYearInSoundSubtitle ??
-                'You explored sonic depths, relived moments, and built memories through music.',
+                '你探索了声音的深度，重温了难忘时刻，用音乐编织了回忆。',
             style: TextStyle(
               fontSize: 15,
               color: Colors.white.withValues(alpha: 0.75),
@@ -1558,7 +1558,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                           borderRadius: BorderRadius.circular(6),
                         ),
                         child: const Text(
-                          '#1 ARTIST',
+                          '年度第一艺术家',
                           style: TextStyle(
                               fontSize: 10,
                               fontWeight: FontWeight.w900,

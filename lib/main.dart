@@ -683,7 +683,7 @@ class _AuthenticatingScreenState extends State<_AuthenticatingScreen> {
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 32.0),
                 child: Text(
-                  'La connessione ci sta mettendo un po\'...',
+                  '连接时间有点久...',
                   style: theme.textTheme.bodyMedium?.copyWith(
                     color: Colors.grey,
                   ),
@@ -697,7 +697,7 @@ class _AuthenticatingScreenState extends State<_AuthenticatingScreen> {
                   icon: const Icon(Icons.offline_pin_rounded),
                   label: Text(
                     AppLocalizations.of(context)?.offlineModeQuestion ??
-                        'Offline mode?',
+                        '离线模式？',
                   ),
                 ),
               ],

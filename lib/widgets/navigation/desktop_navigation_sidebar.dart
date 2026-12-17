@@ -90,12 +90,12 @@ class _DesktopNavigationSidebarState extends State<DesktopNavigationSidebar> {
         final isDark = Theme.of(ctx).brightness == Brightness.dark;
         return AlertDialog(
           backgroundColor: isDark ? const Color(0xFF282828) : Colors.white,
-          title: Text('Disconnect',
+          title: Text('断开连接',
               style: TextStyle(
                   color: isDark ? Colors.white : Colors.black87,
                   fontWeight: FontWeight.bold)),
           content: Text(
-            'Are you sure you want to disconnect from this server?',
+            '确定要断开与此服务器的连接吗？',
             style: TextStyle(
                 color: isDark ? const Color(0xFFB3B3B3) : const Color(0xFF636366)),
           ),
@@ -114,7 +114,7 @@ class _DesktopNavigationSidebarState extends State<DesktopNavigationSidebar> {
                 foregroundColor: Colors.white,
               ),
               onPressed: () => Navigator.pop(ctx, true),
-              child: const Text('Disconnect'),
+              child: const Text('断开连接'),
             ),
           ],
         );
@@ -433,7 +433,7 @@ class _LibrarySection extends StatelessWidget {
                 children: [
                   Expanded(
                     child: Text(
-                      'YOUR LIBRARY',
+                      '你的音乐库',
                       style: TextStyle(
                         color: Theme.of(context).brightness == Brightness.dark
                             ? const Color(0xFF9CA3AF)
@@ -445,7 +445,7 @@ class _LibrarySection extends StatelessWidget {
                     ),
                   ),
                   Tooltip(
-                    message: 'Import playlist',
+                    message: '导入歌单',
                     child: InkWell(
                       onTap: () => ImportPlaylistDialog.show(context),
                       borderRadius: BorderRadius.circular(50),
@@ -464,7 +464,7 @@ class _LibrarySection extends StatelessWidget {
                   ),
                   const SizedBox(width: 4),
                   Tooltip(
-                    message: 'Create playlist',
+                    message: '创建歌单',
                     child: InkWell(
                       onTap: () => _showCreatePlaylist(context),
                       borderRadius: BorderRadius.circular(50),
@@ -487,7 +487,7 @@ class _LibrarySection extends StatelessWidget {
           _NavItem(
             icon: Icons.queue_music_rounded,
             activeIcon: Icons.queue_music_rounded,
-            label: 'Playlists',
+            label: '歌单',
             isSelected: false,
             isCollapsed: isCollapsed,
             onTap: onPlaylistsTap,
@@ -495,7 +495,7 @@ class _LibrarySection extends StatelessWidget {
           _NavItem(
             icon: Icons.favorite_rounded,
             activeIcon: Icons.favorite_rounded,
-            label: 'Liked Songs',
+            label: '喜欢的歌曲',
             isSelected: false,
             isCollapsed: isCollapsed,
             onTap: onFavoritesTap,
@@ -699,7 +699,7 @@ class _PlaylistTileState extends State<_PlaylistTile> {
                     ),
                     if (widget.playlist.songCount != null)
                       Text(
-                        '${widget.playlist.songCount} songs',
+                        '${widget.playlist.songCount} 首歌曲',
                         style: TextStyle(
                           color: Theme.of(context).brightness == Brightness.dark
                               ? const Color(0xFF9CA3AF)
@@ -758,7 +758,7 @@ class _DisconnectButtonState extends State<_DisconnectButton> {
       onEnter: (_) => setState(() => _isHovered = true),
       onExit: (_) => setState(() => _isHovered = false),
       child: Tooltip(
-        message: widget.isCollapsed ? 'Disconnect' : '',
+        message: widget.isCollapsed ? '断开连接' : '',
         child: InkWell(
           onTap: widget.onTap,
           borderRadius: BorderRadius.circular(8),
@@ -785,7 +785,7 @@ class _DisconnectButtonState extends State<_DisconnectButton> {
                       ),
                       const SizedBox(width: 12),
                       Text(
-                        'Disconnect',
+                        '断开连接',
                         style: TextStyle(
                           color: _isHovered ? hoverColor : defaultColor,
                           fontSize: 14,

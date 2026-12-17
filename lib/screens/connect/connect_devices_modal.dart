@@ -145,7 +145,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Connect to a Device',
+                          '连接设备',
                           style: TextStyle(
                             fontSize: widget.isDesktopDialog ? 17 : 19,
                             fontWeight: FontWeight.w700,
@@ -154,7 +154,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          'Select where audio should play',
+                          '选择音频播放的设备',
                           style: TextStyle(
                             fontSize: 12,
                             color: isDark ? Colors.white54 : Colors.black45,
@@ -194,7 +194,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                             return Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                _buildSectionLabel('SPEAKERS & TVS'),
+                                _buildSectionLabel('音箱与电视'),
                                 const SizedBox(height: 6),
                                 ...castDevices.map((cd) => _buildCastRow(
                                     context, cd, castService, isDark)),
@@ -234,12 +234,12 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
 
   Widget _buildCurrentDeviceTile(PlayerProvider player, bool isDark) {
     final deviceName = Platform.isWindows
-        ? 'Windows PC'
+        ? 'Windows 电脑'
         : (Platform.isMacOS
             ? 'Mac'
             : (Platform.isLinux
-                ? 'Linux PC'
-                : (Platform.isIOS ? 'iPhone' : 'This Device')));
+                ? 'Linux 电脑'
+                : (Platform.isIOS ? 'iPhone' : '此设备')));
     final primaryColor = Theme.of(context).colorScheme.primary;
 
     return Container(
@@ -273,7 +273,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                 ),
                 const SizedBox(height: 2),
                 Text(
-                  'Playing on this device',
+                  '正在此设备上播放',
                   style: TextStyle(
                       fontSize: 12,
                       color: primaryColor,
@@ -318,7 +318,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(
                       content: Text(
-                          'Failed to connect to ${castDevice.friendlyName}')),
+                          '连接 ${castDevice.friendlyName} 失败')),
                 );
               }
             }
@@ -363,7 +363,7 @@ class _ConnectDevicesModalState extends State<ConnectDevicesModal> {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(
                       content: Text(
-                          'Failed to connect to ${upnpDevice.friendlyName}')),
+                          '连接 ${upnpDevice.friendlyName} 失败')),
                 );
               }
             }

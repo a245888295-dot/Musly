@@ -74,7 +74,7 @@ class _AlbumScreenState extends State<AlbumScreen> {
       if (libraryProvider.isLocalOnlyMode) {
         album = libraryProvider.cachedAllAlbums.firstWhere(
           (a) => a.id == widget.albumId,
-          orElse: () => Album(id: widget.albumId, name: 'Unknown Album'),
+          orElse: () => Album(id: widget.albumId, name: '未知专辑'),
         );
       } else {
         album = await subsonicService.getAlbum(widget.albumId);
@@ -515,9 +515,9 @@ class _AlbumScreenState extends State<AlbumScreen> {
                             _album!.genre!.toUpperCase(),
                           if (_album!.year != null) _album!.year.toString(),
                           if (hours > 0)
-                            '$hours HR $minutes MIN'
+                            '$hours 小时 $minutes 分钟'
                           else
-                            '$minutes MIN',
+                            '$minutes 分钟',
                         ].join(' • '),
                         style: theme.textTheme.bodySmall,
                         textAlign: TextAlign.center,

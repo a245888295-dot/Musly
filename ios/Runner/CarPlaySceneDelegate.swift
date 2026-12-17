@@ -41,7 +41,7 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
 
         // Build a simple tab bar: Now Playing + a quick-action list
         let tabBar = CPTabBarTemplate(templates: [
-            wrapInNavigation(nowPlaying, title: "Now Playing"),
+            wrapInNavigation(nowPlaying, title: "正在播放"),
             buildActionsTemplate(),
         ])
 
@@ -59,8 +59,8 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
 
     private func buildActionsTemplate() -> CPListTemplate {
         let playPauseItem = CPListItem(
-            text: "Play / Pause",
-            detailText: "Toggle playback",
+            text: "播放 / 暂停",
+            detailText: "切换播放状态",
             image: UIImage(systemName: "playpause.fill")
         )
         playPauseItem.handler = { [weak self] _, completion in
@@ -70,8 +70,8 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
         }
 
         let skipNextItem = CPListItem(
-            text: "Skip Next",
-            detailText: "Play the next track",
+            text: "下一首",
+            detailText: "播放下一首",
             image: UIImage(systemName: "forward.fill")
         )
         skipNextItem.handler = { [weak self] _, completion in
@@ -80,8 +80,8 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
         }
 
         let skipPrevItem = CPListItem(
-            text: "Skip Previous",
-            detailText: "Play the previous track",
+            text: "上一首",
+            detailText: "播放上一首",
             image: UIImage(systemName: "backward.fill")
         )
         skipPrevItem.handler = { [weak self] _, completion in
@@ -92,7 +92,7 @@ class CarPlaySceneDelegate: UIResponder, CPTemplateApplicationSceneDelegate {
         let section = CPListSection(items: [playPauseItem, skipNextItem, skipPrevItem])
         let list = CPListTemplate(title: "Musly", sections: [section])
         list.tabImage = UIImage(systemName: "music.note.list")
-        list.tabTitle = "Actions"
+        list.tabTitle = "操作"
         return list
     }
 

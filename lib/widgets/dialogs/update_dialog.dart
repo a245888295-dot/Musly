@@ -57,7 +57,7 @@ class UpdateDialog extends StatefulWidget {
         ScaffoldMessenger.of(context).hideCurrentSnackBar();
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text('Failed to check for updates: $e'),
+            content: Text('检查更新失败：$e'),
             behavior: SnackBarBehavior.floating,
           ),
         );
@@ -277,7 +277,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                     IconButton(
                       icon: const Icon(Icons.close),
                       onPressed: () => Navigator.of(context).pop(),
-                      tooltip: 'Chiudi',
+                      tooltip: '关闭',
                     ),
                 ],
               ),
@@ -322,7 +322,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                 const SizedBox(height: 12),
               ],
               Text(
-                'Novità e Changelog:',
+                '新功能与更新日志：',
                 style: TextStyle(
                   fontSize: 13,
                   fontWeight: FontWeight.w600,
@@ -383,7 +383,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                     ),
                     TextButton(
                       onPressed: _cancelDownload,
-                      child: const Text('Annulla', style: TextStyle(fontSize: 12)),
+                      child: const Text('取消', style: TextStyle(fontSize: 12)),
                     ),
                   ],
                 ),
@@ -448,7 +448,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                     TextButton(
                       onPressed: () => Navigator.of(context).pop(),
                       child: Text(
-                        'Più tardi',
+                        '稍后',
                         style: TextStyle(
                           fontSize: 12,
                           color: isDark ? Colors.white60 : Colors.black54,

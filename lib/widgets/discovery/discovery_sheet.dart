@@ -121,7 +121,7 @@ class _DiscoverySheetState extends State<DiscoverySheet> {
         SnackBar(
           content: Text(
             l10n?.failedToSendToLidarr ??
-                'Please configure Lidarr in Server Settings first',
+                '请先在服务器设置中配置 Lidarr',
           ),
           behavior: SnackBarBehavior.floating,
         ),
@@ -216,7 +216,7 @@ class _DiscoverySheetState extends State<DiscoverySheet> {
                         ),
                       ),
                       Text(
-                        'MusicBrainz & ListenBrainz',
+                        'MusicBrainz 与 ListenBrainz',
                         style: theme.textTheme.bodySmall?.copyWith(
                           color: theme.colorScheme.primary,
                           fontWeight: FontWeight.w600,
@@ -237,7 +237,7 @@ class _DiscoverySheetState extends State<DiscoverySheet> {
             child: TextField(
               controller: _searchCtrl,
               decoration: InputDecoration(
-                hintText: 'Search artist or album...',
+                hintText: '搜索艺术家或专辑...',
                 prefixIcon: const Icon(Icons.search_rounded, size: 20),
                 suffixIcon: IconButton(
                   icon: const Icon(Icons.arrow_forward_rounded, size: 20),
@@ -410,7 +410,7 @@ class _DiscoverySheetState extends State<DiscoverySheet> {
                                       ),
                                 label: Text(
                                   isAdded
-                                      ? 'Added'
+                                      ? '已添加'
                                       : (l10n?.sendToLidarr ?? 'Lidarr'),
                                   style: const TextStyle(
                                     fontSize: 12,

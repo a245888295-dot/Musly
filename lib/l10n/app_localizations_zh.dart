@@ -1,9 +1,7 @@
-// ignore: unused_import
+
+
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
-
-// ignore_for_file: type=lint
 
 /// The translations for Chinese (`zh`).
 class AppLocalizationsZh extends AppLocalizations {
@@ -13,11 +11,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appName => 'Musly';
 
   @override
-  String get emulatorDetected => 'Emulator Detected';
+  String get emulatorDetected => '检测到模拟器';
 
   @override
-  String get emulatorNotAllowed =>
-      'This app cannot run on an emulator.\\nPlease use a physical device.';
+  String get emulatorNotAllowed => '此应用无法在模拟器中运行。\\n请使用真机。';
 
   @override
   String get goodMorning => '早上好';
@@ -44,16 +41,16 @@ class AppLocalizationsZh extends AppLocalizations {
   String get yourPlaylists => '你的歌单';
 
   @override
-  String get favoritePlaylists => 'Favorite Playlists';
+  String get favoritePlaylists => '收藏的歌单';
 
   @override
-  String get sectionAlbums => 'Albums';
+  String get sectionAlbums => '专辑';
 
   @override
-  String get sectionEPs => 'EPs';
+  String get sectionEPs => 'EP';
 
   @override
-  String get sectionSingles => 'Singles';
+  String get sectionSingles => '单曲';
 
   @override
   String get madeForYou => '为你制作';
@@ -133,7 +130,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get genres => '分类';
 
   @override
-  String get years => 'Years';
+  String get years => '年份';
 
   @override
   String get favorites => '收藏';
@@ -306,27 +303,25 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String songsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String songsCount(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count 首歌曲',
-      one: '1 首歌曲',
       zero: '无歌曲',
+      one: '1 首歌曲',
+      other: '$count 首歌曲',
     );
-    return '$_temp0';
   }
 
   @override
-  String albumsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String albumsCount(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count 张专辑',
-      one: '1 张专辑',
       zero: '无专辑',
+      one: '1 张专辑',
+      other: '$count 张专辑',
     );
-    return '$_temp0';
   }
 
   @override
@@ -378,23 +373,22 @@ class AppLocalizationsZh extends AppLocalizations {
   String get showStarRatingsSubtitle => '为歌曲评分并查看评分';
 
   @override
-  String get showMiniPlayerHeart => 'Show Heart Button';
+  String get showMiniPlayerHeart => '显示收藏按钮';
 
   @override
-  String get showMiniPlayerHeartSubtitle => 'Add to favorites from mini player';
+  String get showMiniPlayerHeartSubtitle => '在迷你播放器中添加到收藏';
 
   @override
-  String get showMiniPlayerRepeat => 'Show Repeat Button';
+  String get showMiniPlayerRepeat => '显示循环按钮';
 
   @override
-  String get showMiniPlayerRepeatSubtitle =>
-      'Toggle repeat mode from mini player';
+  String get showMiniPlayerRepeatSubtitle => '在迷你播放器中切换循环模式';
 
   @override
-  String get showMiniPlayerShuffle => 'Show Shuffle Button';
+  String get showMiniPlayerShuffle => '显示随机播放按钮';
 
   @override
-  String get showMiniPlayerShuffleSubtitle => 'Toggle shuffle from mini player';
+  String get showMiniPlayerShuffleSubtitle => '在迷你播放器中切换随机播放';
 
   @override
   String get enableRecommendations => '启用推荐';
@@ -438,20 +432,19 @@ class AppLocalizationsZh extends AppLocalizations {
   String get communityTranslationsSubtitle => '在 Crowdin 上帮助翻译 Musly';
 
   @override
-  String get checkTranslationUpdates => 'Check for Translation Updates';
+  String get checkTranslationUpdates => '检查翻译更新';
 
   @override
-  String get checkTranslationUpdatesSubtitle =>
-      'Sync latest community translations live (OTA)';
+  String get checkTranslationUpdatesSubtitle => '实时同步最新的社区翻译 (OTA)';
 
   @override
-  String get checkingTranslationUpdates => 'Checking for translation updates…';
+  String get checkingTranslationUpdates => '正在检查翻译更新…';
 
   @override
-  String get translationsUpdated => 'Translations updated successfully!';
+  String get translationsUpdated => '翻译更新成功！';
 
   @override
-  String get translationsUpToDate => 'Translations are already up to date';
+  String get translationsUpToDate => '翻译已是最新版本';
 
   @override
   String get yourLibrary => '你的音乐库';
@@ -460,7 +453,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get filterAll => '全部';
 
   @override
-  String get faves => 'Faves';
+  String get faves => '收藏';
 
   @override
   String get filterPlaylists => '歌单';
@@ -475,45 +468,43 @@ class AppLocalizationsZh extends AppLocalizations {
   String get likedSongs => '喜欢的歌曲';
 
   @override
-  String get likedAlbums => 'Liked Albums';
+  String get likedAlbums => '喜欢的专辑';
 
   @override
-  String get noLikedAlbums => 'No liked albums yet';
+  String get noLikedAlbums => '还没有喜欢的专辑';
 
   @override
-  String get localMusicLibrary => 'Local Music Library';
+  String get localMusicLibrary => '本地音乐库';
 
   @override
-  String get mergeLocalLibrary => 'Merge with Server Library';
+  String get mergeLocalLibrary => '与服务器音乐库合并';
 
   @override
-  String get mergeLocalLibrarySubtitle =>
-      'Show local music alongside your server library';
+  String get mergeLocalLibrarySubtitle => '在服务器音乐库中同时显示本地音乐';
 
   @override
-  String get localMusicStats => 'Local Music Files';
+  String get localMusicStats => '本地音乐文件';
 
   @override
-  String get addMusicFolder => 'Add Music Folder';
+  String get addMusicFolder => '添加音乐文件夹';
 
   @override
-  String get rescanLocalMusic => 'Rescan Local Music';
+  String get rescanLocalMusic => '重新扫描本地音乐';
 
   @override
-  String get localLibraryEmpty => 'Your library is empty';
+  String get localLibraryEmpty => '音乐库是空的';
 
   @override
-  String get localLibraryEmptySubtitle =>
-      'No local music files were found. Tap the button below to scan again.';
+  String get localLibraryEmptySubtitle => '未找到本地音乐文件。点击下方按钮重新扫描。';
 
   @override
-  String get libraryEmpty => 'Your library is empty';
+  String get libraryEmpty => '音乐库是空的';
 
   @override
-  String get libraryEmptySubtitle => 'Add some songs to get started.';
+  String get libraryEmptySubtitle => '添加一些歌曲开始使用吧。';
 
   @override
-  String get scanForMusic => 'Scan for Music';
+  String get scanForMusic => '扫描音乐';
 
   @override
   String get radioStations => '电台';
@@ -577,24 +568,22 @@ class AppLocalizationsZh extends AppLocalizations {
   String get browseCategories => '浏览分类';
 
   @override
-  String get liveSearchSection => 'Search';
+  String get liveSearchSection => '搜索';
 
   @override
-  String get liveSearch => 'Live Search';
+  String get liveSearch => '实时搜索';
 
   @override
-  String get liveSearchSubtitle =>
-      'Update results as you type instead of showing a dropdown';
+  String get liveSearchSubtitle => '输入时即时更新结果，而不是显示下拉框';
 
   @override
-  String get homeSection => 'Home';
+  String get homeSection => '首页';
 
   @override
-  String get showFavoritePlaylistsOnHome => 'Favorite playlists on Home';
+  String get showFavoritePlaylistsOnHome => '首页显示收藏歌单';
 
   @override
-  String get showFavoritePlaylistsOnHomeSubtitle =>
-      'Show each favorite playlist as its own row at the top of the Home screen';
+  String get showFavoritePlaylistsOnHomeSubtitle => '在首页顶部将每个收藏歌单单独显示为一行';
 
   @override
   String get categoryMadeForYou => '为你制作';
@@ -630,7 +619,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tabDisplay => '显示';
 
   @override
-  String get tabSupport => 'Support';
+  String get tabSupport => '支持';
 
   @override
   String get tabAbout => '关于';
@@ -714,20 +703,20 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noMusicFolders => '未找到音乐文件夹';
 
   @override
-  String get sectionSavedProfiles => 'SAVED PROFILES';
+  String get sectionSavedProfiles => '已保存的配置';
 
   @override
-  String get switchProfile => 'Switch Profile';
+  String get switchProfile => '切换配置';
 
   @override
-  String get switchServer => 'Switch Server';
+  String get switchServer => '切换服务器';
 
   @override
-  String get addProfile => 'Add Profile';
+  String get addProfile => '添加配置';
 
   @override
   String switchProfileConfirmation(String profile) {
-    return 'Connect to \"$profile\"?';
+    return '连接到“$profile”？';
   }
 
   @override
@@ -786,30 +775,28 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get keepScreenOnDuringDownload => 'Keep Screen On';
+  String get keepScreenOnDuringDownload => '保持屏幕常亮';
 
   @override
-  String get keepScreenOnDuringDownloadSubtitle =>
-      'Prevents download from failing when device locks';
+  String get keepScreenOnDuringDownloadSubtitle => '防止设备锁屏时下载失败';
 
   @override
-  String get parallelDownloads => 'Parallel Downloads';
+  String get parallelDownloads => '并行下载';
 
   @override
-  String get parallelDownloadsSubtitle =>
-      'Download multiple songs simultaneously';
+  String get parallelDownloadsSubtitle => '同时下载多首歌曲';
 
   @override
-  String get downloadSingular => 'download';
+  String get downloadSingular => '个下载任务';
 
   @override
-  String get downloadPlural => 'downloads';
+  String get downloadPlural => '个下载任务';
 
   @override
-  String get slowerButStable => 'Slower but more stable';
+  String get slowerButStable => '较慢但更稳定';
 
   @override
-  String get fasterButMoreData => 'Faster but uses more data';
+  String get fasterButMoreData => '更快但消耗更多流量';
 
   @override
   String get libraryDownloadStarted => '音乐库下载已开始';
@@ -1186,38 +1173,37 @@ class AppLocalizationsZh extends AppLocalizations {
   String get createPlaylist => '创建歌单';
 
   @override
-  String get importPlaylist => 'Import Playlist';
+  String get importPlaylist => '导入歌单';
 
   @override
-  String get importPlaylistSubtitle =>
-      'Import from Spotify or YouTube Music (no login)';
+  String get importPlaylistSubtitle => '从 Spotify 或 YouTube Music 导入（无需登录）';
 
   @override
-  String get checkForUpdates => 'Check for updates';
+  String get checkForUpdates => '检查更新';
 
   @override
-  String get checkingForUpdates => 'Checking for updates...';
+  String get checkingForUpdates => '正在检查更新...';
 
   @override
-  String get appUpToDate => 'Musly is up to date';
+  String get appUpToDate => 'Musly 已是最新版本';
 
   @override
   String get updateAvailable => '有可用更新';
 
   @override
-  String get updateNow => 'Update now';
+  String get updateNow => '立即更新';
 
   @override
-  String get downloadingUpdate => 'Downloading update...';
+  String get downloadingUpdate => '正在下载更新...';
 
   @override
-  String get openOnGitHub => 'Open on GitHub';
+  String get openOnGitHub => '在 GitHub 上打开';
 
   @override
-  String get skipThisVersion => 'Skip this version';
+  String get skipThisVersion => '跳过此版本';
 
   @override
-  String get updateDownloaded => 'Download complete. Starting installation...';
+  String get updateDownloaded => '下载完成，正在开始安装...';
 
   @override
   String get likedSongsSidebar => '喜欢的歌曲';
@@ -1262,12 +1248,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String updateCurrentVersion(String version) {
-    return '当前版本：v$version';
+    return '当前版本：v${version}';
   }
 
   @override
   String updateLatestVersion(String version) {
-    return '最新版本：v$version';
+    return '最新版本：v${version}';
   }
 
   @override
@@ -1286,10 +1272,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get artistDataNotFound => '未找到艺术家';
 
   @override
-  String get addedArtistToQueue => 'Added artist to Queue';
+  String get addedArtistToQueue => '已将艺术家添加到播放队列';
 
   @override
-  String get addedArtistToQueueError => 'Failed adding artist to Queue';
+  String get addedArtistToQueueError => '添加艺术家到播放队列失败';
 
   @override
   String get casting => '投射中';
@@ -1399,8 +1385,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addToJukeboxQueue => '添加到点唱机队列';
 
   @override
-  String get jukeboxNotSupported =>
-      '此服务器不支持点唱机模式。请在服务器配置中启用（例如在 Navidrome 中设置 EnableJukebox = true）。';
+  String get jukeboxNotSupported => '此服务器不支持点唱机模式。请在服务器配置中启用（例如在 Navidrome 中设置 EnableJukebox = true）。';
 
   @override
   String get musicFoldersDialogTitle => '选择音乐文件夹';
@@ -1471,161 +1456,155 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noArtwork => '无封面';
 
   @override
-  String get serverUnreachableTitle => 'Cannot reach server';
+  String get serverUnreachableTitle => '无法连接到服务器';
 
   @override
-  String get serverUnreachableSubtitle =>
-      'Check your connection or server settings.';
+  String get serverUnreachableSubtitle => '请检查网络连接或服务器设置。';
 
   @override
-  String get openOfflineMode => 'Open in offline mode';
+  String get openOfflineMode => '以离线模式打开';
 
   @override
-  String get appearanceSection => 'Appearance';
+  String get appearanceSection => '外观';
 
   @override
-  String get themeLabel => 'Theme';
+  String get themeLabel => '主题';
 
   @override
-  String get accentColorLabel => 'Accent color';
+  String get accentColorLabel => '强调色';
 
   @override
-  String get circularDesignLabel => 'Circular Design';
+  String get circularDesignLabel => '圆形设计';
 
   @override
-  String get circularDesignSubtitle =>
-      'Floating, rounded UI with translucent panels and glass-blur effect on the player and navigation bar.';
+  String get circularDesignSubtitle => '悬浮圆角界面，播放器和导航栏采用半透明面板与玻璃模糊效果。';
 
   @override
-  String get themeModeSystem => 'System';
+  String get themeModeSystem => '跟随系统';
 
   @override
-  String get themeModeLight => 'Light';
+  String get themeModeLight => '浅色';
 
   @override
-  String get themeModeDark => 'Dark';
+  String get themeModeDark => '深色';
 
   @override
-  String get liveLabel => 'LIVE';
+  String get liveLabel => '直播';
 
   @override
-  String get discordStatusText => 'Discord status text';
+  String get discordStatusText => 'Discord 状态文本';
 
   @override
-  String get discordStatusTextSubtitle =>
-      'Second line shown in Discord activity';
+  String get discordStatusTextSubtitle => 'Discord 动态中显示的第二行文字';
 
   @override
-  String get discordRpcStyleArtist => 'Artist name';
+  String get discordRpcStyleArtist => '艺术家名称';
 
   @override
-  String get discordRpcStyleSong => 'Song title';
+  String get discordRpcStyleSong => '歌曲标题';
 
   @override
-  String get discordRpcStyleApp => 'App name (Musly)';
+  String get discordRpcStyleApp => '应用名称 (Musly)';
 
   @override
-  String get sectionVolumeNormalization => 'VOLUME NORMALIZATION (REPLAYGAIN)';
+  String get sectionVolumeNormalization => '音量标准化 (REPLAYGAIN)';
 
   @override
-  String get sectionFadeInOut => 'FADE IN/OUT';
+  String get sectionFadeInOut => '淡入/淡出';
 
   @override
-  String get fadeInOutEnable => 'Enable Fade In/Out';
+  String get fadeInOutEnable => '启用淡入/淡出';
 
   @override
-  String get fadeInOutSubtitle => 'Smoothly fade audio when playing or pausing';
+  String get fadeInOutSubtitle => '播放或暂停时平滑过渡音频';
 
   @override
   String fadeDuration(int duration) {
-    return 'Fade Duration: ${duration}ms';
+    return '淡入淡出时长：${duration}ms';
   }
 
   @override
-  String get replayGainModeOff => 'Off';
+  String get replayGainModeOff => '关闭';
 
   @override
-  String get replayGainModeTrack => 'Track';
+  String get replayGainModeTrack => '单曲';
 
   @override
-  String get replayGainModeAlbum => 'Album';
+  String get replayGainModeAlbum => '专辑';
 
   @override
   String replayGainPreamp(String value) {
-    return 'Preamp: $value dB';
+    return '前置增益：$value dB';
   }
 
   @override
-  String get replayGainPreventClipping => 'Prevent Clipping';
+  String get replayGainPreventClipping => '防止削波';
 
   @override
   String replayGainFallbackGain(String value) {
-    return 'Fallback Gain: $value dB';
+    return '备用增益：$value dB';
   }
 
   @override
   String autoDjSongsToAdd(int count) {
-    return 'Songs to Add: $count';
+    return '添加歌曲数：$count';
   }
 
   @override
-  String get transcodingEnable => 'Enable Transcoding';
+  String get transcodingEnable => '启用转码';
 
   @override
-  String get transcodingEnableSubtitle =>
-      'Reduce data usage with lower quality';
+  String get transcodingEnableSubtitle => '使用较低音质以减少流量消耗';
 
   @override
-  String get smartTranscoding => 'Smart Transcoding';
+  String get smartTranscoding => '智能转码';
 
   @override
-  String get smartTranscodingSubtitle =>
-      'Automatically adjusts quality based on your connection (WiFi vs mobile data)';
+  String get smartTranscodingSubtitle => '根据网络状况（WiFi 或移动数据）自动调整音质';
 
   @override
-  String get smartTranscodingDetectedNetwork => 'Detected network: ';
+  String get smartTranscodingDetectedNetwork => '检测到的网络：';
 
   @override
   String smartTranscodingActiveBitrate(String bitrate) {
-    return 'Active bitrate: $bitrate';
+    return '当前码率：$bitrate';
   }
 
   @override
-  String get transcodingWifiQuality => 'WiFi Quality';
+  String get transcodingWifiQuality => 'WiFi 音质';
 
   @override
-  String get transcodingWifiQualitySubtitleSmart =>
-      'Used automatically on WiFi';
+  String get transcodingWifiQualitySubtitleSmart => '在 WiFi 下自动使用';
 
   @override
-  String get transcodingWifiQualitySubtitle => 'Bitrate when on WiFi';
+  String get transcodingWifiQualitySubtitle => '连接 WiFi 时使用的码率';
 
   @override
-  String get transcodingMobileQuality => 'Mobile Quality';
+  String get transcodingMobileQuality => '移动数据音质';
 
   @override
   String get transcodingMobileQualitySubtitleSmart => '在移动数据上自动使用';
 
   @override
-  String get transcodingMobileQualitySubtitle => 'Bitrate when on mobile data';
+  String get transcodingMobileQualitySubtitle => '使用移动数据时使用的码率';
 
   @override
-  String get transcodingFormat => 'Format';
+  String get transcodingFormat => '格式';
 
   @override
-  String get transcodingFormatSubtitle => 'Audio codec used for streaming';
+  String get transcodingFormatSubtitle => '串流使用的音频编码';
 
   @override
-  String get transcodingBitrateOriginal => 'Original (No Transcoding)';
+  String get transcodingBitrateOriginal => '原始音质（不转码）';
 
   @override
-  String get transcodingFormatOriginal => 'Original';
+  String get transcodingFormatOriginal => '原始格式';
 
   @override
-  String get imageCacheTitle => 'Image Cache';
+  String get imageCacheTitle => '图片缓存';
 
   @override
-  String get imageCacheSubtitle => 'Save album covers locally';
+  String get imageCacheSubtitle => '将专辑封面保存到本地';
 
   @override
   String get musicCacheTitle => '音乐缓存';
@@ -1640,1632 +1619,1559 @@ class AppLocalizationsZh extends AppLocalizations {
   String get bpmCacheSubtitle => '本地保存 BPM 分析';
 
   @override
-  String get sectionAboutInformation => 'INFORMATION';
+  String get sectionAboutInformation => '信息';
 
   @override
   String get sectionAboutDeveloper => '开发者';
 
   @override
-  String get sectionAboutLinks => 'LINKS';
+  String get sectionAboutLinks => '链接';
 
   @override
-  String get aboutVersion => 'Version';
+  String get aboutVersion => '版本';
 
   @override
-  String get aboutPlatform => 'Platform';
+  String get aboutPlatform => '平台';
 
   @override
-  String get aboutMadeBy => 'Made by dddevid';
+  String get aboutMadeBy => '由 dddevid 制作';
 
   @override
   String get aboutGitHub => 'github.com/dddevid';
 
   @override
-  String get aboutLinkGitHub => 'GitHub Repository';
+  String get aboutLinkGitHub => 'GitHub 仓库';
 
   @override
-  String get aboutLinkChangelog => 'Changelog';
+  String get aboutLinkChangelog => '更新日志';
 
   @override
-  String get aboutLinkReportIssue => 'Report Issue';
+  String get aboutLinkReportIssue => '反馈问题';
 
   @override
-  String get aboutLinkDiscord => 'Join Discord Community';
+  String get aboutLinkDiscord => '加入 Discord 社区';
 
   @override
-  String get sectionAnalyticsPrivacy => 'Analytics & Privacy';
+  String get sectionAnalyticsPrivacy => '分析与隐私';
 
   @override
-  String get anonymousAnalytics => 'Anonymous Analytics';
+  String get anonymousAnalytics => '匿名分析';
 
   @override
-  String get anonymousAnalyticsSubtitle =>
-      'Help improve Musly with anonymous crash reports and usage stats';
+  String get anonymousAnalyticsSubtitle => '通过匿名崩溃报告和使用统计帮助改进 Musly';
 
   @override
-  String get deviceId => 'Device ID';
+  String get deviceId => '设备 ID';
 
   @override
   String deviceIdAnonymous(String id) {
-    return 'Anonymous ID: $id';
+    return '匿名 ID：$id';
   }
 
   @override
-  String get deviceIdDisabled =>
-      'Enable analytics to see your anonymous device ID';
+  String get deviceIdDisabled => '启用分析后可查看匿名设备 ID';
 
   @override
-  String get aboutDeviceId => 'About Device ID';
+  String get aboutDeviceId => '关于设备 ID';
 
   @override
-  String get aboutDeviceIdSubtitle =>
-      'This is an anonymous identifier generated by the app. It cannot be linked to your personal identity and is used only for analytics.';
+  String get aboutDeviceIdSubtitle => '这是由应用生成的匿名标识符，无法关联到您的个人身份，仅用于统计分析。';
 
   @override
-  String get supportGreeting => 'Hey there!';
+  String get supportGreeting => '你好！';
 
   @override
-  String get supportParagraph1 =>
-      'I\'m Devid, the developer behind Musly. I built this app because I love music and believe everyone deserves a beautiful, free music player.';
+  String get supportParagraph1 => '我是 Devid，Musly 的开发者。我开发这款应用是因为热爱音乐，并相信每个人都应该拥有一个美观、免费的音乐播放器。';
 
   @override
-  String get supportParagraph2 =>
-      'Musly is completely free and open-source. No ads and no subscription fees. I work on it in my free time because I genuinely enjoy making something useful for people like you.';
+  String get supportParagraph2 => 'Musly 完全免费且开源。没有广告，也没有订阅费用。我利用业余时间开发它，因为我真心喜欢为像你一样的用户打造实用的工具。';
 
   @override
-  String get supportParagraph3 =>
-      'But servers, development tools, and coffee aren\'t free If Musly has become a part of your daily life and you\'d like to say \"thanks,\" a small donation would mean the world to me. It helps cover costs and keeps me motivated to add new features.';
+  String get supportParagraph3 => '但服务器、开发工具和咖啡都不是免费的。如果 Musly 已成为你日常生活的一部分，并且你想说声“谢谢”，一份小额捐助对我来说意义重大。它能帮助覆盖成本，并激励我添加新功能。';
 
   @override
-  String get supportParagraph4 =>
-      'No pressure at all though - your enjoyment of the app is already the best reward!';
+  String get supportParagraph4 => '当然毫无压力——你能喜欢这款应用就是对我最好的回报！';
 
   @override
-  String get supportDonationTitle => 'Support with a Donation';
+  String get supportDonationTitle => '捐助支持';
 
   @override
-  String get supportDonationSubtitle => 'via Revolut - any amount helps!';
+  String get supportDonationSubtitle => '通过 Revolut 捐助——金额不限！';
 
   @override
-  String get supportDiscordTitle => 'Join our Discord';
+  String get supportDiscordTitle => '加入我们的 Discord';
 
   @override
-  String get supportDiscordSubtitle =>
-      'Get help, suggest features, or just chat';
+  String get supportDiscordSubtitle => '获取帮助、建议新功能，或者随便聊聊';
 
   @override
-  String get supportWaysTitle => 'Other ways to support';
+  String get supportWaysTitle => '其他支持方式';
 
   @override
-  String get supportWayRate => 'Leave a rating on the app store';
+  String get supportWayRate => '在应用商店留下评分';
 
   @override
-  String get supportWayShare => 'Tell your friends about Musly';
+  String get supportWayShare => '向朋友推荐 Musly';
 
   @override
-  String get supportWayBugs => 'Report bugs or suggest features';
+  String get supportWayBugs => '报告问题或建议新功能';
 
   @override
-  String get supportWayEnjoy => 'Just enjoy the music!';
+  String get supportWayEnjoy => '尽情享受音乐！';
 
   @override
-  String get supportMadeWithLove => 'Crafted with passion in Italy';
+  String get supportMadeWithLove => '用心打造于意大利';
 
   @override
-  String get playbackSpeed => 'Playback Speed';
+  String get playbackSpeed => '播放速度';
 
   @override
-  String get normalSpeed => 'Normal (1×)';
+  String get normalSpeed => '正常 (1×)';
 
   @override
-  String get preservePitch => 'Preserve pitch';
+  String get preservePitch => '保持音调';
 
   @override
-  String get preservePitchSubtitle => 'Keep original pitch when changing speed';
+  String get preservePitchSubtitle => '改变速度时保持原始音调';
 
   @override
-  String get pitch => 'Pitch';
+  String get pitch => '音调';
 
   @override
-  String get pitchPreserved => 'pitch preserved';
+  String get pitchPreserved => '音调保持不变';
 
   @override
   String speedTooltipWithPitch(String speed, String pitch) {
-    return 'Speed $speed · pitch $pitch×';
+    return '速度 $speed · 音调 $pitch×';
   }
 
   @override
   String speedTooltipPitchPreserved(String speed) {
-    return 'Speed $speed · pitch preserved';
+    return '速度 $speed · 音调保持不变';
   }
 
   @override
-  String get sleepTimer => 'Sleep Timer';
+  String get sleepTimer => '睡眠定时器';
 
   @override
-  String get sleepTimerActive => 'Sleep timer active';
+  String get sleepTimerActive => '睡眠定时器已开启';
 
   @override
-  String get fadeOut => 'Fade out';
+  String get fadeOut => '淡出';
 
   @override
   String fadeOutSubtitle(int seconds) {
-    return 'Gradually lower volume in the last $seconds s';
+    return '在最后 $seconds 秒逐渐降低音量';
   }
 
   @override
-  String get finishCurrentSong => 'Finish current song';
+  String get finishCurrentSong => '播完当前歌曲';
 
   @override
-  String get finishCurrentSongSubtitle => 'Stop after the current track ends';
+  String get finishCurrentSongSubtitle => '当前歌曲结束后停止播放';
 
   @override
   String sleepTimerMinutes(int count) {
-    return '$count min';
+    return '$count 分钟';
   }
 
   @override
   String sleepTimerHours(int count) {
-    return '$count hour';
+    return '$count 小时';
   }
 
   @override
   String sleepTimerSetFor(String duration) {
-    return 'Sleep timer set for $duration';
+    return '睡眠定时器已设为 $duration';
   }
 
   @override
-  String get customDuration => 'Custom duration…';
+  String get customDuration => '自定义时长…';
 
   @override
-  String get cancelTimer => 'Cancel timer';
+  String get cancelTimer => '取消定时器';
 
   @override
-  String get customSleepTimer => 'Custom Sleep Timer';
+  String get customSleepTimer => '自定义睡眠定时器';
 
   @override
-  String get set => 'Set';
+  String get set => '设置';
 
   @override
-  String get addToPlaylistTitle => 'Add to Playlist';
+  String get addToPlaylistTitle => '添加到歌单';
 
   @override
-  String get yourPlaylistsLabel => 'Your Playlists';
+  String get yourPlaylistsLabel => '你的歌单';
 
   @override
-  String get enableLrcLibFallback => 'Fetch lyrics from LRCLIB';
+  String get enableLrcLibFallback => '从 LRCLIB 获取歌词';
 
   @override
-  String get lrcLibFallbackSubtitle =>
-      'Automatically search LRCLIB for lyrics when your server does not provide them';
+  String get lrcLibFallbackSubtitle => '当服务器未提供歌词时，自动从 LRCLIB 搜索歌词';
 
   @override
-  String get themeSaved => 'Theme saved';
+  String get themeSaved => '主题已保存';
 
   @override
-  String get themeUnsavedChanges => 'Unsaved changes';
+  String get themeUnsavedChanges => '未保存的更改';
 
   @override
-  String get themeUnsavedChangesTitle => 'Unsaved Changes';
+  String get themeUnsavedChangesTitle => '未保存的更改';
 
   @override
-  String get themeUnsavedChangesBody =>
-      'You have unsaved changes. Do you want to save before leaving?';
+  String get themeUnsavedChangesBody => '你有未保存的更改。离开前要保存吗？';
 
   @override
-  String get discard => 'Discard';
+  String get discard => '放弃';
 
   @override
-  String get done => 'Done';
+  String get done => '完成';
 
   @override
   String pickColor(String label) {
-    return 'Pick $label';
+    return '选择$label';
   }
 
   @override
-  String get titleStyle => 'Title Style';
+  String get titleStyle => '标题样式';
 
   @override
-  String get artistStyle => 'Artist Style';
+  String get artistStyle => '艺术家样式';
 
   @override
-  String get themeActive => 'ACTIVE';
+  String get themeActive => '当前';
 
   @override
-  String get themeSafeMode => 'SAFE';
+  String get themeSafeMode => '安全';
 
   @override
-  String get themeCodeMode => 'CODE';
+  String get themeCodeMode => '代码';
 
   @override
-  String get themeAnimBadge => 'ANIM';
+  String get themeAnimBadge => '动画';
 
   @override
   String themeAuthor(String author) {
-    return 'by $author';
+    return '作者：$author';
   }
 
   @override
-  String get audioFocusDenied =>
-      'Couldn\'t start playback — another app has audio focus';
+  String get audioFocusDenied => '无法开始播放——其他应用占用音频焦点';
 
   @override
-  String get addToLibrary => 'Add to Library';
+  String get addToLibrary => '添加到音乐库';
 
   @override
-  String get alreadyInLibrary => 'Song already in server library';
+  String get alreadyInLibrary => '歌曲已在服务器音乐库中';
 
   @override
-  String get selectPlaylist => 'Select Playlist';
+  String get selectPlaylist => '选择歌单';
 
   @override
-  String get endOfSong => 'End of Song';
+  String get endOfSong => '歌曲结束';
 
   @override
   String get muslyConnect => 'Musly Connect';
 
   @override
-  String get connectToDevice => 'Connect to a Device';
+  String get connectToDevice => '连接设备';
 
   @override
-  String get currentlyPlayingOn => 'Currently Playing On';
+  String get currentlyPlayingOn => '当前正在播放于';
 
   @override
-  String get noDevicesFound =>
-      'No other Musly devices found on your Wi-Fi network.';
+  String get noDevicesFound => '在您的 Wi-Fi 网络中没有找到其他 Musly 设备。';
 
   @override
-  String get transferPlaybackHere => 'Transfer playback here';
+  String get transferPlaybackHere => '将播放转移到这里';
 
   @override
   String playbackTransferredTo(String device) {
-    return 'Playback transferred to $device';
+    return '播放已转移到 $device';
   }
 
   @override
   String get muslyBeatSync => 'Musly BeatSync';
 
   @override
-  String get beatSyncSubtitle =>
-      'Synchronize multiple phones & computers over Wi-Fi as surround party speakers with millisecond precision.';
+  String get beatSyncSubtitle => '通过 Wi-Fi 将多部手机和电脑同步为环绕派对音箱，精度达到毫秒级。';
 
   @override
-  String get hostParty => 'Host Party';
+  String get hostParty => '主持派对';
 
   @override
-  String get joinParty => 'Join Party';
+  String get joinParty => '加入派对';
 
   @override
-  String get leaveParty => 'Leave Party';
+  String get leaveParty => '离开派对';
 
   @override
-  String get audioPhaseCalibration => 'Audio Phase Calibration';
+  String get audioPhaseCalibration => '音频相位校准';
 
   @override
-  String get phaseCalibrationSubtitle =>
-      'Adjust if using Bluetooth headphones or external speaker latency.';
+  String get phaseCalibrationSubtitle => '使用蓝牙耳机或外接音箱有延迟时可在此调整。';
 
   @override
-  String get partySpeakers => 'Party Speakers';
+  String get partySpeakers => '派对音箱';
 
   @override
-  String get muslyWrapped => 'Musly Wrapped';
+  String get muslyWrapped => 'Musly 年度回顾';
 
   @override
-  String get wrappedSeasonal => 'Musly Playback is Seasonal';
+  String get wrappedSeasonal => 'Musly 播放回顾为限时开放';
 
   @override
-  String get playYourTopSongs => 'Play Your Top Songs';
+  String get playYourTopSongs => '播放你的年度最爱歌曲';
 
   @override
-  String get milestone50SongsTitle => 'Thank you from our hearts!';
+  String get milestone50SongsTitle => '衷心感谢你！';
 
   @override
-  String get milestone50SongsBadge => '50 SONGS MILESTONE';
+  String get milestone50SongsBadge => '50 首歌曲里程碑';
 
   @override
-  String get milestone50SongsMessage =>
-      'You just reached the milestone of 50 songs listened to on Musly! Thank you for choosing this app for your daily music journey.';
+  String get milestone50SongsMessage => '你在 Musly 上听歌已达 50 首！感谢你选择这款应用陪伴你的每日音乐之旅。';
 
   @override
-  String get continueListening => 'Continue Listening';
+  String get continueListening => '继续收听';
 
   @override
-  String get lyricsUnderArtwork => 'Live Lyrics Under Artwork';
+  String get lyricsUnderArtwork => '封面下方滚动歌词';
 
   @override
-  String get lyricsUnderArtworkSubtitle =>
-      'Show currently synced lyric line under the album cover in the full-screen player';
+  String get lyricsUnderArtworkSubtitle => '在全屏播放器的专辑封面下方显示当前同步歌词行';
 
   @override
-  String get lyricsDisplaySection => 'LYRICS DISPLAY';
+  String get lyricsDisplaySection => '歌词显示';
 
   @override
-  String get lyricsBlurUnfocused => 'Blur Unfocused Lyrics';
+  String get lyricsBlurUnfocused => '模糊非当前歌词';
 
   @override
-  String get lyricsBlurUnfocusedSubtitle =>
-      'Add blur effect to past and upcoming lyric lines';
+  String get lyricsBlurUnfocusedSubtitle => '为已播放和即将播放的歌词行添加模糊效果';
 
   @override
-  String get lyricsAlignment => 'Lyrics Alignment';
+  String get lyricsAlignment => '歌词对齐';
 
   @override
-  String get lyricsAlignmentCentered => 'Centered';
+  String get lyricsAlignmentCentered => '居中';
 
   @override
-  String get lyricsAlignmentLeft => 'Left aligned';
+  String get lyricsAlignmentLeft => '左对齐';
 
   @override
-  String get alignLeft => 'Left';
+  String get alignLeft => '左对齐';
 
   @override
-  String get alignCenter => 'Center';
+  String get alignCenter => '居中';
 
   @override
-  String get lyricsGlowEffect => 'Active Line Glow';
+  String get lyricsGlowEffect => '当前行发光';
 
   @override
-  String get lyricsGlowEffectSubtitle =>
-      'Subtle glow effect on currently playing lyric line';
+  String get lyricsGlowEffectSubtitle => '为正在播放的歌词行添加柔和发光效果';
 
   @override
-  String get lyricsKeepScreenOn => 'Keep Screen On';
+  String get lyricsKeepScreenOn => '保持屏幕常亮';
 
   @override
-  String get lyricsKeepScreenOnSubtitle =>
-      'Prevent the screen from turning off while reading lyrics';
+  String get lyricsKeepScreenOnSubtitle => '阅读歌词时防止屏幕关闭';
 
   @override
-  String get lyricsTranslation => 'Translate Lyrics';
+  String get lyricsTranslation => '翻译歌词';
 
   @override
-  String get lyricsTranslationSubtitle =>
-      'Display line-by-line translation below original lyrics';
+  String get lyricsTranslationSubtitle => '在原文歌词下方显示逐行翻译';
 
   @override
-  String get lyricsTranslationLanguage => 'Translation Language';
+  String get lyricsTranslationLanguage => '翻译语言';
 
   @override
-  String get translatingLyrics => 'Translating lyrics...';
+  String get translatingLyrics => '正在翻译歌词...';
 
   @override
-  String get translateLyricsTooltip => 'Toggle lyrics translation';
+  String get translateLyricsTooltip => '切换歌词翻译';
 
   @override
-  String get lidarrDiscoverySection => 'LIDARR & MUSIC DISCOVERY';
+  String get lidarrDiscoverySection => 'LIDARR 与音乐发现';
 
   @override
-  String get enableLidarr => 'Enable Lidarr Integration';
+  String get enableLidarr => '启用 Lidarr 集成';
 
   @override
-  String get lidarrSubtitle =>
-      'Search, monitor, and dispatch album downloads with your Lidarr instance';
+  String get lidarrSubtitle => '通过 Lidarr 实例搜索、监控并提交专辑下载';
 
   @override
-  String get lidarrHost => 'Lidarr Server URL';
+  String get lidarrHost => 'Lidarr 服务器地址';
 
   @override
-  String get lidarrApiKey => 'Lidarr API Key';
+  String get lidarrApiKey => 'Lidarr API 密钥';
 
   @override
-  String get lidarrQualityProfile => 'Quality Profile';
+  String get lidarrQualityProfile => '音质配置';
 
   @override
-  String get lidarrRootFolder => 'Root Music Folder';
+  String get lidarrRootFolder => '音乐根目录';
 
   @override
-  String get testConnection => 'Test Connection';
+  String get testConnection => '测试连接';
 
   @override
-  String get testingConnection => 'Testing connection...';
+  String get testingConnection => '正在测试连接...';
 
   @override
   String connectionSuccess(String version) {
-    return 'Connected successfully! (v$version)';
+    return '连接成功！(v${version})';
   }
 
   @override
-  String get connectionFailed => 'Connection failed';
+  String get connectionFailed => '连接失败';
 
   @override
-  String get discoverSimilar => 'Music Discovery';
+  String get discoverSimilar => '音乐发现';
 
   @override
-  String get discoverSimilarSubtitle =>
-      'Discover similar artists and releases via ListenBrainz';
+  String get discoverSimilarSubtitle => '通过 ListenBrainz 发现相似艺术家和新作品';
 
   @override
-  String get searchOnline => 'Online Discovery';
+  String get searchOnline => '在线发现';
 
   @override
-  String get sendToLidarr => 'Send to Lidarr';
+  String get sendToLidarr => '发送到 Lidarr';
 
   @override
-  String get sentToLidarr => 'Added to Lidarr! Starting search...';
+  String get sentToLidarr => '已添加到 Lidarr！正在开始搜索...';
 
   @override
-  String get failedToSendToLidarr => 'Failed to add to Lidarr';
+  String get failedToSendToLidarr => '添加到 Lidarr 失败';
 
   @override
-  String get similarArtists => 'Similar Artists';
+  String get similarArtists => '相似艺术家';
 
   @override
-  String get recommendedReleases => 'Recommended Releases';
+  String get recommendedReleases => '推荐作品';
 
   @override
-  String get noReleasesFound => 'No releases found';
+  String get noReleasesFound => '未找到作品';
 
   @override
-  String get hideWindowTitlebar => 'Hide Window Titlebar / Decorations';
+  String get hideWindowTitlebar => '隐藏窗口标题栏 / 装饰';
 
   @override
-  String get hideWindowTitlebarSubtitle =>
-      'Hides native titlebar (useful for Linux Wayland & tiling window managers)';
+  String get hideWindowTitlebarSubtitle => '隐藏原生标题栏（适用于 Linux Wayland 和平铺窗口管理器）';
 
   @override
-  String get sectionSmartCrossfade => 'SMART CROSSFADE';
+  String get sectionSmartCrossfade => '智能交叉淡入淡出';
 
   @override
-  String get trackCrossfade => 'Track Crossfade';
+  String get trackCrossfade => '歌曲交叉淡入淡出';
 
   @override
-  String get crossfadeOffSubtitle => 'Off (Instant transition)';
+  String get crossfadeOffSubtitle => '关闭（即时切换）';
 
   @override
   String crossfadeDurationSubtitle(int seconds) {
-    return '$seconds seconds crossfade between songs';
+    return '歌曲之间交叉淡入淡出 $seconds 秒';
   }
 
   @override
   String crossfadeDurationBadge(int seconds) {
-    return '${seconds}s';
+    return '$seconds秒';
   }
 
   @override
-  String get sectionGaplessPlayback => 'GAPLESS PLAYBACK';
+  String get sectionGaplessPlayback => '无缝播放';
 
   @override
-  String get gaplessPlayback => 'Gapless Playback';
+  String get gaplessPlayback => '无缝播放';
 
   @override
-  String get gaplessPlaybackSubtitle => 'Eliminate silence between songs';
+  String get gaplessPlaybackSubtitle => '消除歌曲之间的静音间隙';
 
   @override
-  String get sectionLyrics => 'LYRICS';
+  String get sectionLyrics => '歌词';
 
   @override
   String get networkWifi => 'WiFi';
 
   @override
-  String get networkMobile => 'Mobile';
+  String get networkMobile => '移动数据';
 
   @override
-  String get downloadFolder => 'Download Folder';
+  String get downloadFolder => '下载文件夹';
 
   @override
-  String get downloadFolderDefault => 'Default (Internal storage)';
+  String get downloadFolderDefault => '默认（内部存储）';
 
   @override
-  String get activeDownloads => 'Active Downloads';
+  String get activeDownloads => '进行中的下载';
 
   @override
-  String get noDownloadsInProgress => 'No downloads in progress';
+  String get noDownloadsInProgress => '当前没有进行中的下载';
 
   @override
-  String get playlistDownloads => 'Playlist Downloads';
+  String get playlistDownloads => '歌单下载';
 
   @override
-  String playlistSongsDownloadedCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String playlistSongsDownloadedCount(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count songs downloaded',
-      one: '1 song downloaded',
+      one: '已下载 1 首歌曲',
+      other: '已下载 $count 首歌曲',
     );
-    return '$_temp0';
   }
 
   @override
-  String get songsStreamCache => 'Songs & Streaming Cache';
+  String get songsStreamCache => '歌曲与串流缓存';
 
   @override
-  String get imageArtworkCache => 'Artwork & Images Cache';
+  String get imageArtworkCache => '封面与图片缓存';
 
   @override
   String cacheDiskUsage(String size) {
-    return '$size used on disk';
+    return '已占用磁盘 $size';
   }
 
   @override
   String totalCacheDiskUsage(String size) {
-    return 'Total cache: $size';
+    return '缓存总计：$size';
   }
 
   @override
-  String get clearAudioCacheTooltip => 'Clear song cache';
+  String get clearAudioCacheTooltip => '清除歌曲缓存';
 
   @override
-  String get clearImageCacheTooltip => 'Clear image cache';
+  String get clearImageCacheTooltip => '清除图片缓存';
 
   @override
-  String get audioCacheCleared => 'Song cache cleared';
+  String get audioCacheCleared => '歌曲缓存已清除';
 
   @override
-  String get imageCacheCleared => 'Artwork cache cleared';
+  String get imageCacheCleared => '封面缓存已清除';
 
   @override
   String folderAdded(String path) {
-    return 'Added folder: $path';
+    return '已添加文件夹：$path';
   }
 
   @override
-  String get removeFolderTitle => 'Remove Folder';
+  String get removeFolderTitle => '移除文件夹';
 
   @override
   String removeFolderConfirm(String path) {
-    return 'Remove \"$path\" from scan paths?';
+    return '从扫描路径中移除“$path”？';
   }
 
   @override
-  String get folderRemoved => 'Folder removed';
+  String get folderRemoved => '文件夹已移除';
 
   @override
-  String get loadingLibrary => 'Loading library...';
+  String get loadingLibrary => '正在加载音乐库...';
 
   @override
-  String get libraryEmptyError =>
-      'Library appears to be empty or failed to load. Make sure your server supports full library scanning.';
+  String get libraryEmptyError => '音乐库似乎为空或加载失败。请确认您的服务器支持完整音乐库扫描。';
 
   @override
-  String get serverStatusConnected => 'CONNECTED';
+  String get serverStatusConnected => '已连接';
 
   @override
-  String get serverStatusConnecting => 'CONNECTING';
+  String get serverStatusConnecting => '连接中';
 
   @override
-  String get serverStatusOffline => 'OFFLINE';
+  String get serverStatusOffline => '离线';
 
   @override
-  String get serverStatusNotConnected => 'Not Connected';
+  String get serverStatusNotConnected => '未连接';
 
   @override
-  String get switchServerButton => 'Switch';
+  String get switchServerButton => '切换';
 
   @override
-  String get savedServersSection => 'SAVED SERVERS & SERVICES';
+  String get savedServersSection => '已保存的服务器与服务';
 
   @override
-  String get manage => 'Manage';
+  String get manage => '管理';
 
   @override
-  String get serverActiveBadge => 'ACTIVE';
+  String get serverActiveBadge => '当前';
 
   @override
-  String get addServerOrService => 'Add Server / Service';
+  String get addServerOrService => '添加服务器 / 服务';
 
   @override
-  String get welcomeTourTitle => 'Welcome Tour';
+  String get welcomeTourTitle => '欢迎导览';
 
   @override
-  String get welcomeTourSubtitle =>
-      'Replay the introductory onboarding experience';
+  String get welcomeTourSubtitle => '重新播放新手引导体验';
 
   @override
-  String get muslyPlaybackDev => 'Playback Preview (Test Mode)';
+  String get muslyPlaybackDev => '播放回顾预览（测试模式）';
 
   @override
-  String get muslyPlaybackDevSubtitle =>
-      'Explore your Year-in-Review preview directly without waiting for November';
+  String get muslyPlaybackDevSubtitle => '无需等到 11 月，直接体验你的年度回顾预览';
 
   @override
-  String get muslyPlaybackAnnual => 'Musly Playback';
+  String get muslyPlaybackAnnual => 'Musly 年度回顾';
 
   @override
-  String get muslyPlaybackAnnualSubtitle =>
-      'Your annual Year-in-Review unlocks automatically every year between late November and mid-January.\n\nKeep listening to music to expand your sonic universe!';
+  String get muslyPlaybackAnnualSubtitle => '每年 11 月下旬至次年 1 月中旬会自动解锁你的年度回顾。\n\n继续听歌，拓展你的音乐宇宙！';
 
   @override
-  String get sectionAboutSupport => 'SUPPORT';
+  String get sectionAboutSupport => '支持';
 
   @override
-  String get thanksForRating => 'Thanks for Rating!';
+  String get thanksForRating => '感谢评分！';
 
   @override
-  String get rateMusly => 'Rate Musly';
+  String get rateMusly => '评价 Musly';
 
   @override
-  String get alreadyRatedSubtitle => 'You\'ve already rated the app';
+  String get alreadyRatedSubtitle => '您已评价过此应用';
 
   @override
-  String get shareFeedbackSubtitle => 'Share your feedback';
+  String get shareFeedbackSubtitle => '分享您的反馈';
 
   @override
-  String get supportMuslyTitle => 'Support Musly';
+  String get supportMuslyTitle => '支持 Musly';
 
   @override
-  String get supportMuslySubtitle => 'Join Discord or donate';
+  String get supportMuslySubtitle => '加入 Discord 或捐助';
 
   @override
-  String get rateMuslyDialogTitle => 'Rate Musly';
+  String get rateMuslyDialogTitle => '评价 Musly';
 
   @override
-  String get rateMuslyDialogQuestion => 'How would you rate your experience?';
+  String get rateMuslyDialogQuestion => '您的使用体验如何？';
 
   @override
-  String get optionalFeedbackHint => 'Optional feedback...';
+  String get optionalFeedbackHint => '可选反馈...';
 
   @override
-  String get submit => 'Submit';
+  String get submit => '提交';
 
   @override
-  String get thankYouFeedback => 'Thank you for your feedback!';
+  String get thankYouFeedback => '感谢您的反馈！';
 
   @override
   String devPlaybackTapsAway(int count) {
-    return '$count taps away from Developer Playback Preview';
+    return '再点击 $count 次即可解锁开发者播放回顾预览';
   }
 
   @override
-  String get devPlaybackUnlocked => 'Developer Playback Preview unlocked!';
+  String get devPlaybackUnlocked => '开发者播放回顾预览已解锁！';
 
   @override
-  String get craftedWith => 'Crafted with ';
+  String get craftedWith => '用';
 
   @override
-  String get inItaly => ' in Italy';
+  String get inItaly => '在意大利倾心打造';
 
   @override
-  String get switchServerTitle => 'Switch Server';
+  String get switchServerTitle => '切换服务器';
 
   @override
-  String get switchServerSubtitle =>
-      'Select an active server or streaming source';
+  String get switchServerSubtitle => '选择一个当前使用的服务器或串流源';
 
   @override
-  String get addServerButton => 'Add Server';
+  String get addServerButton => '添加服务器';
 
   @override
-  String get noServersSavedYet => 'No servers saved yet';
+  String get noServersSavedYet => '尚未保存服务器';
 
   @override
   String connectedTo(String name) {
-    return 'Connected to $name';
+    return '已连接到 $name';
   }
 
   @override
   String errorConnectingServer(String error) {
-    return 'Error connecting to server: $error';
+    return '连接服务器出错：$error';
   }
 
   @override
-  String get renameServerProfile => 'Rename Server Profile';
+  String get renameServerProfile => '重命名服务器配置';
 
   @override
-  String get profileNameLabel => 'Profile Name';
+  String get profileNameLabel => '配置名称';
 
   @override
-  String get enterNewNameHint => 'Enter new name';
+  String get enterNewNameHint => '输入新名称';
 
   @override
-  String get removeServerTitle => 'Remove Server';
+  String get removeServerTitle => '移除服务器';
 
   @override
   String removeServerConfirm(String name) {
-    return 'Are you sure you want to remove \"$name\" from your saved servers?';
+    return '确定要从已保存的服务器中移除“$name”吗？';
   }
 
   @override
-  String get noPlaylistsFound => 'No playlists found';
+  String get noPlaylistsFound => '未找到歌单';
 
   @override
-  String get supportDialogDescription =>
-      'Musly is a free, open-source project. Your support helps keep it alive!';
+  String get supportDialogDescription => 'Musly 是一个免费开源项目，您的支持能帮助它持续发展！';
 
   @override
-  String get supportDialogJoinDiscord => 'Join our Discord';
+  String get supportDialogJoinDiscord => '加入我们的 Discord';
 
   @override
-  String get supportDialogDiscordSubtitle =>
-      'Get help, suggest features, chat with us';
+  String get supportDialogDiscordSubtitle => '获取帮助、建议功能、和我们聊天';
 
   @override
-  String get supportDialogDonateTitle => 'Support with a Donation';
+  String get supportDialogDonateTitle => '捐助支持';
 
   @override
-  String get supportDialogDonateSubtitle =>
-      'Help cover server costs and development';
+  String get supportDialogDonateSubtitle => '帮助支付服务器成本与开发费用';
 
   @override
-  String get dontShowAgain => 'Don\'t show this again';
+  String get dontShowAgain => '不再显示';
 
   @override
-  String get maybeLater => 'Maybe Later';
+  String get maybeLater => '以后再说';
 
   @override
-  String get addAllToQueue => 'Add all to queue';
+  String get addAllToQueue => '全部添加到队列';
 
   @override
-  String songsAddedToQueue(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String songsAddedToQueue(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count songs added to queue',
-      one: '1 song added to queue',
+      one: '已将 1 首歌曲添加到队列',
+      other: '已将 $count 首歌曲添加到队列',
     );
-    return '$_temp0';
   }
 
   @override
-  String get searchInAlbum => 'Search in album';
+  String get searchInAlbum => '在专辑中搜索';
 
   @override
-  String get searchInPlaylist => 'Search in playlist';
+  String get searchInPlaylist => '在歌单中搜索';
 
   @override
-  String get filterTracks => 'Filter tracks...';
+  String get filterTracks => '筛选曲目...';
 
   @override
-  String get filterSongs => 'Filter songs...';
+  String get filterSongs => '筛选歌曲...';
 
   @override
-  String get noSongsInQueue => 'No songs in queue';
+  String get noSongsInQueue => '队列中没有歌曲';
 
   @override
-  String get moreOptions => 'More options';
+  String get moreOptions => '更多选项';
 
   @override
-  String get upNext => 'Up Next';
+  String get upNext => '接下来播放';
 
   @override
-  String get removeSelected => 'Remove selected';
+  String get removeSelected => '移除所选';
 
   @override
-  String get reorderSongs => 'Reorder songs';
+  String get reorderSongs => '重新排序歌曲';
 
   @override
-  String get selectSongs => 'Select songs';
+  String get selectSongs => '选择歌曲';
 
   @override
-  String get doneReordering => 'Done reordering';
+  String get doneReordering => '完成排序';
 
   @override
-  String get downloadAlbum => 'Download album';
+  String get downloadAlbum => '下载专辑';
 
   @override
-  String get downloadPlaylist => 'Download playlist';
+  String get downloadPlaylist => '下载歌单';
 
   @override
-  String get downloadedTapToRemove => 'Downloaded — tap to remove';
+  String get downloadedTapToRemove => '已下载——点击移除';
 
   @override
-  String get downloadingTapToCancel => 'Downloading — tap to cancel';
+  String get downloadingTapToCancel => '下载中——点击取消';
 
   @override
-  String get removeDownloadsTitle => 'Remove downloads?';
+  String get removeDownloadsTitle => '移除下载？';
 
   @override
   String removeAlbumDownloadsConfirm(int count, String name) {
-    return 'Remove all $count downloaded songs from \"$name\"?';
+    return '从“$name”中移除全部 $count 首已下载歌曲？';
   }
 
   @override
   String removePlaylistDownloadsConfirm(int count, String name) {
-    return 'Remove all $count downloaded songs from \"$name\"?';
+    return '从“$name”中移除全部 $count 首已下载歌曲？';
   }
 
   @override
   String queuedSongsForDownload(int count) {
-    return 'Queued $count songs for download…';
+    return '已排队 $count 首歌曲等待下载…';
   }
 
   @override
-  String get songRemovedFromPlaylist => 'Song removed from playlist';
+  String get songRemovedFromPlaylist => '歌曲已从歌单移除';
 
   @override
   String errorRemovingSong(String error) {
-    return 'Error removing song: $error';
+    return '移除歌曲出错：$error';
   }
 
   @override
   String errorReorderingSong(String error) {
-    return 'Error reordering song: $error';
+    return '排序歌曲出错：$error';
   }
 
   @override
-  String get removeSongsTitle => 'Remove songs';
+  String get removeSongsTitle => '移除歌曲';
 
   @override
   String removePlaylistSongsConfirm(int count, String name) {
-    return 'Remove $count song(s) from \"$name\"?';
+    return '从“$name”中移除 $count 首歌曲？';
   }
 
   @override
   String removedSongsFromPlaylist(int count) {
-    return 'Removed $count song(s) from playlist';
+    return '已从歌单移除 $count 首歌曲';
   }
 
   @override
-  String get alreadyInPlaylist => 'Already in playlist';
+  String get alreadyInPlaylist => '已在歌单中';
 
   @override
   String alreadyInPlaylistConfirm(String title, String playlist) {
-    return '\"$title\" is already in \"$playlist\". Do you still want to add it?';
+    return '“$title”已在“$playlist”中，仍要添加吗？';
   }
 
   @override
-  String get addAnyway => 'Add anyway';
+  String get addAnyway => '仍然添加';
 
   @override
-  String get offlineModeQuestion => 'Offline mode?';
+  String get offlineModeQuestion => '使用离线模式？';
 
   @override
-  String get drumroll => 'DRUMROLL...';
+  String get drumroll => '揭晓中...';
 
   @override
-  String get readyToDiscoverTopSong => 'Ready to discover\nyour #1 song?';
+  String get readyToDiscoverTopSong => '准备好揭晓\n你的年度第一首歌了吗？';
 
   @override
-  String get tapToBegin => 'Tap to begin';
+  String get tapToBegin => '点击开始';
 
   @override
-  String get minutesListened => 'MINUTES LISTENED';
+  String get minutesListened => '聆听分钟数';
 
   @override
-  String get totalHours => 'Total hours';
+  String get totalHours => '总小时数';
 
   @override
-  String get uniqueTracks => 'Unique tracks';
+  String get uniqueTracks => '不同曲目';
 
   @override
-  String get topSongsHeader => 'TOP SONGS';
+  String get topSongsHeader => '年度歌曲';
 
   @override
-  String get yourMostListenedSongs => 'Your most listened songs';
+  String get yourMostListenedSongs => '你听得最多的歌曲';
 
   @override
-  String get topArtistsHeader => 'TOP ARTISTS';
+  String get topArtistsHeader => '年度艺术家';
 
   @override
-  String playsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String playsCount(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count plays',
-      one: '1 play',
+      one: '播放 1 次',
+      other: '播放 $count 次',
     );
-    return '$_temp0';
   }
 
   @override
-  String get topSongBadge => 'Song #1';
+  String get topSongBadge => '年度歌曲';
 
   @override
-  String get topArtistMetric => 'Top Artist';
+  String get topArtistMetric => '年度艺术家';
 
   @override
-  String get genreMetric => 'Genre';
+  String get genreMetric => '曲风';
 
   @override
-  String get muslyPlaybackHeader => 'MUSLY PLAYBACK';
+  String get muslyPlaybackHeader => 'MUSLY 年度回顾';
 
   @override
-  String get enableMuslyConnect => 'Enable Musly Connect';
+  String get enableMuslyConnect => '启用 Musly Connect';
 
   @override
-  String get enableMuslyConnectSubtitle =>
-      'Discover nearby devices over Wi-Fi for remote control and listening sessions';
+  String get enableMuslyConnectSubtitle => '通过 Wi-Fi 发现附近设备，用于遥控和同步收听';
 
   @override
-  String get availableDevices => 'Available Devices';
+  String get availableDevices => '可用设备';
 
   @override
-  String get lanDiscoveryActive => 'LAN Discovery active • No nearby devices';
+  String get lanDiscoveryActive => '局域网发现已开启 • 附近没有设备';
 
   @override
-  String nearbyDevicesFound(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String nearbyDevicesFound(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count nearby devices found',
-      one: '1 nearby device found',
+      one: '找到 1 台附近设备',
+      other: '找到 $count 台附近设备',
     );
-    return '$_temp0';
   }
 
   @override
-  String get minutes => 'Minutes';
+  String get minutes => '分钟';
 
   @override
-  String get nowPlayingHeader => 'NOW PLAYING';
+  String get nowPlayingHeader => '正在播放';
 
   @override
-  String get privacyFirstTitle => 'Privacy First';
+  String get privacyFirstTitle => '隐私至上';
 
   @override
-  String get privacyFirstSubtitle => 'Your data stays with you. Always.';
+  String get privacyFirstSubtitle => '您的数据始终由您掌控。';
 
   @override
-  String get noDataSellingTitle => 'No Data Selling';
+  String get noDataSellingTitle => '不出售数据';
 
   @override
-  String get noDataSellingDescription =>
-      'We never sell, share, or transfer your personal data to third parties.';
+  String get noDataSellingDescription => '我们绝不向第三方出售、分享或转移您的个人数据。';
 
   @override
-  String get localFirstStorageTitle => 'Local-First Storage';
+  String get localFirstStorageTitle => '本地优先存储';
 
   @override
-  String get localFirstStorageDescription =>
-      'Your music library and credentials stay on your device.';
+  String get localFirstStorageDescription => '您的音乐库和凭据始终保留在您的设备上。';
 
   @override
-  String get privateOpenTitle => '100% Private & Open';
+  String get privateOpenTitle => '100% 私密且开放';
 
   @override
-  String get privateOpenDescription =>
-      'Musly is completely telemetry-free. No personal identifiers, usage tracking, or analytics are collected.';
+  String get privateOpenDescription => 'Musly 完全不包含遥测功能，不会收集任何个人标识、使用追踪或分析数据。';
 
   @override
-  String get readFullPrivacyPolicy => 'Read Full Privacy Policy';
+  String get readFullPrivacyPolicy => '阅读完整隐私政策';
 
   @override
-  String get viewCompleteDetailsWebsite =>
-      'View complete details on our website';
+  String get viewCompleteDetailsWebsite => '在网站上查看完整详情';
 
   @override
-  String get understandAndContinue => 'I Understand & Continue';
+  String get understandAndContinue => '我已了解，继续';
 
   @override
-  String get declineAndExit => 'Decline & Exit';
+  String get declineAndExit => '拒绝并退出';
 
   @override
-  String get exitApp => 'Exit App';
+  String get exitApp => '退出应用';
 
   @override
-  String get stop => 'Stop';
+  String get stop => '停止';
 
   @override
-  String get closeQueue => 'Close Queue';
+  String get closeQueue => '关闭队列';
 
   @override
-  String get timerOff => 'Off';
+  String get timerOff => '关闭';
 
   @override
-  String get history => 'History';
+  String get history => '历史记录';
 
   @override
-  String get searchInLibrary => 'Search in Library';
+  String get searchInLibrary => '在音乐库中搜索';
 
   @override
-  String get add => 'Add';
+  String get add => '添加';
 
   @override
-  String get clear => 'Clear';
+  String get clear => '清除';
 
   @override
-  String get back => 'Back';
+  String get back => '返回';
 
   @override
-  String get previousSlide => 'Previous';
+  String get previousSlide => '上一页';
 
   @override
-  String get nextSlide => 'Next';
+  String get nextSlide => '下一页';
 
   @override
-  String get radios => 'Radios';
+  String get radios => '电台';
 
   @override
-  String get downloads => 'Downloads';
+  String get downloads => '下载';
 
   @override
-  String get noDownloadedSongsYet => 'No downloaded songs yet';
+  String get noDownloadedSongsYet => '还没有已下载的歌曲';
 
   @override
-  String get noDownloadedAlbumsYet => 'No downloaded albums yet';
+  String get noDownloadedAlbumsYet => '还没有已下载的专辑';
 
   @override
-  String get connectedToWebStream => 'Connected to Web Stream';
+  String get connectedToWebStream => '已连接到 Web Stream';
 
   @override
-  String get allowSelfSignedCertificatesSubtitle =>
-      'Useful for internal LAN or custom self-signed SSL';
+  String get allowSelfSignedCertificatesSubtitle => '适用于局域网或自定义自签名 SSL 证书';
 
   @override
-  String get legacyAuthenticationSubtitle =>
-      'Required for older Subsonic API implementations';
+  String get legacyAuthenticationSubtitle => '旧版 Subsonic API 需要启用';
 
   @override
-  String get certificateFileSubtitle => '.crt, .pem or .cer file';
+  String get certificateFileSubtitle => '.crt、.pem 或 .cer 文件';
 
   @override
-  String get clientIdentityFileSubtitle => '.p12 or .pfx client identity file';
+  String get clientIdentityFileSubtitle => '.p12 或 .pfx 客户端身份证书文件';
 
   @override
-  String get copyError => 'Copy error';
+  String get copyError => '复制错误信息';
 
   @override
-  String get errorCopiedToClipboard => 'Error copied to clipboard';
+  String get errorCopiedToClipboard => '错误信息已复制到剪贴板';
 
   @override
-  String get failedToUpdateFavorite => 'Failed to update liked status';
+  String get failedToUpdateFavorite => '更新喜欢状态失败';
 
   @override
   String queuedSongsFromAlbumsForDownload(int songCount, int albumCount) {
-    return 'Queued $songCount songs from $albumCount albums for download…';
+    return '已将 $albumCount 张专辑中的 $songCount 首歌曲加入下载队列…';
   }
 
   @override
-  String get downloadAllAlbums => 'Download All Albums';
+  String get downloadAllAlbums => '下载全部专辑';
 
   @override
-  String get downloadAllFavorites => 'Download All Favorites';
+  String get downloadAllFavorites => '下载全部收藏';
 
   @override
-  String get downloadAll => 'Download All';
+  String get downloadAll => '全部下载';
 
   @override
-  String get createPlaylistSubtitle =>
-      'Build a custom playlist with your favorite tracks';
+  String get createPlaylistSubtitle => '用你喜欢的曲目创建专属歌单';
 
   @override
-  String get addMusicSource => 'Add Music Source';
+  String get addMusicSource => '添加音乐源';
 
   @override
-  String get addMusicSourceSubtitle =>
-      'Connect Navidrome, Jellyfin, or Web Stream';
+  String get addMusicSourceSubtitle => '连接 Navidrome、Jellyfin 或 Web Stream';
 
   @override
-  String get removeFromFavoritesTitle => 'Remove from Favorites?';
+  String get removeFromFavoritesTitle => '取消收藏？';
 
   @override
   String removeFromFavoritesConfirm(String title) {
-    return 'Do you want to remove \"$title\" from favorites?';
+    return '要将“$title”从收藏中移除吗？';
   }
 
   @override
   String failedToRemove(String error) {
-    return 'Failed to remove: $error';
+    return '移除失败：$error';
   }
 
   @override
   String streamUrlLabel(String url) {
-    return 'Stream URL: $url';
+    return '串流地址：$url';
   }
 
   @override
-  String get shuffleNewSelection => 'Shuffle New Selection';
+  String get shuffleNewSelection => '随机播放新选择';
 
   @override
-  String get sortDurationLongest => 'Duration (Longest first)';
+  String get sortDurationLongest => '时长（最长优先）';
 
   @override
-  String get connectToServer => 'Connect to Server';
+  String get connectToServer => '连接服务器';
 
   @override
-  String get renameProfile => 'Rename Profile';
+  String get renameProfile => '重命名配置';
 
   @override
-  String get addWebStream => 'Add Web Stream';
+  String get addWebStream => '添加 Web Stream';
 
   @override
-  String get addWebStreamSubtitle => 'Instant streaming with no login required';
+  String get addWebStreamSubtitle => '无需登录，即刻串流';
 
   @override
-  String get recentSearches => 'Recent Searches';
+  String get recentSearches => '最近搜索';
 
   @override
-  String get createPlaylistToGetStarted => 'Create a playlist to get started';
+  String get createPlaylistToGetStarted => '创建一个歌单开始使用吧';
 
   @override
-  String get addRadioStationsHint =>
-      'Add radio stations in your server settings to see them here.';
+  String get addRadioStationsHint => '在服务器设置中添加电台后即可在此显示。';
 
   @override
-  String get onboardingNext => 'Next';
+  String get onboardingNext => '下一步';
 
   @override
-  String get onboardingGetStarted => 'Get Started';
+  String get onboardingGetStarted => '开始使用';
 
   @override
-  String get previousSlideTooltip => 'Previous (Left Arrow)';
+  String get previousSlideTooltip => '上一页（左方向键）';
 
   @override
-  String get nextSlideTooltip => 'Next (Right Arrow / Space)';
+  String get nextSlideTooltip => '下一页（右方向键 / 空格）';
 
   @override
-  String get onboardingSlide1TitlePrefix => 'Your Music Library,\n';
+  String get onboardingSlide1TitlePrefix => '你的音乐库，\n';
 
   @override
-  String get onboardingSlide1TitleHighlight => 'In Your Pocket.';
+  String get onboardingSlide1TitleHighlight => '尽在掌中。';
 
   @override
-  String get onboardingSlide1Description =>
-      'Connect to Navidrome, Subsonic, Jellyfin, or play local files with bit-perfect lossless quality.';
+  String get onboardingSlide1Description => '连接 Navidrome、Subsonic、Jellyfin，或播放本地文件，享受无损音质。';
 
   @override
-  String get onboardingSlide1Feature1Title => 'Self-Hosted Freedom';
+  String get onboardingSlide1Feature1Title => '自托管自由';
 
   @override
-  String get onboardingSlide1Feature1Desc =>
-      'Full compatibility with Subsonic, Navidrome, and Jellyfin APIs.';
+  String get onboardingSlide1Feature1Desc => '全面兼容 Subsonic、Navidrome 和 Jellyfin API。';
 
   @override
-  String get onboardingSlide1Feature2Title => 'Local Music Support';
+  String get onboardingSlide1Feature2Title => '支持本地音乐';
 
   @override
-  String get onboardingSlide1Feature2Desc =>
-      'Play your offline collection directly without server setup.';
+  String get onboardingSlide1Feature2Desc => '无需设置服务器，直接播放你的离线音乐收藏。';
 
   @override
-  String get onboardingSlide1Feature3Title => 'Lossless Hi-Res Audio';
+  String get onboardingSlide1Feature3Title => '无损 Hi-Res 音频';
 
   @override
-  String get onboardingSlide1Feature3Desc =>
-      'Bit-perfect FLAC, ALAC, Opus, and gapless audio playback.';
+  String get onboardingSlide1Feature3Desc => '还原音质的 FLAC、ALAC、Opus 及无缝播放。';
 
   @override
-  String get onboardingSlide2TitlePrefix => 'Smart Mixes,\n';
+  String get onboardingSlide2TitlePrefix => '智能混音，\n';
 
   @override
-  String get onboardingSlide2TitleHighlight => 'Built Around You.';
+  String get onboardingSlide2TitleHighlight => '为你而生。';
 
   @override
-  String get onboardingSlide2Description =>
-      'Musly learns your listening habits on-device to craft dynamic daily mixes and surface forgotten favorites.';
+  String get onboardingSlide2Description => 'Musly 在设备端学习你的聆听习惯，打造动态每日混音，找回被遗忘的心头好。';
 
   @override
-  String get onboardingSlide2Feature1Title => 'Algorithmic Taste Profiling';
+  String get onboardingSlide2Feature1Title => '算法化口味分析';
 
   @override
-  String get onboardingSlide2Feature1Desc =>
-      'Learns play frequencies, skips, and ratings with recency decay.';
+  String get onboardingSlide2Feature1Desc => '结合播放频率、跳过和评分，并随时间衰减权重。';
 
   @override
-  String get onboardingSlide2Feature2Title => 'Personalized Daily Mixes';
+  String get onboardingSlide2Feature2Title => '个性化每日混音';
 
   @override
-  String get onboardingSlide2Feature2Desc =>
-      'Automatic Made For You, Listen Again, and Top Hits playlists.';
+  String get onboardingSlide2Feature2Desc => '自动生成“为你制作”“再次聆听”和热门精选歌单。';
 
   @override
-  String get onboardingSlide2Feature3Title => '100% On-Device Processing';
+  String get onboardingSlide2Feature3Title => '100% 设备端处理';
 
   @override
-  String get onboardingSlide2Feature3Desc =>
-      'Your listening profile stays strictly on your hardware.';
+  String get onboardingSlide2Feature3Desc => '你的听歌画像只保留在你自己的设备上。';
 
   @override
-  String get onboardingSlide3TitlePrefix => 'Completely Private.\n';
+  String get onboardingSlide3TitlePrefix => '完全私密。\n';
 
   @override
-  String get onboardingSlide3TitleHighlight => 'No Ads, No Tracking.';
+  String get onboardingSlide3TitleHighlight => '无广告，无追踪。';
 
   @override
-  String get onboardingSlide3Description =>
-      'Zero analytics, zero telemetry. Enjoy time-synced lyrics, offline downloads, and desktop sync in total privacy.';
+  String get onboardingSlide3Description => '零分析、零遥测。在完全私密的环境中享受时间同步歌词、离线下载和桌面同步。';
 
   @override
-  String get onboardingSlide3Feature1Title => 'Zero Telemetry & Tracking';
+  String get onboardingSlide3Feature1Title => '零遥测与追踪';
 
   @override
-  String get onboardingSlide3Feature1Desc =>
-      'No third-party SDKs, no trackers, no ads, completely open source.';
+  String get onboardingSlide3Feature1Desc => '无第三方 SDK、无追踪器、无广告，完全开源。';
 
   @override
-  String get onboardingSlide3Feature2Title => 'Time-Synced Lyrics';
+  String get onboardingSlide3Feature2Title => '时间同步歌词';
 
   @override
-  String get onboardingSlide3Feature2Desc =>
-      'Real-time synchronized karaoke lyrics with LRCLIB fallback.';
+  String get onboardingSlide3Feature2Desc => '实时同步卡拉 OK 歌词，支持 LRCLIB 回退。';
 
   @override
-  String get onboardingSlide3Feature3Title => 'Offline Download Manager';
+  String get onboardingSlide3Feature3Title => '离线下载管理';
 
   @override
-  String get onboardingSlide3Feature3Desc =>
-      'Cache full playlists and albums with batch downloading.';
+  String get onboardingSlide3Feature3Desc => '批量下载并缓存整个歌单和专辑。';
 
   @override
-  String get finishTour => 'Finish Tour';
+  String get finishTour => '完成导览';
 
   @override
-  String get skip => 'Skip';
+  String get skip => '跳过';
 
   @override
-  String get profileNameOptional => 'Profile Name (Optional)';
+  String get profileNameOptional => '配置名称（可选）';
 
   @override
-  String get serverUrlRequired => 'Server URL *';
+  String get serverUrlRequired => '服务器地址 *';
 
   @override
-  String get lanServerUrlOptional => 'LAN Server URL (Optional)';
+  String get lanServerUrlOptional => '局域网服务器地址（可选）';
 
   @override
-  String get usernameRequired => 'Username *';
+  String get usernameRequired => '用户名 *';
 
   @override
-  String get passwordRequired => 'Password *';
+  String get passwordRequired => '密码 *';
 
   @override
-  String get playingInSync => 'Playing in sync';
+  String get playingInSync => '同步播放中';
 
   @override
-  String get switchedBackToThisDevice => 'Switched back to this device';
+  String get switchedBackToThisDevice => '已切换回此设备';
 
   @override
   String connectedToDeviceName(String device) {
-    return 'Connected to $device';
+    return '已连接到 $device';
   }
 
   @override
-  String get whatDoYouWantToPlay => 'What do you want to play?';
+  String get whatDoYouWantToPlay => '想听点什么？';
 
   @override
-  String get noLyricsFound => 'No lyrics available';
+  String get noLyricsFound => '暂无歌词';
 
   @override
-  String get dynamicColor => 'Material You (Dynamic Color)';
+  String get dynamicColor => 'Material You（动态取色）';
 
   @override
-  String get muslyPlayback => 'Musly Playback';
+  String get muslyPlayback => 'Musly 年度回顾';
 
   @override
-  String get synthesizingUniverse => 'Synthesizing your listening universe';
+  String get synthesizingUniverse => '正在合成你的聆听宇宙';
 
   @override
-  String get getReadyForBeatDrop => 'Get ready for the beat drop...';
+  String get getReadyForBeatDrop => '准备好迎接节奏高潮...';
 
   @override
   String yourYearInSound(int year) {
-    return 'Your $year\nin Sound';
+    return '你的 $year\n音乐时光';
   }
 
   @override
-  String get yourYearInSoundSubtitle =>
-      'You explored sonic depths, relived moments, and built memories through music.';
+  String get yourYearInSoundSubtitle => '你探索了声音的深度，重温了难忘时刻，用音乐编织了回忆。';
 
   @override
-  String get yourMusicalChronotype => 'YOUR MUSICAL CHRONOTYPE';
+  String get yourMusicalChronotype => '你的音乐时间类型';
 
   @override
-  String get genreGalaxy => 'GENRE GALAXY';
+  String get genreGalaxy => '曲风星系';
 
   @override
-  String get soundsThatGuidedYou => 'The sounds that guided you';
+  String get soundsThatGuidedYou => '那些陪伴你的声音';
 
   @override
-  String get yourMusicalAnchors => 'Your musical anchors';
+  String get yourMusicalAnchors => '你的音乐锚点';
 
   @override
-  String get yourListeningPersonality => 'YOUR LISTENING PERSONALITY';
+  String get yourListeningPersonality => '你的聆听人格';
 
   @override
-  String get yourYearInReviewIsReady => 'Your Year in Review is ready!';
+  String get yourYearInReviewIsReady => '你的年度回顾已就绪！';
 
   @override
-  String get chronotypeMidnightWanderer => 'Midnight Wanderer 🌙';
+  String get chronotypeMidnightWanderer => '午夜漫游者 🌙';
 
   @override
-  String get chronotypeMidnightWandererDesc =>
-      'Your deepest music moments unfold late at night when the world is quiet.';
+  String get chronotypeMidnightWandererDesc => '当世界安静下来，你的音乐时刻才在深夜真正展开。';
 
   @override
-  String get chronotypeSunriseHarmonizer => 'Sunrise Harmonizer ☀️';
+  String get chronotypeSunriseHarmonizer => '晨曦和声者 ☀️';
 
   @override
-  String get chronotypeSunriseHarmonizerDesc =>
-      'You kickstart every morning with rhythm, setting the soundtrack for the entire day.';
+  String get chronotypeSunriseHarmonizerDesc => '你用节奏开启每一个清晨，为整天定下配乐基调。';
 
   @override
-  String get chronotypeAfternoonFlow => 'Afternoon Flow ⚡';
+  String get chronotypeAfternoonFlow => '午后律动 ⚡';
 
   @override
-  String get chronotypeAfternoonFlowDesc =>
-      'Midday is your prime listening peak, powering through your momentum with high-energy sound.';
+  String get chronotypeAfternoonFlowDesc => '正午是你聆听的黄金时段，高能量音乐助你一路向前。';
 
   @override
-  String get chronotypeTwilightLounger => 'Twilight Lounger 🌆';
+  String get chronotypeTwilightLounger => '暮色松弛者 🌆';
 
   @override
-  String get chronotypeTwilightLoungerDesc =>
-      'Evenings are made for unwinding and losing yourself in immersive album journeys.';
+  String get chronotypeTwilightLoungerDesc => '夜晚适合放松身心，沉浸在整张专辑的旅程中。';
 
   @override
-  String get archetypeLuminary => 'The Luminary';
+  String get archetypeLuminary => '音乐灯塔';
 
   @override
-  String get archetypeLuminaryBadge => 'SONIC EXPLORER';
+  String get archetypeLuminaryBadge => '声音探索者';
 
   @override
-  String get archetypeLuminaryDesc =>
-      'You shine light on diverse genres and constantly seek out fresh musical horizons.';
+  String get archetypeLuminaryDesc => '你照亮多元曲风，不断追寻全新的音乐边界。';
 
   @override
-  String get archetypeLuminaryTrait1 => 'Eclectic Taste';
+  String get archetypeLuminaryTrait1 => '品味多元';
 
   @override
-  String get archetypeLuminaryTrait2 => 'Genre Fluid';
+  String get archetypeLuminaryTrait2 => '曲风无界';
 
   @override
-  String get archetypeLuminaryTrait3 => 'High Discovery';
+  String get archetypeLuminaryTrait3 => '高探索度';
 
   @override
-  String get archetypeDevotee => 'The Devotee';
+  String get archetypeDevotee => '虔诚乐迷';
 
   @override
-  String get archetypeDevoteeBadge => 'SUPERFAN';
+  String get archetypeDevoteeBadge => '超级粉丝';
 
   @override
-  String get archetypeDevoteeDesc =>
-      'When you love an artist or album, you listen on repeat with unmatched dedication.';
+  String get archetypeDevoteeDesc => '当你爱上一张专辑或一位艺术家，就会以无比的专注反复聆听。';
 
   @override
-  String get archetypeDevoteeTrait1 => 'Deep Loyalty';
+  String get archetypeDevoteeTrait1 => '深度忠诚';
 
   @override
-  String get archetypeDevoteeTrait2 => 'Album Listener';
+  String get archetypeDevoteeTrait2 => '专辑聆听者';
 
   @override
-  String get archetypeDevoteeTrait3 => 'Emotional Bond';
+  String get archetypeDevoteeTrait3 => '情感共鸣';
 
   @override
-  String get archetypeNightOwl => 'The Night Owl';
+  String get archetypeNightOwl => '夜猫子';
 
   @override
-  String get archetypeNightOwlBadge => 'NOCTURNAL VIBES';
+  String get archetypeNightOwlBadge => '深夜氛围';
 
   @override
-  String get archetypeNightOwlDesc =>
-      'Your soul belongs to midnight soundscapes, atmospheric chords, and starry listening sessions.';
+  String get archetypeNightOwlDesc => '你的灵魂属于午夜音景、氛围和弦与星光下的聆听时光。';
 
   @override
-  String get archetypeNightOwlTrait1 => 'Atmospheric';
+  String get archetypeNightOwlTrait1 => '氛围感';
 
   @override
-  String get archetypeNightOwlTrait2 => 'Introspective';
+  String get archetypeNightOwlTrait2 => '内省';
 
   @override
-  String get archetypeNightOwlTrait3 => 'Late-Night Flow';
+  String get archetypeNightOwlTrait3 => '深夜心流';
 
   @override
-  String get archetypeSunrise => 'The Sunrise Harmonizer';
+  String get archetypeSunrise => '晨曦和声者';
 
   @override
-  String get archetypeSunriseBadge => 'ENERGY CATALYST';
+  String get archetypeSunriseBadge => '能量催化剂';
 
   @override
-  String get archetypeSunriseDesc =>
-      'You wake up the world with high vibrations and let optimistic melodies spark your day.';
+  String get archetypeSunriseDesc => '你用高涨的律动唤醒世界，让乐观的旋律点亮每一天。';
 
   @override
-  String get archetypeSunriseTrait1 => 'Uplifting';
+  String get archetypeSunriseTrait1 => '振奋人心';
 
   @override
-  String get archetypeSunriseTrait2 => 'Morning Energy';
+  String get archetypeSunriseTrait2 => '清晨活力';
 
   @override
-  String get archetypeSunriseTrait3 => 'Rhythmic Drive';
+  String get archetypeSunriseTrait3 => '节奏驱动';
 
   @override
-  String get archetypeAlchemist => 'The Sonic Alchemist';
+  String get archetypeAlchemist => '声音炼金术士';
 
   @override
-  String get archetypeAlchemistBadge => 'VIBE CURATOR';
+  String get archetypeAlchemistBadge => '氛围策展人';
 
   @override
-  String get archetypeAlchemistDesc =>
-      'You transmute everyday moments into cinematic experiences with perfectly curated soundtracks.';
+  String get archetypeAlchemistDesc => '你用精心编排的原声，把日常瞬间点化为电影般的体验。';
 
   @override
-  String get archetypeAlchemistTrait1 => 'Curator Instinct';
+  String get archetypeAlchemistTrait1 => '策展直觉';
 
   @override
-  String get archetypeAlchemistTrait2 => 'Cinematic Vibe';
+  String get archetypeAlchemistTrait2 => '电影感氛围';
 
   @override
-  String get archetypeAlchemistTrait3 => 'Mood Master';
+  String get archetypeAlchemistTrait3 => '情绪大师';
 
   @override
-  String get percentileTop05 => 'Top 0.5% Global Listener';
+  String get percentileTop05 => '全球前 0.5% 听众';
 
   @override
-  String get percentileTop1 => 'Top 1% Global Listener';
+  String get percentileTop1 => '全球前 1% 听众';
 
   @override
-  String get percentileTop5 => 'Top 5% Global Listener';
+  String get percentileTop5 => '全球前 5% 听众';
 
   @override
-  String get percentileTop10 => 'Top 10% Global Listener';
+  String get percentileTop10 => '全球前 10% 听众';
 
   @override
-  String get percentileTopAficionado => 'Top Music Aficionado';
+  String get percentileTopAficionado => '资深音乐爱好者';
 
   @override
-  String get superfanBadge01 => 'Top 0.1% Superfan';
+  String get superfanBadge01 => '前 0.1% 超级粉丝';
 
   @override
-  String get superfanBadge1 => 'Top 1% Fan';
+  String get superfanBadge1 => '前 1% 粉丝';
 
   @override
-  String get superfanBadge5 => 'Top 5% Fan';
+  String get superfanBadge5 => '前 5% 粉丝';
 
   @override
   String get tabAndroidAuto => 'Android Auto';
 
   @override
-  String get androidAutoNotSupported =>
-      'Android Auto is not supported on this device.';
+  String get androidAutoNotSupported => '此设备不支持 Android Auto。';
 
   @override
-  String get androidAutoCategories => 'Categories';
+  String get androidAutoCategories => '分类';
 
   @override
-  String get androidAutoPerformance => 'Performance';
+  String get androidAutoPerformance => '性能';
 
   @override
-  String get androidAutoShowRecent => 'Show Recent';
+  String get androidAutoShowRecent => '显示最近播放';
 
   @override
-  String get androidAutoShowFavorites => 'Show Favorites';
+  String get androidAutoShowFavorites => '显示收藏';
 
   @override
-  String get androidAutoShowAlbums => 'Show Albums';
+  String get androidAutoShowAlbums => '显示专辑';
 
   @override
-  String get androidAutoShowArtists => 'Show Artists';
+  String get androidAutoShowArtists => '显示艺术家';
 
   @override
-  String get androidAutoShowPlaylists => 'Show Playlists';
+  String get androidAutoShowPlaylists => '显示歌单';
 
   @override
-  String get androidAutoShowGenres => 'Show Genres';
+  String get androidAutoShowGenres => '显示曲风';
 
   @override
-  String get androidAutoShowRadio => 'Show Radio';
+  String get androidAutoShowRadio => '显示电台';
 
   @override
-  String get androidAutoShowDownloads => 'Show Downloads';
+  String get androidAutoShowDownloads => '显示下载';
 
   @override
-  String get androidAutoMaxItems => 'Item Limit';
+  String get androidAutoMaxItems => '项目上限';
 
   @override
-  String get androidAutoMaxItemsDesc =>
-      'Maximum number of items to load per category';
+  String get androidAutoMaxItemsDesc => '每个分类最多加载的项目数';
 
   @override
-  String get androidAutoNowPlaying => 'Now Playing';
+  String get androidAutoNowPlaying => '正在播放';
 
   @override
-  String get androidAutoRecent => 'Recent';
+  String get androidAutoRecent => '最近播放';
 
   @override
-  String get androidAutoFavorites => 'Favorites';
+  String get androidAutoFavorites => '收藏';
 
   @override
-  String get androidAutoAlbums => 'Albums';
+  String get androidAutoAlbums => '专辑';
 
   @override
-  String get androidAutoArtists => 'Artists';
+  String get androidAutoArtists => '艺术家';
 
   @override
-  String get androidAutoPlaylists => 'Playlists';
+  String get androidAutoPlaylists => '歌单';
 
   @override
-  String get androidAutoGenres => 'Genres';
+  String get androidAutoGenres => '曲风';
 
   @override
-  String get androidAutoRadio => 'Radio';
+  String get androidAutoRadio => '电台';
 
   @override
-  String get androidAutoDownloads => 'Downloads';
+  String get androidAutoDownloads => '下载';
 
   @override
-  String get androidAutoShuffle => 'Shuffle';
+  String get androidAutoShuffle => '随机播放';
 
   @override
-  String get androidAutoQueue => 'Queue';
+  String get androidAutoQueue => '播放队列';
 
   @override
-  String get androidAutoEmptyFavorites => 'No favorite songs';
+  String get androidAutoEmptyFavorites => '没有收藏的歌曲';
 
   @override
-  String get androidAutoEmptyRadio => 'No radio stations configured';
+  String get androidAutoEmptyRadio => '尚未配置电台';
 
   @override
-  String get androidAutoEmptyDownloads => 'No downloaded songs';
+  String get androidAutoEmptyDownloads => '没有已下载的歌曲';
 
   @override
-  String get androidAutoLoading => 'Loading…';
+  String get androidAutoLoading => '加载中…';
 
   @override
-  String get androidAutoOnlineStream => 'Online Stream';
+  String get androidAutoOnlineStream => '在线串流';
 
   @override
-  String get androidAutoServerSection => 'Server';
+  String get androidAutoServerSection => '服务器';
 
   @override
-  String get androidAutoDefaultServer => 'Default Server';
+  String get androidAutoDefaultServer => '默认服务器';
 
   @override
-  String get androidAutoDefaultServerDesc =>
-      'Select which server to use when you start Android Auto';
+  String get androidAutoDefaultServerDesc => '选择启动 Android Auto 时使用的服务器';
 
   @override
-  String get androidAutoUseActiveServer => 'Use app\'s active server';
+  String get androidAutoUseActiveServer => '使用应用当前服务器';
 
   @override
-  String get desktopOverlaySection => 'Desktop Overlay';
+  String get desktopOverlaySection => '桌面悬浮层';
 
   @override
   String get spotverlayTitle => 'Spotverlay';
 
   @override
-  String get spotverlayDescription =>
-      'If you want a beautiful and lightweight \"Made for Musly\" overlay, you can use Spotverlay (https://github.com/dddevid/Spotverlay)';
+  String get spotverlayDescription => '如果你想要一个美观轻量的“Made for Musly”桌面悬浮层，可以使用 Spotverlay（https://github.com/dddevid/Spotverlay）';
 
   @override
-  String get removeFromQueue => 'Remove from queue';
+  String get removeFromQueue => '从队列移除';
 
   @override
-  String get generateMoreSongs => 'Generate more songs';
+  String get generateMoreSongs => '生成更多歌曲';
 
   @override
-  String get generatingSimilarSongs => 'Finding similar songs…';
+  String get generatingSimilarSongs => '正在寻找相似歌曲…';
 
   @override
-  String similarSongsAdded(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
+  String similarSongsAdded(num count) {
+    return intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count similar songs added to queue',
-      one: '1 similar song added to queue',
+      one: '已将 1 首相似歌曲添加到队列',
+      other: '已将 $count 首相似歌曲添加到队列',
     );
-    return '$_temp0';
   }
 
   @override
-  String get noSimilarSongsFound => 'No similar songs found';
+  String get noSimilarSongsFound => '未找到相似歌曲';
 
   @override
-  String get downloadQuality => 'Download Quality';
+  String get downloadQuality => '下载音质';
 
   @override
-  String get downloadQualitySubtitle => 'Audio quality for downloaded songs';
+  String get downloadQualitySubtitle => '已下载歌曲的音频质量';
 
   @override
-  String get visualizerSection => 'Music Visualizer';
+  String get visualizerSection => '音乐可视化';
 
   @override
-  String get visualizerEnable => 'Music Visualizer';
+  String get visualizerEnable => '音乐可视化';
 
   @override
-  String get visualizerEnableSubtitle =>
-      'Show real-time audio visualization in Now Playing';
+  String get visualizerEnableSubtitle => '在正在播放页面显示实时音频可视化';
 
   @override
-  String get visualizerStyle => 'Visualizer Style';
+  String get visualizerStyle => '可视化样式';
 
   @override
-  String get visualizerStyleBars => 'Spectrum Bars';
+  String get visualizerStyleBars => '频谱柱状';
 
   @override
-  String get visualizerStyleWave => 'Waveform';
+  String get visualizerStyleWave => '波形';
 
   @override
-  String get visualizerStyleCircle => 'Radial Ring';
+  String get visualizerStyleCircle => '环形射线';
 
   @override
-  String get visualizerColorMode => 'Visualizer Colors';
+  String get visualizerColorMode => '可视化配色';
 
   @override
-  String get visualizerColorAccent => 'Accent Color';
+  String get visualizerColorAccent => '强调色';
 
   @override
-  String get visualizerColorArtwork => 'Album Artwork Palette';
+  String get visualizerColorArtwork => '专辑封面配色';
 
   @override
-  String get visualizerColorRainbow => 'Rainbow Spectrum';
+  String get visualizerColorRainbow => '彩虹色谱';
 }

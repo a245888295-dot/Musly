@@ -269,15 +269,15 @@ class _LibraryScreenState extends State<LibraryScreen> {
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
               child: Text(
-                'Sort by',
+                '排序方式',
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
             ),
-            _buildSortOptionTile(ctx, 'Recents', _SortOption.recents),
+            _buildSortOptionTile(ctx, '最近', _SortOption.recents),
             _buildSortOptionTile(
-                ctx, 'Recently added', _SortOption.recentlyAdded),
-            _buildSortOptionTile(ctx, 'Alphabetical', _SortOption.alphabetical),
-            _buildSortOptionTile(ctx, 'Creator', _SortOption.creator),
+                ctx, '最近添加', _SortOption.recentlyAdded),
+            _buildSortOptionTile(ctx, '按字母', _SortOption.alphabetical),
+            _buildSortOptionTile(ctx, '创建者', _SortOption.creator),
           ],
         ),
       ),
@@ -322,7 +322,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         _LibraryItem(
           type: _LibraryItemType.likedSongs,
           title: l10n?.likedSongs ?? 'Liked Songs',
-          subtitle: 'Playlist • Favorites',
+          subtitle: '歌单 • 收藏',
           onTap: () => _navigate(context, const FavoritesScreen()),
         ),
       );
@@ -333,7 +333,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         _LibraryItem(
           type: _LibraryItemType.downloadedSongs,
           title: l10n?.downloadedSongs ?? 'Downloaded Songs',
-          subtitle: '$downloadedCount songs saved offline',
+          subtitle: '已离线保存 $downloadedCount 首歌曲',
           onTap: () => _navigate(context, const DownloadsScreen()),
         ),
       );
@@ -347,7 +347,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           _LibraryItem(
             type: _LibraryItemType.playlist,
             title: p.name,
-            subtitle: 'Playlist • ${p.songCount ?? 0} songs',
+            subtitle: '歌单 • ${p.songCount ?? 0} 首歌曲',
             data: p,
             onTap: () => _navigate(
               context,
@@ -369,7 +369,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           _LibraryItem(
             type: _LibraryItemType.album,
             title: a.name,
-            subtitle: 'Album \u2022 ${a.artist}',
+            subtitle: '专辑 \u2022 ${a.artist}',
             data: a,
             onTap: () => _navigate(context, AlbumScreen(albumId: a.id)),
           ),
@@ -386,7 +386,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           _LibraryItem(
             type: _LibraryItemType.artist,
             title: art.name,
-            subtitle: 'Artist',
+            subtitle: '艺术家',
             data: art,
             onTap: () => _navigate(
               context,
@@ -434,7 +434,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           _LibraryItem(
             type: _LibraryItemType.song,
             title: song.title,
-            subtitle: song.artist ?? 'Unknown Artist',
+            subtitle: song.artist ?? '未知艺术家',
             data: song,
             onTap: () {
               final player =
@@ -454,7 +454,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
           _LibraryItem(
             type: _LibraryItemType.song,
             title: song.title,
-            subtitle: song.artist ?? 'Unknown Artist',
+            subtitle: song.artist ?? '未知艺术家',
             data: song,
             onTap: () {
               final player =
@@ -623,10 +623,10 @@ class _LibraryScreenState extends State<LibraryScreen> {
                               const SizedBox(width: 6),
                               Text(
                                 switch (_currentSort) {
-                                  _SortOption.recents => 'Recents',
-                                  _SortOption.recentlyAdded => 'Recently added',
-                                  _SortOption.alphabetical => 'Alphabetical',
-                                  _SortOption.creator => 'Creator',
+                                  _SortOption.recents => '最近',
+                                  _SortOption.recentlyAdded => '最近添加',
+                                  _SortOption.alphabetical => '按字母',
+                                  _SortOption.creator => '创建者',
                                 },
                                 style: const TextStyle(
                                     fontSize: 13, fontWeight: FontWeight.w600),
@@ -643,7 +643,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                           size: 18,
                         ),
                         tooltip:
-                            _isGridView ? 'Switch to List' : 'Switch to Grid',
+                            _isGridView ? '切换为列表' : '切换为网格',
                         onPressed: () =>
                             setState(() => _isGridView = !_isGridView),
                       ),

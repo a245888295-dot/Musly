@@ -426,14 +426,14 @@ class YoutubeService {
       final songs = await getAlbumSongs(playlistOrAlbumId);
       return Album(
         id: playlistOrAlbumId,
-        name: songs.isNotEmpty ? (songs.first.album ?? 'Album') : 'Album',
-        artist: songs.isNotEmpty ? songs.first.artist : 'Artist',
+        name: songs.isNotEmpty ? (songs.first.album ?? '专辑') : '专辑',
+        artist: songs.isNotEmpty ? songs.first.artist : '艺术家',
         coverArt: playlistOrAlbumId,
         songCount: songs.length,
       );
     } catch (e) {
       debugPrint('[YouTube] getAlbum error: $e');
-      return Album(id: playlistOrAlbumId, name: 'Album');
+      return Album(id: playlistOrAlbumId, name: '专辑');
     }
   }
 
@@ -571,13 +571,13 @@ class YoutubeService {
       final songs = items.map(_mapDictToSong).toList();
       return Playlist(
         id: id,
-        name: 'Web Stream Playlist',
+        name: 'Web Stream 歌单',
         songCount: songs.length,
         songs: songs,
       );
     } catch (e) {
       debugPrint('[YouTube] getPlaylist error: $e');
-      return Playlist(id: id, name: 'Playlist');
+      return Playlist(id: id, name: '歌单');
     }
   }
 
@@ -603,10 +603,10 @@ class YoutubeService {
                 await _db.insertOrUpdateSong(newSong);
                 songs.add(newSong);
               } else {
-                songs.add(Song(id: sid, title: 'Track'));
+                songs.add(Song(id: sid, title: '曲目'));
               }
             } catch (_) {
-              songs.add(Song(id: sid, title: 'Track'));
+              songs.add(Song(id: sid, title: '曲目'));
             }
           }
         }
@@ -667,7 +667,7 @@ class YoutubeService {
             final info = await _ytdlp.getVideoInfo(sid);
             final newSong = info != null
                 ? _mapDictToSong(info)
-                : Song(id: sid, title: 'Stream Track');
+                : Song(id: sid, title: '串流曲目');
             await _db.insertOrUpdateSong(newSong);
             currentSongs.add(newSong);
           }

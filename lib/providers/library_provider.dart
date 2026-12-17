@@ -244,7 +244,7 @@ class LibraryProvider extends ChangeNotifier implements AndroidAutoLibraryDelega
             loadArtists(),
           ]).timeout(
             const Duration(seconds: 5),
-            onTimeout: () => throw TimeoutException('Server not responding'),
+            onTimeout: () => throw TimeoutException('服务器无响应'),
           );
         } catch (_) {}
       }
@@ -765,7 +765,7 @@ class LibraryProvider extends ChangeNotifier implements AndroidAutoLibraryDelega
         (playlist) => playlist.id == playlistId,
         orElse: () => _cachedPlaylists.firstWhere(
           (playlist) => playlist.id == playlistId,
-          orElse: () => throw Exception('Playlist not available offline'),
+          orElse: () => throw Exception('歌单当前离线不可用'),
         ),
       );
       return _withDownloadedTracks(cached);

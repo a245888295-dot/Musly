@@ -182,7 +182,7 @@ class PlaylistImportService {
   Future<PlaylistImportPreview> fetchSpotifyPreview(String input) async {
     final id = extractSpotifyId(input);
     if (id == null) {
-      throw Exception('Link o ID playlist Spotify non valido');
+      throw Exception('Spotify 歌单链接或 ID 无效');
     }
 
     final uri = Uri.parse('https://open.spotify.com/embed/playlist/$id');
@@ -191,7 +191,7 @@ class PlaylistImportService {
     final res = await req.close();
     if (res.statusCode != 200) {
       throw Exception(
-          'Impossibile caricare la playlist da Spotify (HTTP ${res.statusCode})');
+          '无法从 Spotify 加载歌单 (HTTP ${res.statusCode})');
     }
 
     final body = await res.transform(utf8.decoder).join();
@@ -199,7 +199,7 @@ class PlaylistImportService {
             r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>')
         .firstMatch(body);
     if (match == null) {
-      throw Exception('Dati della playlist Spotify non trovati');
+      throw Exception('未找到 Spotify 歌单数据');
     }
 
     final jsonStr = match.group(1)!;
@@ -207,7 +207,7 @@ class PlaylistImportService {
     final entity = data['props']?['pageProps']?['state']?['data']?['entity']
         as Map<String, dynamic>?;
     if (entity == null) {
-      throw Exception('Playlist non trovata su Spotify');
+      throw Exception('在 Spotify 上未找到该歌单');
     }
 
     final title = entity['name'] as String? ?? 'Spotify Playlist';
@@ -242,7 +242,7 @@ class PlaylistImportService {
     }
 
     if (tracks.isEmpty) {
-      throw Exception('La playlist Spotify non contiene brani');
+      throw Exception('Spotify 歌单中没有歌曲');
     }
 
     return PlaylistImportPreview(
@@ -258,7 +258,7 @@ class PlaylistImportService {
   Future<PlaylistImportPreview> fetchYouTubeMusicPreview(String input) async {
     final playlistId = extractYouTubePlaylistId(input);
     if (playlistId == null) {
-      throw Exception('Link o ID playlist YouTube Music non valido');
+      throw Exception('YouTube Music 歌单链接或 ID 无效');
     }
 
     try {
@@ -294,7 +294,7 @@ class PlaylistImportService {
         return PlaylistImportPreview(
           source: PlaylistImportSource.youtubeMusic,
           id: playlistId,
-          title: 'YouTube Playlist',
+          title: 'YouTube 歌单',
           author: 'YouTube Music',
           coverArtUrl: tracks.isNotEmpty ? tracks.first.coverArt : null,
           tracks: tracks,
@@ -305,7 +305,7 @@ class PlaylistImportService {
     }
 
     throw Exception(
-        'Impossibile recuperare i brani della playlist da YouTube Music');
+        '无法从 YouTube Music 获取歌单歌曲');
   }
 
   Future<PlaylistImportPreview> _fetchYouTubeMusicViaBrowse(
@@ -377,8 +377,8 @@ class PlaylistImportService {
 
           if (videoId != null && videoId.toString().length == 11) {
             final flexCols = item['flexColumns'] as List? ?? [];
-            String title = 'Unknown Title';
-            String artist = 'Unknown Artist';
+            String title = '未知标题';
+            String artist = '未知艺术家';
             String? album;
             int? duration;
 
@@ -443,7 +443,7 @@ class PlaylistImportService {
     return PlaylistImportPreview(
       source: PlaylistImportSource.youtubeMusic,
       id: playlistId,
-      title: playlistTitle ?? 'YouTube Music Playlist',
+      title: playlistTitle ?? 'YouTube Music 歌单',
       author: playlistAuthor,
       coverArtUrl: playlistCover,
       tracks: tracks,
@@ -623,7 +623,7 @@ class PlaylistImportService {
     final List<Song> resolvedSongs = [];
 
     if (preview.source == PlaylistImportSource.youtubeMusic) {
-      onProgress?.call(0, total, 'Salvataggio brani in corso...');
+      onProgress?.call(0, total, '正在保存歌曲...');
       for (var i = 0; i < preview.tracks.length; i++) {
         final t = preview.tracks[i];
         final songId = t.youtubeVideoId ?? const Uuid().v4();
@@ -727,7 +727,7 @@ class PlaylistImportService {
     String? customName,
     void Function(int current, int total, String status)? onProgress,
   }) async {
-    onProgress?.call(0, 0, 'Caricamento anteprima playlist...');
+    onProgress?.call(0, 0, '正在加载歌单预览...');
     final preview = await fetchPreview(urlOrId);
     return importFromPreview(
       preview,

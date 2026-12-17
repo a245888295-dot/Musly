@@ -112,7 +112,7 @@ class AuthProvider extends ChangeNotifier {
             const Duration(seconds: 7),
             onTimeout: () {
               timedOut = true;
-              return PingResult(success: false, error: 'Connection timed out');
+              return PingResult(success: false, error: '连接超时');
             },
           );
       if (_config != targetConfig) return;
@@ -249,7 +249,7 @@ class AuthProvider extends ChangeNotifier {
       final authResponse =
           await jellyfinService.authenticate(username, password);
       if (authResponse == null) {
-        _error = 'Jellyfin authentication failed. Check your credentials.';
+        _error = 'Jellyfin 认证失败，请检查用户名和密码。';
         _state = AuthState.error;
         notifyListeners();
         return false;
@@ -258,7 +258,7 @@ class AuthProvider extends ChangeNotifier {
       final user = authResponse['User'] as Map<String, dynamic>?;
       jellyfinUserId = user?['Id'] as String?;
       if (jellyfinToken == null || jellyfinUserId == null) {
-        _error = 'Jellyfin returned an unexpected response.';
+        _error = 'Jellyfin 返回了意外的响应。';
         _state = AuthState.error;
         notifyListeners();
         return false;
@@ -310,7 +310,7 @@ class AuthProvider extends ChangeNotifier {
         return true;
       } else {
         _error =
-            _formatError(pingResult.error ?? 'Failed to connect to server');
+            _formatError(pingResult.error ?? '连接服务器失败');
         _state = AuthState.error;
         notifyListeners();
         return false;
@@ -330,35 +330,35 @@ class AuthProvider extends ChangeNotifier {
         errorString.contains('Connection failed') ||
         errorString.contains('connection errored') ||
         errorString.contains('Cannot connect')) {
-      return 'Cannot connect to server. Check the URL and your internet connection.';
+      return '无法连接到服务器，请检查地址和网络连接。';
     }
     if (errorString.contains('TlsException') ||
         errorString.contains('CERT_') ||
         errorString.contains('certificate') ||
         errorString.contains('Client Certificate')) {
-      return 'Certificate or TLS error. Check your custom CA or client certificate file and password.';
+      return '证书或 TLS 错误，请检查自定义 CA 或客户端证书文件及密码。';
     }
     if (errorString.contains('HandshakeException') ||
         errorString.contains('CERTIFICATE_VERIFY_FAILED') ||
         errorString.contains('SSL certificate')) {
-      return 'SSL certificate error. Enable "Allow Self-Signed Certificates" for custom CA servers.';
+      return 'SSL 证书错误。请为自定义 CA 服务器启用“允许自签名证书”。';
     }
     if (errorString.contains('TimeoutException') ||
         errorString.contains('timed out')) {
-      return 'Connection timed out. Check your server URL.';
+      return '连接超时，请检查服务器地址。';
     }
     if (errorString.contains('FormatException')) {
-      return 'Invalid server URL format.';
+      return '服务器地址格式无效。';
     }
     if (errorString.contains('401') ||
         errorString.contains('Unauthorized') ||
         errorString.contains('Invalid username or password')) {
-      return 'Invalid username or password.';
+      return '用户名或密码错误。';
     }
     if (errorString.contains('404') ||
         errorString.contains('Not Found') ||
         errorString.contains('Server not found')) {
-      return 'Server not found. Check your URL path.';
+      return '未找到服务器，请检查 URL 路径。';
     }
 
     return errorString

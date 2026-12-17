@@ -163,7 +163,7 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
         ],
         const SizedBox(height: 24),
         SettingsSectionCard(
-          title: 'LAYOUT',
+          title: '布局',
           children: [
             _buildLayoutModeSelector(),
           ],
@@ -184,7 +184,7 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
         ),
         const SizedBox(height: 24),
         SettingsSectionCard(
-          title: 'ARTWORK',
+          title: '封面',
           children: [
             _buildArtworkResolutionSelector(),
           ],
@@ -859,7 +859,7 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
                         Text(
                           AppLocalizations.of(context)
                                   ?.communityTranslationsSubtitle ??
-                              'Translations are provided by the community on Crowdin',
+                              '翻译由社区在 Crowdin 上提供',
                           style: TextStyle(
                             fontSize: 12,
                             color: context.isDark
@@ -966,14 +966,14 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
 
   Widget _buildLayoutModeSelector() {
     final options = {
-      'auto': 'Auto (Responsive)',
-      'mobile': 'Mobile (Bottom Bar)',
-      'desktop': 'Desktop (Sidebar)',
+      'auto': '自动（自适应）',
+      'mobile': '移动端（底部栏）',
+      'desktop': '桌面端（侧边栏）',
     };
     return ListTile(
       contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-      title: const Text('Layout Mode'),
-      subtitle: const Text('Choose between responsive, mobile, or desktop interface'),
+      title: const Text('布局模式'),
+      subtitle: const Text('在自适应、移动端或桌面端界面之间选择'),
       trailing: DropdownButtonHideUnderline(
         child: DropdownButton<String>(
           value: _layoutMode,
@@ -996,13 +996,13 @@ class _SettingsDisplayTabState extends State<SettingsDisplayTab> {
 
   Widget _buildArtworkResolutionSelector() {
     final options = {
-      'low': 'Low (300px)',
-      'normal': 'Normal (600px)',
-      'high': 'High (Original)',
+      'low': '低 (300px)',
+      'normal': '标准 (600px)',
+      'high': '高（原始）',
     };
     return ListTile(
       contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-      title: const Text('Artwork Resolution'),
+      title: const Text('封面分辨率'),
       trailing: DropdownButtonHideUnderline(
         child: DropdownButton<String>(
           value: _artworkResolution,

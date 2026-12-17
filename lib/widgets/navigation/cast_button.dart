@@ -39,16 +39,16 @@ class CastButton extends StatelessWidget {
     if (castState == CastState.connected) {
       icon = Icons.cast_connected;
       color = Theme.of(context).colorScheme.primary;
-      tooltip = 'Cast: Connected';
+      tooltip = '投屏：已连接';
     } else if (upnpConnected) {
       icon = Icons.speaker_group;
       color = Theme.of(context).colorScheme.primary;
       tooltip =
-          'DLNA: ${context.read<UpnpService>().connectedDevice?.friendlyName ?? "device"}';
+          'DLNA：${context.read<UpnpService>().connectedDevice?.friendlyName ?? "设备"}';
     } else {
       icon = Icons.cast;
       color = iconColor ?? Colors.white;
-      tooltip = 'Connect to a Device';
+      tooltip = '连接设备';
     }
 
     return IconButton(
@@ -91,11 +91,11 @@ class CastButton extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Casting',
+                    '正在投屏',
                     style: const TextStyle(fontSize: 18),
                   ),
                   Text(
-                    castService.deviceName ?? 'Unknown Device',
+                    castService.deviceName ?? '未知设备',
                     style: TextStyle(
                       fontSize: 14,
                       fontWeight: FontWeight.normal,
@@ -267,7 +267,7 @@ class CastButton extends StatelessWidget {
                     style: const TextStyle(fontSize: 18),
                   ),
                   Text(
-                    device?.friendlyName ?? 'Unknown Device',
+                    device?.friendlyName ?? '未知设备',
                     style: TextStyle(
                       fontSize: 14,
                       fontWeight: FontWeight.normal,
@@ -310,8 +310,8 @@ class CastButton extends StatelessWidget {
               builder: (context, us, _) {
                 if (us.volume < 0) {
                   return Text(
-                    'Playback is being sent to this DLNA device. '
-                    'Use Musly\'s player controls to manage playback.',
+                    '播放正在发送到此 DLNA 设备。'
+                    '请使用 Musly 的播放控制进行管理。',
                     style: TextStyle(
                       fontSize: 13,
                       color: isDark
@@ -369,7 +369,7 @@ class CastButton extends StatelessWidget {
               color: Color(0xFFFF3B30),
             ),
             label: const Text(
-              'Disconnect',
+              '断开连接',
               style: TextStyle(color: Color(0xFFFF3B30)),
             ),
           ),

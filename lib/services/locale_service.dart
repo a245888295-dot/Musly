@@ -232,7 +232,7 @@ class LocaleService extends ChangeNotifier {
     'pt': 46,
     'ru': 46,
     'sv': 45,
-    'zh': 40,
+    'zh': 100,
     'de': 36,
     'sq': 21,
     'ro': 10,

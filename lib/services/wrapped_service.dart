@@ -235,7 +235,7 @@ class WrappedService {
 
     if (artistCounts.isEmpty && allLibrarySongs.isNotEmpty) {
       for (final s in allLibrarySongs.take(5)) {
-        final art = s.artist ?? 'Featured Artist';
+        final art = s.artist ?? '特邀艺术家';
         artistCounts[art] = (artistCounts[art] ?? 0) + 10;
         if (s.coverArt != null && s.coverArt!.isNotEmpty) {
           artistCovers[art] = s.coverArt;
@@ -285,7 +285,7 @@ class WrappedService {
     final totalGenrePlays =
         sortedGenres.fold<int>(0, (sum, e) => sum + e.value);
     final topGenre =
-        sortedGenres.isNotEmpty ? sortedGenres.first.key : 'Eclectic Mix';
+        sortedGenres.isNotEmpty ? sortedGenres.first.key : '多元混音';
 
     final genrePalette = [
       const Color(0xFFFA243C),
@@ -329,30 +329,30 @@ class WrappedService {
     });
 
     String chronotypeId = 'midnight_wanderer';
-    String chronotypeName = 'Midnight Wanderer 🌙';
+    String chronotypeName = '午夜漫游者 🌙';
     String chronotypeDesc =
-        'Your deepest music moments unfold late at night when the world is quiet.';
+        '当世界安静下来，你的音乐时刻才在深夜真正展开。';
 
     if (morningPlays >= nightPlays &&
         morningPlays >= afternoonPlays &&
         morningPlays >= eveningPlays &&
         morningPlays > 0) {
       chronotypeId = 'sunrise_harmonizer';
-      chronotypeName = 'Sunrise Harmonizer ☀️';
+      chronotypeName = '晨曦和声者 ☀️';
       chronotypeDesc =
-          'You kickstart every morning with rhythm, setting the soundtrack for the entire day.';
+          '你用节奏开启每一个清晨，为整天定下配乐基调。';
     } else if (afternoonPlays >= nightPlays &&
         afternoonPlays >= eveningPlays &&
         afternoonPlays > 0) {
       chronotypeId = 'afternoon_flow';
-      chronotypeName = 'Afternoon Flow ⚡';
+      chronotypeName = '午后律动 ⚡';
       chronotypeDesc =
-          'Midday is your prime listening peak, powering through your momentum with high-energy sound.';
+          '正午是你聆听的黄金时段，高能量音乐助你一路向前。';
     } else if (eveningPlays >= nightPlays && eveningPlays > 0) {
       chronotypeId = 'twilight_lounger';
-      chronotypeName = 'Twilight Lounger 🌆';
+      chronotypeName = '暮色松弛者 🌆';
       chronotypeDesc =
-          'Evenings are made for unwinding and losing yourself in immersive album journeys.';
+          '夜晚适合放松身心，沉浸在整张专辑的旅程中。';
     }
 
     final totalSongs = profiles.isNotEmpty ? profiles.length : topSongs.length;
@@ -366,13 +366,13 @@ class WrappedService {
     if (totalArtists > 20 && sortedGenres.length >= 4) {
       archetype = const PersonalityArchetype(
         id: 'luminary',
-        name: 'The Luminary',
+        name: '音乐灯塔',
         emoji: '✨',
-        badge: 'SONIC EXPLORER',
-        title: 'The Luminary',
+        badge: '声音探索者',
+        title: '音乐灯塔',
         description:
-            'You shine light on diverse genres and constantly seek out fresh musical horizons.',
-        traits: ['Eclectic Taste', 'Genre Fluid', 'High Discovery'],
+            '你照亮多元曲风，不断追寻全新的音乐边界。',
+        traits: ['品味多元', '曲风无界', '高探索度'],
         gradientColors: [
           Color(0xFFFF007A),
           Color(0xFF7928CA),
@@ -383,13 +383,13 @@ class WrappedService {
         (topArtists.isNotEmpty && topArtists.first.playCount > 25)) {
       archetype = const PersonalityArchetype(
         id: 'devotee',
-        name: 'The Devotee',
+        name: '虔诚乐迷',
         emoji: '💎',
-        badge: 'SUPERFAN',
-        title: 'The Devotee',
+        badge: '超级粉丝',
+        title: '虔诚乐迷',
         description:
-            'When you love an artist or album, you listen on repeat with unmatched dedication.',
-        traits: ['Deep Loyalty', 'Album Listener', 'Emotional Bond'],
+            '当你爱上一张专辑或一位艺术家，就会以无比的专注反复聆听。',
+        traits: ['深度忠诚', '专辑聆听者', '情感共鸣'],
         gradientColors: [
           Color(0xFFFA243C),
           Color(0xFFFF8C00),
@@ -399,13 +399,13 @@ class WrappedService {
     } else if (nightPlays > (morningPlays + afternoonPlays) * 0.8) {
       archetype = const PersonalityArchetype(
         id: 'night_owl',
-        name: 'The Night Owl',
+        name: '夜猫子',
         emoji: '🌙',
-        badge: 'NOCTURNAL VIBES',
-        title: 'The Night Owl',
+        badge: '深夜氛围',
+        title: '夜猫子',
         description:
-            'Your soul belongs to midnight soundscapes, atmospheric chords, and starry listening sessions.',
-        traits: ['Atmospheric', 'Introspective', 'Late-Night Flow'],
+            '你的灵魂属于午夜音景、氛围和弦与星光下的聆听时光。',
+        traits: ['氛围感', '内省', '深夜心流'],
         gradientColors: [
           Color(0xFF4A00E0),
           Color(0xFF8E2DE2),
@@ -415,13 +415,13 @@ class WrappedService {
     } else if (morningPlays > afternoonPlays) {
       archetype = const PersonalityArchetype(
         id: 'sunrise_harmonizer',
-        name: 'The Sunrise Harmonizer',
+        name: '晨曦和声者',
         emoji: '☀️',
-        badge: 'ENERGY CATALYST',
-        title: 'The Sunrise Harmonizer',
+        badge: '能量催化剂',
+        title: '晨曦和声者',
         description:
-            'You wake up the world with high vibrations and let optimistic melodies spark your day.',
-        traits: ['Uplifting', 'Morning Energy', 'Rhythmic Drive'],
+            '你用高涨的律动唤醒世界，让乐观的旋律点亮每一天。',
+        traits: ['振奋人心', '清晨活力', '节奏驱动'],
         gradientColors: [
           Color(0xFFFF512F),
           Color(0xFFDD2476),
@@ -431,13 +431,13 @@ class WrappedService {
     } else {
       archetype = const PersonalityArchetype(
         id: 'alchemist',
-        name: 'The Sonic Alchemist',
+        name: '声音炼金术士',
         emoji: '🔮',
-        badge: 'VIBE CURATOR',
-        title: 'The Sonic Alchemist',
+        badge: '氛围策展人',
+        title: '声音炼金术士',
         description:
-            'You transmute everyday moments into cinematic experiences with perfectly curated soundtracks.',
-        traits: ['Curator Instinct', 'Cinematic Vibe', 'Mood Master'],
+            '你用精心编排的原声，把日常瞬间点化为电影般的体验。',
+        traits: ['策展直觉', '电影感氛围', '情绪大师'],
         gradientColors: [
           Color(0xFF11998E),
           Color(0xFF38EF7D),

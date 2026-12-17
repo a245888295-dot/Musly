@@ -419,7 +419,7 @@ class _NowPlayingScreenState extends State<NowPlayingScreen>
                                     : Text(
                                         AppLocalizations.of(context)
                                                 ?.noLyricsFound ??
-                                            "No lyrics available",
+                                            "暂无歌词",
                                         style: const TextStyle(
                                             color: Colors.white70,
                                             fontSize: 18),
@@ -735,7 +735,7 @@ class _NowPlayingScreenState extends State<NowPlayingScreen>
             ),
           ),
           IconButton(
-            tooltip: isStarred ? 'Remove from favorites' : 'Add to favorites',
+            tooltip: isStarred ? '取消收藏' : '添加到收藏',
             icon: Icon(
               isStarred
                   ? Icons.favorite_rounded
@@ -751,7 +751,7 @@ class _NowPlayingScreenState extends State<NowPlayingScreen>
             },
           ),
           IconButton(
-            tooltip: 'Add to playlist',
+            tooltip: '添加到歌单',
             icon: Icon(
               Icons.add_circle_outline_rounded,
               color: Colors.white70,
@@ -821,7 +821,7 @@ class _NowPlayingScreenState extends State<NowPlayingScreen>
                     if (context.mounted) {
                       ScaffoldMessenger.of(context).showSnackBar(
                         SnackBar(
-                          content: Text('Failed to set rating: $e'),
+                          content: Text('设置评分失败：$e'),
                           duration: const Duration(seconds: 2),
                         ),
                       );

@@ -197,7 +197,7 @@ class LocalMusicService extends ChangeNotifier {
     if (Platform.isAndroid || Platform.isIOS) {
       try {
         final result = await FilePicker.platform.getDirectoryPath(
-          dialogTitle: 'Select Music Folder',
+          dialogTitle: '选择音乐文件夹',
         );
         if (result != null) {
           final added = await addCustomScanPath(result);

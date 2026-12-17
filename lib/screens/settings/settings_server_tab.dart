@@ -120,7 +120,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
             gradientColors: const [Color(0xFF007AFF), Color(0xFF5856D6)],
             icon: Icons.link_rounded,
             title: l10n.lidarrHost,
-            subtitle: _lidarr.host.isNotEmpty ? _lidarr.host : 'Not set',
+            subtitle: _lidarr.host.isNotEmpty ? _lidarr.host : '未设置',
             trailing: const Icon(Icons.edit_rounded, size: 18),
             onTap: () => _showHostDialog(context, l10n),
           ),
@@ -131,7 +131,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
             title: l10n.lidarrApiKey,
             subtitle: _lidarr.apiKey.isNotEmpty
                 ? '••••••••${_lidarr.apiKey.length > 4 ? _lidarr.apiKey.substring(_lidarr.apiKey.length - 4) : ""}'
-                : 'Not set',
+                : '未设置',
             trailing: const Icon(Icons.edit_rounded, size: 18),
             onTap: () => _showApiKeyDialog(context, l10n),
           ),
@@ -150,7 +150,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
             title: l10n.testConnection,
             subtitle: _isTestingLidarr
                 ? l10n.testingConnection
-                : (_lidarrTestStatus ?? 'Check Lidarr server accessibility'),
+                : (_lidarrTestStatus ?? '检查 Lidarr 服务器连通性'),
             trailing: _isTestingLidarr
                 ? const SizedBox(
                     width: 18,
@@ -235,7 +235,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
         content: TextField(
           controller: controller,
           decoration: const InputDecoration(
-            hintText: 'Enter Lidarr API Key',
+            hintText: '输入 Lidarr API 密钥',
           ),
           autofocus: true,
         ),
@@ -452,7 +452,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
                         color: isDark ? Colors.white54 : Colors.black45),
                     const SizedBox(width: 4),
                     Text(
-                      'LAN: ${config.lanUrl}',
+                      '局域网：${config.lanUrl}',
                       style: TextStyle(
                         fontSize: 11,
                         color: isDark ? Colors.white54 : Colors.black45,

@@ -278,7 +278,7 @@ class LibraryDatabaseService {
     final songMap = {for (final m in maps) m['id'] as String: _songFromMap(m)};
 
     return ids
-        .map((id) => songMap[id] ?? Song(id: id, title: 'Unknown Track'))
+        .map((id) => songMap[id] ?? Song(id: id, title: '未知曲目'))
         .toList();
   }
 
@@ -622,7 +622,7 @@ class LibraryDatabaseService {
       songList ??= songIdsStr
           .split(',')
           .where((id) => id.isNotEmpty)
-          .map((id) => Song(id: id, title: 'Track'))
+          .map((id) => Song(id: id, title: '曲目'))
           .toList();
     }
     return Playlist(

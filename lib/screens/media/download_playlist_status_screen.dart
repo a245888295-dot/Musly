@@ -100,7 +100,7 @@ class DownloadPlaylistStatusScreen extends StatelessWidget {
                         ],
                       )
                     : Text(
-                        '$total songs',
+                        '$total 首歌曲',
                         style: TextStyle(
                           fontSize: 13,
                           color: Theme.of(context)

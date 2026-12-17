@@ -117,7 +117,7 @@ class _DesktopPlayerBarState extends State<DesktopPlayerBar> {
                                   ),
                                   const SizedBox(width: 6),
                                   const Text(
-                                    'LIVE',
+                                    '直播',
                                     style: TextStyle(
                                       color: Color(0xFFB3B3B3),
                                       fontSize: 10,
@@ -373,7 +373,7 @@ class _DesktopPlayerBarState extends State<DesktopPlayerBar> {
                               ? const Color(0xFFFA243C)
                               : const Color(0xFF6B7280),
                         ),
-                        tooltip: 'Lyrics',
+                        tooltip: '歌词',
                         visualDensity: VisualDensity.compact,
                         padding: const EdgeInsets.all(6),
                         constraints: const BoxConstraints(),
@@ -394,7 +394,7 @@ class _DesktopPlayerBarState extends State<DesktopPlayerBar> {
                               ? const Color(0xFFFA243C)
                               : const Color(0xFF6B7280),
                         ),
-                        tooltip: isQueueOpen ? 'Hide Queue' : 'Queue',
+                        tooltip: isQueueOpen ? '隐藏队列' : '播放队列',
                         visualDensity: VisualDensity.compact,
                         padding: const EdgeInsets.all(6),
                         constraints: const BoxConstraints(),
@@ -667,7 +667,7 @@ class _VolumeControl extends StatelessWidget {
                 color: const Color(0xFF6B7280),
               ),
               onPressed: provider.toggleMute,
-              tooltip: isMuted ? 'Unmute' : 'Mute',
+              tooltip: isMuted ? '取消静音' : '静音',
               visualDensity: VisualDensity.compact,
               padding: const EdgeInsets.all(6),
               constraints: const BoxConstraints(),

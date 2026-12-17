@@ -529,7 +529,7 @@ class AndroidAutoService {
     return genres.take(_maxItemsPerCategory).map((g) => _browsableItem(
       id: '$_prefixGenre${Uri.encodeComponent(g.value)}',
       title: g.value,
-      displaySubtitle: '${g.songCount} brani',
+      displaySubtitle: '${g.songCount} 首歌曲',
       iconUri: _androidResourceUri('ic_auto_genres'),
     )).toList();
   }
@@ -867,7 +867,7 @@ class AndroidAutoService {
     return MediaItem(
       id: '$_prefixPlaylist${playlist.id}',
       title: playlist.name,
-      displaySubtitle: '${playlist.songCount} brani',
+      displaySubtitle: '${playlist.songCount} 首歌曲',
       artUri: _tryArtUri(artUrl),
       playable: false,
     );

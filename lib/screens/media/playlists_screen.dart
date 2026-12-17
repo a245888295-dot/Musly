@@ -184,7 +184,7 @@ class _PlaylistTile extends StatelessWidget {
         overflow: TextOverflow.ellipsis,
       ),
       subtitle: Text(
-        '${playlist.songCount ?? 0} songs',
+        '${playlist.songCount ?? 0} 首歌曲',
         style: theme.textTheme.bodySmall,
       ),
       trailing: Row(

@@ -47,7 +47,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
       if (libraryProvider.isLocalOnlyMode) {
         artist = libraryProvider.artists.firstWhere(
           (a) => a.id == widget.artistId,
-          orElse: () => Artist(id: widget.artistId, name: 'Unknown Artist'),
+          orElse: () => Artist(id: widget.artistId, name: '未知艺术家'),
         );
         albums = await libraryProvider.getArtistAlbums(widget.artistId);
 
@@ -90,7 +90,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
           if (songMatch.isNotEmpty) {
             artist = Artist(
               id: widget.artistId,
-              name: songMatch.first.artist ?? 'Unknown Artist',
+              name: songMatch.first.artist ?? '未知艺术家',
             );
           }
         }
@@ -98,7 +98,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
         if (albums.isNotEmpty) {
           artist ??= Artist(
             id: widget.artistId,
-            name: albums.first.artist ?? 'Unknown Artist',
+            name: albums.first.artist ?? '未知艺术家',
           );
         }
 
@@ -174,7 +174,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
       if (!mounted) return;
 
       final addedToQueueMessage =
-          loc?.addedArtistToQueue ?? 'Added artist to Queue';
+          loc?.addedArtistToQueue ?? '已将艺术家添加到播放队列';
       messenger.showSnackBar(
         SnackBar(
           content: Text(addedToQueueMessage),
@@ -185,7 +185,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
       if (!mounted) return;
 
       final addedToQueueErrorMessage =
-          loc?.addedArtistToQueueError ?? 'Failed adding artist to Queue';
+          loc?.addedArtistToQueueError ?? '添加艺术家到播放队列失败';
       messenger.showSnackBar(
         SnackBar(
           content: Text(addedToQueueErrorMessage),
@@ -497,7 +497,7 @@ class _ArtistScreenState extends State<ArtistScreen> {
                               _artistInfo!.biography!.isNotEmpty) ...[
                             const SizedBox(height: 32),
                             Text(
-                              'About ${_artist!.name}',
+                              '关于 ${_artist!.name}',
                               style: theme.textTheme.headlineSmall,
                             ),
                             const SizedBox(height: 12),

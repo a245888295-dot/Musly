@@ -227,13 +227,13 @@ class _SongCollectionScreenState extends State<SongCollectionScreen> {
     final l10n = AppLocalizations.of(context);
     switch (widget.type) {
       case SongCollectionType.allSongs:
-        return l10n?.songs ?? 'All Songs';
+        return l10n?.songs ?? '全部歌曲';
       case SongCollectionType.madeForYou:
-        return 'Made For You';
+        return '为你制作';
       case SongCollectionType.history:
-        return 'Listening History';
+        return '播放历史';
       case SongCollectionType.custom:
-        return 'Songs';
+        return '歌曲';
     }
   }
 

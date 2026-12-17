@@ -166,20 +166,20 @@ class _LoginScreenState extends State<LoginScreen> {
         icon = CupertinoIcons.lock_slash;
         color = const Color(0xFFFF9500);
         if (!_allowSelfSignedCertificates) {
-          hint = 'Try enabling "Allow Self-Signed Certificates" below.';
+          hint = '请尝试在下方启用“允许自签名证书”。';
         }
       case _LoginErrorType.credentials:
         icon = CupertinoIcons.person_badge_minus;
         color = AppTheme.brandRed;
-        hint = 'Check your username and password and try again.';
+        hint = '请检查用户名和密码后重试。';
       case _LoginErrorType.notFound:
         icon = CupertinoIcons.question_circle;
         color = const Color(0xFFFF9500);
-        hint = 'Verify the server URL path (e.g. /navidrome, /airsonic).';
+        hint = '请检查服务器 URL 路径（例如 /navidrome、/airsonic）。';
       case _LoginErrorType.timeout:
         icon = CupertinoIcons.timer;
         color = const Color(0xFFFF9500);
-        hint = 'The server took too long to respond. Check your network.';
+        hint = '服务器响应超时，请检查网络连接。';
       case _LoginErrorType.connection:
         icon = CupertinoIcons.wifi_slash;
         color = const Color(0xFFFF9500);
@@ -226,7 +226,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   icon: Icon(Icons.copy_rounded,
                       size: 16, color: color.withValues(alpha: 0.7)),
                   tooltip:
-                      AppLocalizations.of(context)?.copyError ?? 'Copy error',
+                      AppLocalizations.of(context)?.copyError ?? '复制错误',
                   padding: EdgeInsets.zero,
                   constraints:
                       const BoxConstraints(minWidth: 28, minHeight: 28),
@@ -237,7 +237,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         content: Text(
                           AppLocalizations.of(context)
                                   ?.errorCopiedToClipboard ??
-                              'Error copied to clipboard',
+                              '错误信息已复制到剪贴板',
                         ),
                         duration: const Duration(seconds: 2),
                         behavior: SnackBarBehavior.floating,
@@ -274,8 +274,8 @@ class _LoginScreenState extends State<LoginScreen> {
                   },
                   child: Text(
                     Platform.isIOS || Platform.isAndroid
-                        ? 'Tap to enable self-signed certificates'
-                        : 'Click to enable self-signed certificates',
+                        ? '点击启用自签名证书'
+                        : '点击启用自签名证书',
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: color,
                       fontWeight: FontWeight.w600,
@@ -332,7 +332,7 @@ class _LoginScreenState extends State<LoginScreen> {
       final result = await FilePicker.platform.pickFiles(
         type: FileType.custom,
         allowedExtensions: ['p12', 'pfx', 'pem'],
-        dialogTitle: 'Select Client Certificate',
+        dialogTitle: '选择客户端证书',
       );
       if (result != null && result.files.single.path != null) {
         setState(() {
@@ -362,7 +362,7 @@ class _LoginScreenState extends State<LoginScreen> {
       final result = await FilePicker.platform.pickFiles(
         type: FileType.custom,
         allowedExtensions: ['pem', 'crt', 'cer', 'p12', 'pfx', 'der'],
-        dialogTitle: 'Select TLS/SSL Certificate',
+        dialogTitle: '选择 TLS/SSL 证书',
       );
 
       if (result != null && result.files.single.path != null) {
@@ -427,7 +427,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
     if (!success && mounted) {
       setState(
-        () => _loginError = authProvider.error ?? 'Failed to connect to server',
+        () => _loginError = authProvider.error ?? '连接服务器失败',
       );
     }
   }
@@ -454,7 +454,7 @@ class _LoginScreenState extends State<LoginScreen> {
       setState(() {
         _isScanning = true;
         _scanProgress = 0.0;
-        _scanStatus = 'Select your music files...';
+        _scanStatus = '请选择你的音乐文件...';
       });
       try {
         final added = await localService.pickAndAddFiles();
@@ -467,7 +467,7 @@ class _LoginScreenState extends State<LoginScreen> {
             ScaffoldMessenger.of(context).showSnackBar(
               SnackBar(
                 content: Text(added == 0
-                    ? 'No files selected. Tap "Use Local Files" and pick your music files.'
+                    ? '未选择文件。请点击“使用本地文件”并选择音乐文件。'
                     : AppLocalizations.of(context)!.noMusicFilesFound),
                 backgroundColor: Colors.orange,
               ),
@@ -483,7 +483,7 @@ class _LoginScreenState extends State<LoginScreen> {
     setState(() {
       _isScanning = true;
       _scanProgress = 0.0;
-      _scanStatus = 'Starting scan...';
+      _scanStatus = '正在开始扫描...';
     });
 
     void updateProgress() {
@@ -664,7 +664,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                   const SizedBox(width: 12),
                                   Expanded(
                                     child: Text(
-                                      'Play audio files directly from this device without connecting to any remote server.',
+                                      '直接播放本设备上的音频文件，无需连接任何远程服务器。',
                                       style: TextStyle(
                                         fontSize: 13,
                                         color:
@@ -697,7 +697,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                   label: Text(
                                     _isScanning
                                         ? _scanStatus
-                                        : 'Scan & Play Local Files',
+                                        : '扫描并播放本地文件',
                                     style: const TextStyle(
                                       fontSize: 15,
                                       fontWeight: FontWeight.w600,
@@ -748,7 +748,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               const SizedBox(width: 10),
                               Expanded(
                                 child: Text(
-                                  'Web Stream streams music directly online. No account required — tap Connect to start.',
+                                  'Web Stream 直接在线播放音乐，无需账号——点击“连接”即可开始。',
                                   style: TextStyle(
                                     fontSize: 13,
                                     color: Theme.of(context).brightness ==
@@ -773,7 +773,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           decoration: InputDecoration(
                             labelText:
                                 AppLocalizations.of(context)?.serverUrl ??
-                                    'Server URL',
+                                    '服务器地址',
                             hintText: _serverFamily == 'jellyfin'
                                 ? 'https://jellyfin.example.com'
                                 : 'https://your-server.com',
@@ -784,7 +784,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                           validator: (value) {
                             if (value == null || value.trim().isEmpty) {
-                              return 'Please enter server URL';
+                              return '请输入服务器地址';
                             }
                             final url = value.trim();
                             if (!url.startsWith('http://') &&
@@ -814,7 +814,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 const SizedBox(width: 8),
                                 Expanded(
                                   child: Text(
-                                    'Insecure HTTP: Passwords and streaming traffic are not encrypted over public networks. HTTPS is recommended.',
+                                    '不安全的 HTTP：密码和串流流量在公共网络上未加密，建议使用 HTTPS。',
                                     style: TextStyle(
                                       fontSize: 12,
                                       color: theme.brightness == Brightness.dark
@@ -837,7 +837,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               _passwordFocusNode.requestFocus(),
                           decoration: InputDecoration(
                             labelText: AppLocalizations.of(context)?.username ??
-                                'Username',
+                                '用户名',
                             prefixIcon: const Icon(CupertinoIcons.person),
                             border: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(12),
@@ -845,7 +845,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                           validator: (value) {
                             if (value == null || value.trim().isEmpty) {
-                              return 'Please enter username';
+                              return '请输入用户名';
                             }
                             return null;
                           },
@@ -861,7 +861,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           },
                           decoration: InputDecoration(
                             labelText: AppLocalizations.of(context)?.password ??
-                                'Password',
+                                '密码',
                             prefixIcon: const Icon(CupertinoIcons.lock),
                             suffixIcon: IconButton(
                               icon: Icon(
@@ -881,7 +881,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                           validator: (value) {
                             if (value == null || value.isEmpty) {
-                              return 'Please enter password';
+                              return '请输入密码';
                             }
                             return null;
                           },
@@ -906,11 +906,11 @@ class _LoginScreenState extends State<LoginScreen> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    'Legacy Authentication',
+                                    '旧版认证',
                                     style: theme.textTheme.bodyMedium,
                                   ),
                                   Text(
-                                    'Use for older Subsonic servers',
+                                    '适用于旧版 Subsonic 服务器',
                                     style: theme.textTheme.bodySmall,
                                   ),
                                 ],
@@ -939,11 +939,11 @@ class _LoginScreenState extends State<LoginScreen> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    'Allow Self-Signed Certificates',
+                                    '允许自签名证书',
                                     style: theme.textTheme.bodyMedium,
                                   ),
                                   Text(
-                                    'For servers with custom TLS/SSL certificates',
+                                    '适用于使用自定义 TLS/SSL 证书的服务器',
                                     style: theme.textTheme.bodySmall,
                                   ),
                                 ],
@@ -969,7 +969,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               const SizedBox(width: 8),
                               Text(
-                                'Advanced Options',
+                                '高级选项',
                                 style: theme.textTheme.bodyMedium?.copyWith(
                                   fontWeight: FontWeight.w600,
                                 ),
@@ -985,8 +985,8 @@ class _LoginScreenState extends State<LoginScreen> {
                             decoration: InputDecoration(
                               labelText: AppLocalizations.of(context)
                                       ?.profileNameOptional ??
-                                  'Profile Name (optional)',
-                              hintText: 'e.g. Home, Work, VPN',
+                                  '配置名称（可选）',
+                              hintText: '例如：家、公司、VPN',
                               prefixIcon: const Icon(CupertinoIcons.tag),
                               border: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
@@ -1006,14 +1006,14 @@ class _LoginScreenState extends State<LoginScreen> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  'Custom TLS/SSL Certificate',
+                                  '自定义 TLS/SSL 证书',
                                   style: theme.textTheme.bodyMedium?.copyWith(
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
                                 const SizedBox(height: 4),
                                 Text(
-                                  'Upload a custom certificate for servers with non-standard CA',
+                                  '为使用非标准 CA 的服务器上传自定义证书',
                                   style: theme.textTheme.bodySmall,
                                 ),
                                 const SizedBox(height: 12),
@@ -1101,14 +1101,14 @@ class _LoginScreenState extends State<LoginScreen> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  'Client Certificate (mTLS)',
+                                  '客户端证书 (mTLS)',
                                   style: theme.textTheme.bodyMedium?.copyWith(
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
                                 const SizedBox(height: 4),
                                 Text(
-                                  'PKCS#12 (.p12/.pfx) client certificate for mutual TLS authentication',
+                                  '用于双向 TLS 认证的 PKCS#12 (.p12/.pfx) 客户端证书',
                                   style: theme.textTheme.bodySmall,
                                 ),
                                 const SizedBox(height: 12),
@@ -1160,9 +1160,9 @@ class _LoginScreenState extends State<LoginScreen> {
                                     decoration: InputDecoration(
                                       labelText: AppLocalizations.of(context)
                                               ?.clientCertPassword ??
-                                          'Certificate Password',
+                                          '证书密码',
                                       hintText:
-                                          'Password for .p12 / .pfx (optional)',
+                                          '.p12 / .pfx 的密码（可选）',
                                       prefixIcon: const Icon(
                                           CupertinoIcons.lock_shield),
                                       suffixIcon: IconButton(
@@ -1244,7 +1244,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                       ),
                                     )
                                   : Text(
-                                      'Connect',
+                                      '连接',
                                       style: TextStyle(
                                         fontSize: 17,
                                         fontWeight: FontWeight.w600,
@@ -1315,7 +1315,7 @@ class _SavedProfilesSwitcherState extends State<_SavedProfilesSwitcher> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'Saved Profiles',
+              '已保存的配置',
               style: TextStyle(
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
@@ -1355,7 +1355,7 @@ class _SavedProfilesSwitcherState extends State<_SavedProfilesSwitcher> {
             ),
             const SizedBox(height: 4),
             Text(
-              'Tap a profile to connect • tap × to delete',
+              '点击配置即可连接 • 点击 × 删除',
               style: TextStyle(
                 fontSize: 11,
                 color: isDark ? Colors.white38 : Colors.black38,
@@ -1405,7 +1405,7 @@ class _ServerFamilyToggle extends StatelessWidget {
         ),
       if (!isTv)
         (
-          label: 'Local Files',
+          label: '本地文件',
           family: 'local',
           icon: CupertinoIcons.folder_fill,
           activeColor: const Color(0xFF34C759),
@@ -1416,7 +1416,7 @@ class _ServerFamilyToggle extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          'Music Source',
+          '音乐源',
           style: TextStyle(
             fontSize: 12,
             fontWeight: FontWeight.w500,

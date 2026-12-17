@@ -73,7 +73,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
     final text = _urlController.text.trim();
     if (text.isEmpty) {
       setState(() {
-        _errorMessage = 'Inserisci un link o ID playlist';
+        _errorMessage = '请输入歌单链接或 ID';
       });
       return;
     }
@@ -108,7 +108,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
       _currentStep = _ImportStep.importing;
       _progressCurrent = 0;
       _progressTotal = _preview!.totalTracks;
-      _progressStatus = 'Avvio importazione...';
+      _progressStatus = '正在开始导入...';
       _errorMessage = null;
     });
 
@@ -228,7 +228,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text(
-                    'Importa Playlist',
+                    '导入歌单',
                     style: TextStyle(
                       fontSize: 20,
                       fontWeight: FontWeight.bold,
@@ -236,7 +236,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                   ),
                   const SizedBox(height: 2),
                   Text(
-                    'Spotify o YouTube Music (senza login)',
+                    'Spotify 或 YouTube Music（无需登录）',
                     style: TextStyle(
                       fontSize: 13,
                       color: isDark ? Colors.white60 : Colors.black54,
@@ -248,7 +248,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
             IconButton(
               icon: const Icon(Icons.close),
               onPressed: () => Navigator.of(context).pop(),
-              tooltip: 'Chiudi',
+              tooltip: '关闭',
             ),
           ],
         ),
@@ -275,7 +275,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
           controller: _urlController,
           autofocus: true,
           decoration: InputDecoration(
-            hintText: 'Incolla link Spotify o YouTube Music...',
+            hintText: '粘贴 Spotify 或 YouTube Music 链接...',
             hintStyle: TextStyle(
               fontSize: 14,
               color: isDark ? Colors.white38 : Colors.black38,
@@ -303,7 +303,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                   ),
                 IconButton(
                   icon: const Icon(Icons.content_paste_rounded, size: 20),
-                  tooltip: 'Incolla dagli appunti',
+                  tooltip: '从剪贴板粘贴',
                   onPressed: _pasteClipboard,
                 ),
               ],
@@ -332,7 +332,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                   ),
                 )
               : const Icon(CupertinoIcons.arrow_right_circle),
-          label: Text(_isLoadingPreview ? 'Caricamento...' : 'Carica Anteprima'),
+          label: Text(_isLoadingPreview ? '加载中...' : '加载预览'),
           style: ElevatedButton.styleFrom(
             backgroundColor: primaryColor,
             foregroundColor: Colors.white,
@@ -397,19 +397,19 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
             IconButton(
               icon: const Icon(Icons.arrow_back),
               onPressed: () => setState(() => _currentStep = _ImportStep.input),
-              tooltip: 'Indietro',
+              tooltip: '返回',
             ),
             const SizedBox(width: 6),
             const Expanded(
               child: Text(
-                'Anteprima Playlist',
+                '歌单预览',
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
             ),
             IconButton(
               icon: const Icon(Icons.close),
               onPressed: () => Navigator.of(context).pop(),
-              tooltip: 'Chiudi',
+              tooltip: '关闭',
             ),
           ],
         ),
@@ -467,7 +467,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                         ),
                         const SizedBox(width: 8),
                         Text(
-                          '${p.totalTracks} brani',
+                          '${p.totalTracks} 首歌曲',
                           style: TextStyle(
                             fontSize: 12,
                             color: isDark ? Colors.white60 : Colors.black54,
@@ -484,14 +484,14 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                         isDense: true,
                         contentPadding: EdgeInsets.symmetric(vertical: 4),
                         border: UnderlineInputBorder(),
-                        labelText: 'Nome playlist',
+                        labelText: '歌单名称',
                         labelStyle: TextStyle(fontSize: 12),
                       ),
                     ),
                     if (p.author != null && p.author!.isNotEmpty) ...[
                       const SizedBox(height: 4),
                       Text(
-                        'Autore: ${p.author}',
+                        '作者：${p.author}',
                         style: TextStyle(
                           fontSize: 11,
                           color: isDark ? Colors.white38 : Colors.black38,
@@ -506,7 +506,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ),
         const SizedBox(height: 12),
         Text(
-          'Brani inclusi (${p.totalTracks}):',
+          '包含歌曲（${p.totalTracks}）：',
           style: TextStyle(
             fontSize: 13,
             fontWeight: FontWeight.w600,
@@ -580,7 +580,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ElevatedButton.icon(
           onPressed: _startImport,
           icon: const Icon(CupertinoIcons.cloud_download),
-          label: Text('Importa ${p.totalTracks} brani in Web Stream'),
+          label: Text('导入 ${p.totalTracks} 首歌曲到 Web Stream'),
           style: ElevatedButton.styleFrom(
             backgroundColor: primaryColor,
             foregroundColor: Colors.white,
@@ -626,14 +626,14 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ),
         const SizedBox(height: 20),
         const Text(
-          'Importazione in corso...',
+          '正在导入...',
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 8),
         Text(
           _progressTotal > 0
-              ? 'Tracce: $_progressCurrent / $_progressTotal'
-              : 'Preparazione brani...',
+              ? '曲目：$_progressCurrent / $_progressTotal'
+              : '正在准备歌曲...',
           style: TextStyle(
             fontSize: 14,
             color: isDark ? Colors.white70 : Colors.black87,
@@ -692,13 +692,13 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ),
         const SizedBox(height: 18),
         const Text(
-          'Playlist importata con successo!',
+          '歌单导入成功！',
           textAlign: TextAlign.center,
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 6),
         Text(
-          '"${p?.name ?? 'Playlist'}" è pronta per l\'ascolto in Web Stream',
+          '“${p?.name ?? '歌单'}”已可在 Web Stream 中收听',
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: 13,
@@ -717,7 +717,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
                     borderRadius: BorderRadius.circular(12),
                   ),
                 ),
-                child: const Text('Chiudi'),
+                child: const Text('关闭'),
               ),
             ),
             const SizedBox(width: 12),
@@ -725,7 +725,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
               child: ElevatedButton.icon(
                 onPressed: _openImportedPlaylist,
                 icon: const Icon(CupertinoIcons.play_circle_fill),
-                label: const Text('Apri Playlist'),
+                label: const Text('打开歌单'),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: primaryColor,
                   foregroundColor: Colors.white,

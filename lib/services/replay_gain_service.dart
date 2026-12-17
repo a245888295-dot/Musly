@@ -111,9 +111,9 @@ class ReplayGainService {
       case ReplayGainMode.off:
         return 'Off';
       case ReplayGainMode.track:
-        return 'Track';
+        return '单曲';
       case ReplayGainMode.album:
-        return 'Album';
+        return '专辑';
     }
   }
 }

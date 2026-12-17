@@ -123,7 +123,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
   Future<void> _connectYtStream() async {
     if (!kIsWeb && Platform.isIOS) {
       setState(() {
-        _errorMessage = 'Web Stream is not available on iOS.';
+        _errorMessage = 'Web Stream 在 iOS 上不可用。';
       });
       return;
     }
@@ -137,7 +137,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
     if (hasYt) {
       setState(() {
         _errorMessage =
-            'Web Stream is already configured in your music sources.';
+            'Web Stream 已在音乐源中配置。';
       });
       return;
     }
@@ -176,7 +176,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
         setState(() {
           _isConnecting = false;
           _errorMessage =
-              authProvider.error ?? 'Failed to connect to Web Stream';
+              authProvider.error ?? '连接 Web Stream 失败';
         });
       }
     } catch (e) {
@@ -242,7 +242,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
                 const SizedBox(width: 10),
                 Expanded(
                   child: Text(
-                    'Connected to ${profileName.isNotEmpty ? profileName : user}',
+                    '已连接到 ${profileName.isNotEmpty ? profileName : user}',
                     style: const TextStyle(fontWeight: FontWeight.w500),
                   ),
                 ),
@@ -258,7 +258,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
         setState(() {
           _isConnecting = false;
           _errorMessage = authProvider.error ??
-              'Connection failed. Check URL and credentials.';
+              '连接失败，请检查地址和凭据。';
         });
       }
     } catch (e) {
@@ -292,7 +292,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
           onPressed: () => Navigator.of(context).pop(),
         ),
         title: Text(
-          'Add Music Source',
+          '添加音乐源',
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight.bold,
@@ -313,7 +313,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Select Music Provider',
+                  '选择音乐服务商',
                   style: TextStyle(
                     fontSize: 13,
                     fontWeight: FontWeight.w600,
@@ -327,10 +327,10 @@ class _AddServerScreenState extends State<AddServerScreen> {
                 _buildProviderCard(
                   family: 'subsonic',
                   title: 'Navidrome / Subsonic',
-                  subtitle: 'Connect to your self-hosted music library',
+                  subtitle: '连接你的自托管音乐库',
                   icon: CupertinoIcons.music_note_2,
                   gradient: const [Color(0xFF6366F1), Color(0xFF8B5CF6)],
-                  badge: 'Self-Hosted',
+                  badge: '自托管',
                   isSelected: _selectedFamily == 'subsonic',
                   isDisabled: false,
                 ),
@@ -338,10 +338,10 @@ class _AddServerScreenState extends State<AddServerScreen> {
                 _buildProviderCard(
                   family: 'jellyfin',
                   title: 'Jellyfin / Emby',
-                  subtitle: 'Connect to your Jellyfin or Emby media server',
+                  subtitle: '连接你的 Jellyfin 或 Emby 媒体服务器',
                   icon: CupertinoIcons.tv_fill,
                   gradient: const [Color(0xFF00A4DC), Color(0xFF006699)],
-                  badge: 'Media Server',
+                  badge: '媒体服务器',
                   isSelected: _selectedFamily == 'jellyfin',
                   isDisabled: false,
                 ),
@@ -351,11 +351,11 @@ class _AddServerScreenState extends State<AddServerScreen> {
                     family: 'youtube',
                     title: 'Web Stream',
                     subtitle: hasYtStream
-                        ? 'Already configured in your music sources'
-                        : 'Stream music online without account setup',
+                        ? '已在音乐源中配置'
+                        : '无需账号设置即可在线播放音乐',
                     icon: CupertinoIcons.play_rectangle_fill,
                     gradient: const [Color(0xFFFF3B30), Color(0xFFFF453A)],
-                    badge: hasYtStream ? 'ALREADY ADDED' : 'No Account Needed',
+                    badge: hasYtStream ? '已添加' : '无需账号',
                     isSelected: _selectedFamily == 'youtube',
                     isDisabled: hasYtStream,
                   ),
@@ -364,11 +364,11 @@ class _AddServerScreenState extends State<AddServerScreen> {
                   const SizedBox(height: 10),
                   _buildProviderCard(
                     family: 'local',
-                    title: 'Local Files',
-                    subtitle: 'Play audio files stored directly on this device',
+                    title: '本地文件',
+                    subtitle: '播放存储在本设备上的音频文件',
                     icon: CupertinoIcons.folder_fill,
                     gradient: const [Color(0xFF34C759), Color(0xFF30B0C7)],
-                    badge: 'Offline',
+                    badge: '离线',
                     isSelected: _selectedFamily == 'local',
                     isDisabled: false,
                   ),
@@ -546,7 +546,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const Text(
-                  'Connection Error',
+                  '连接错误',
                   style: TextStyle(
                       color: Colors.red,
                       fontWeight: FontWeight.bold,
@@ -599,12 +599,12 @@ class _AddServerScreenState extends State<AddServerScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Zero-Config Streaming',
+                      '零配置串流',
                       style:
                           TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
                     ),
                     Text(
-                      'No server setup or account credentials required',
+                      '无需服务器设置或账号凭据',
                       style: TextStyle(fontSize: 12, color: Colors.grey),
                     ),
                   ],
@@ -617,25 +617,25 @@ class _AddServerScreenState extends State<AddServerScreen> {
           const SizedBox(height: 16),
           _buildFeatureBullet(
             icon: CupertinoIcons.music_albums,
-            title: 'Global Music Search',
+            title: '全球音乐搜索',
             subtitle:
-                'Search and stream millions of tracks, albums, and playlists seamlessly.',
+                '无缝搜索并串流数百万首曲目、专辑和歌单。',
             isDark: isDark,
           ),
           const SizedBox(height: 12),
           _buildFeatureBullet(
             icon: CupertinoIcons.antenna_radiowaves_left_right,
-            title: 'Dynamic Radio',
+            title: '动态电台',
             subtitle:
-                'Auto-generates seamless radio stations tailored to any song or artist.',
+                '根据任意歌曲或艺术家自动生成无缝电台。',
             isDark: isDark,
           ),
           const SizedBox(height: 12),
           _buildFeatureBullet(
             icon: CupertinoIcons.lock_shield,
-            title: 'Private & Direct',
+            title: '私密直连',
             subtitle:
-                'Audio streams directly to your device with local smart caching.',
+                '音频直接串流到你的设备，并支持本地智能缓存。',
             isDark: isDark,
           ),
           const SizedBox(height: 24),
@@ -661,8 +661,8 @@ class _AddServerScreenState extends State<AddServerScreen> {
                     )
                   : Text(
                       hasYtStream
-                          ? 'Web Stream is Already Added'
-                          : 'Connect Web Stream',
+                          ? 'Web Stream 已添加'
+                          : '连接 Web Stream',
                       style: const TextStyle(
                           fontSize: 15, fontWeight: FontWeight.bold),
                     ),
@@ -741,13 +741,13 @@ class _AddServerScreenState extends State<AddServerScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
-                      'Local Music Library',
+                      '本地音乐库',
                       style:
                           TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      'Play local audio files stored on device',
+                      '播放存储在设备上的本地音频文件',
                       style: TextStyle(
                         fontSize: 12,
                         color: isDark
@@ -768,7 +768,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
               onPressed: _isConnecting ? null : _connectLocalFiles,
               icon: const Icon(CupertinoIcons.folder_open, size: 18),
               label: const Text(
-                'Scan & Use Local Files',
+                '扫描并使用本地文件',
                 style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
               ),
               style: ElevatedButton.styleFrom(
@@ -842,8 +842,8 @@ class _AddServerScreenState extends State<AddServerScreen> {
           children: [
             Text(
               isJellyfin
-                  ? 'Jellyfin Connection Details'
-                  : 'Subsonic / Navidrome Details',
+                  ? 'Jellyfin 连接信息'
+                  : 'Subsonic / Navidrome 连接信息',
               style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 16),
@@ -852,7 +852,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
               decoration: InputDecoration(
                 labelText: AppLocalizations.of(context)!.profileNameOptional,
                 hintText:
-                    isJellyfin ? 'e.g. Home Jellyfin' : 'e.g. Navidrome Cloud',
+                    isJellyfin ? '例如：家中 Jellyfin' : '例如：Navidrome 云端',
                 prefixIcon: const Icon(CupertinoIcons.tag),
                 filled: true,
                 fillColor:
@@ -906,7 +906,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(
-                        'Insecure HTTP: Passwords and streaming traffic are not encrypted over public networks. HTTPS is recommended.',
+                        '不安全的 HTTP：密码和串流流量在公共网络上未加密，建议使用 HTTPS。',
                         style: TextStyle(
                           fontSize: 12,
                           color: isDark ? Colors.amber[200] : Colors.amber[900],
@@ -1004,7 +1004,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
                     ),
                     const SizedBox(width: 6),
                     Text(
-                      'Advanced Security & TLS Settings',
+                      '高级安全与 TLS 设置',
                       style: TextStyle(
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
@@ -1124,7 +1124,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
                             color: Colors.white, strokeWidth: 2.5),
                       )
                     : const Text(
-                        'Connect & Save Server',
+                        '连接并保存服务器',
                         style: TextStyle(
                             fontSize: 15, fontWeight: FontWeight.bold),
                       ),

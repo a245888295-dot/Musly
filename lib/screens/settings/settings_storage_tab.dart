@@ -382,8 +382,8 @@ class _SettingsStorageTabState extends State<SettingsStorageTab> {
     return SettingsSwitchTile(
       gradientColors: const [Color(0xFFE91E63), Color(0xFFF06292)],
       icon: CupertinoIcons.heart_solid,
-      title: 'Auto Download Favorites',
-      subtitle: 'Automatically download songs when added to favorites',
+      title: '自动下载收藏歌曲',
+      subtitle: '添加到收藏时自动下载歌曲',
       value: _autoDownloadFavorites,
       onChanged: _toggleAutoDownloadFavorites,
     );

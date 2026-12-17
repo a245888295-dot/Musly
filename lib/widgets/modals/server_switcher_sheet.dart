@@ -331,7 +331,7 @@ class _ServerSwitcherSheetState extends State<ServerSwitcherSheet> {
                       ),
                       title: Text(
                         AppLocalizations.of(context)?.settingsTitle ??
-                            'Settings',
+                            '设置',
                         style: const TextStyle(
                             fontWeight: FontWeight.w600, fontSize: 14),
                       ),
@@ -356,7 +356,7 @@ class _ServerSwitcherSheetState extends State<ServerSwitcherSheet> {
                         size: 20,
                       ),
                       title: Text(
-                        AppLocalizations.of(context)?.logout ?? 'Logout',
+                        AppLocalizations.of(context)?.logout ?? '退出登录',
                         style: const TextStyle(
                             fontWeight: FontWeight.w600,
                             fontSize: 14,
@@ -370,24 +370,24 @@ class _ServerSwitcherSheetState extends State<ServerSwitcherSheet> {
                           context: context,
                           builder: (ctx) => AlertDialog(
                             title: Text(AppLocalizations.of(context)?.logout ??
-                                'Logout'),
+                                '退出登录'),
                             content: Text(
                               AppLocalizations.of(context)
                                       ?.logoutConfirmation ??
-                                  'Are you sure you want to log out?',
+                                  '确定要退出登录吗？',
                             ),
                             actions: [
                               TextButton(
                                 onPressed: () => Navigator.pop(ctx, false),
                                 child: Text(
                                     AppLocalizations.of(context)?.cancel ??
-                                        'Cancel'),
+                                        '取消'),
                               ),
                               TextButton(
                                 onPressed: () => Navigator.pop(ctx, true),
                                 child: Text(
                                   AppLocalizations.of(context)?.logout ??
-                                      'Logout',
+                                      '退出登录',
                                   style: const TextStyle(color: Colors.red),
                                 ),
                               ),
@@ -524,7 +524,7 @@ class _ServerSwitcherSheetState extends State<ServerSwitcherSheet> {
                                     size: 6, color: Color(0xFF34C759)),
                                 SizedBox(width: 4),
                                 Text(
-                                  'ACTIVE',
+                                  '当前',
                                   style: TextStyle(
                                     fontSize: 10,
                                     fontWeight: FontWeight.bold,
@@ -541,7 +541,7 @@ class _ServerSwitcherSheetState extends State<ServerSwitcherSheet> {
                     const SizedBox(height: 3),
                     Text(
                       profile.isYoutube
-                          ? 'Free Online Streaming'
+                          ? '免费在线串流'
                           : '${profile.username} • ${profile.displayUrl}',
                       style: TextStyle(
                         fontSize: 12,

@@ -150,7 +150,7 @@ class _SearchScreenState extends State<SearchScreen> {
             flexibleSpace: FlexibleSpaceBar(
               titlePadding: EdgeInsets.only(left: hPad, bottom: 62),
               title: Text(
-                'Search',
+                '搜索',
                 style: TextStyle(
                   fontSize: _isDesktop ? 28 : 24,
                   fontWeight: FontWeight.bold,
@@ -237,15 +237,15 @@ class _SearchScreenState extends State<SearchScreen> {
                   scrollDirection: Axis.horizontal,
                   physics: const BouncingScrollPhysics(),
                   children: [
-                    _buildFilterChip('All', 'All', isDark),
+                    _buildFilterChip('All', '全部', isDark),
                     const SizedBox(width: 8),
-                    _buildFilterChip('Songs', 'Songs', isDark),
+                    _buildFilterChip('Songs', '歌曲', isDark),
                     const SizedBox(width: 8),
-                    _buildFilterChip('Artists', 'Artists', isDark),
+                    _buildFilterChip('Artists', '艺术家', isDark),
                     const SizedBox(width: 8),
-                    _buildFilterChip('Albums', 'Albums', isDark),
+                    _buildFilterChip('Albums', '专辑', isDark),
                     const SizedBox(width: 8),
-                    _buildFilterChip('Playlists', 'Playlists', isDark),
+                    _buildFilterChip('Playlists', '歌单', isDark),
                     const SizedBox(width: 8),
                     _buildFilterChip(
                       'Online',
@@ -369,7 +369,7 @@ class _SearchScreenState extends State<SearchScreen> {
             const SizedBox(height: 24),
           ],
           const Text(
-            'Browse all',
+            '浏览全部',
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.bold,
@@ -391,7 +391,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Made For You',
+                      title: '为你制作',
                       gradientColors: const [
                         Color(0xFF1E3264),
                         Color(0xFF283EA3)
@@ -404,7 +404,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'New Releases',
+                      title: '新发行',
                       gradientColors: const [
                         Color(0xFFE8115B),
                         Color(0xFFFF4081)
@@ -417,7 +417,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Top Rated',
+                      title: '高分精选',
                       gradientColors: const [
                         Color(0xFF8D67AB),
                         Color(0xFFBA68C8)
@@ -431,7 +431,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     SizedBox(
                       width: cardWidth,
                       child: BrowseCategoryCard(
-                        title: 'Radio Stations',
+                        title: '电台',
                         gradientColors: const [
                           Color(0xFF148A08),
                           Color(0xFF43A047)
@@ -444,7 +444,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Genres & Moods',
+                      title: '曲风与心情',
                       gradientColors: const [
                         Color(0xFFE91429),
                         Color(0xFFFF5252)
@@ -457,7 +457,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Liked Songs',
+                      title: '喜欢的歌曲',
                       gradientColors: const [
                         Color(0xFF450AF5),
                         Color(0xFF8E8EE5)
@@ -470,7 +470,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Pop & Hits',
+                      title: '流行热歌',
                       gradientColors: const [
                         Color(0xFF006450),
                         Color(0xFF00897B)
@@ -485,7 +485,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Hip-Hop & Rap',
+                      title: '嘻哈说唱',
                       gradientColors: const [
                         Color(0xFFBC5900),
                         Color(0xFFFB8C00)
@@ -500,7 +500,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Rock & Alt',
+                      title: '摇滚与另类',
                       gradientColors: const [
                         Color(0xFF7358FF),
                         Color(0xFF9575CD)
@@ -515,7 +515,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   SizedBox(
                     width: cardWidth,
                     child: BrowseCategoryCard(
-                      title: 'Chill & Relax',
+                      title: '轻松舒缓',
                       gradientColors: const [
                         Color(0xFF503750),
                         Color(0xFF8E24AA)
@@ -563,13 +563,13 @@ class _SearchScreenState extends State<SearchScreen> {
               const Icon(CupertinoIcons.search, size: 48, color: Colors.grey),
               const SizedBox(height: 12),
               Text(
-                'No results found for "${_searchController.text}"',
+                '未找到“${_searchController.text}”的搜索结果',
                 style:
                     const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 4),
               const Text(
-                'Please check your spelling or try another query.',
+                '请检查拼写或尝试其他关键词。',
                 style: TextStyle(color: Colors.grey, fontSize: 13),
               ),
               const SizedBox(height: 16),
@@ -588,7 +588,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 icon: const Icon(Icons.auto_awesome_rounded, size: 18),
                 label: Text(
                   AppLocalizations.of(context)?.searchOnline ??
-                      'Discover Online (MusicBrainz & Lidarr)',
+                      '在线发现（MusicBrainz 与 Lidarr）',
                 ),
                 onPressed: () {
                   DiscoverySheet.show(
@@ -613,7 +613,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 artists.isNotEmpty ||
                 albums.isNotEmpty) ...[
               const Text(
-                'Top result',
+                '最佳匹配',
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 12),
@@ -630,7 +630,7 @@ class _SearchScreenState extends State<SearchScreen> {
           if ((_selectedFilter == 'All' || _selectedFilter == 'Songs') &&
               songs.isNotEmpty) ...[
             const Text(
-              'Songs',
+              '歌曲',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 10),
@@ -645,7 +645,7 @@ class _SearchScreenState extends State<SearchScreen> {
           if ((_selectedFilter == 'All' || _selectedFilter == 'Artists') &&
               artists.isNotEmpty) ...[
             HorizontalScrollSection(
-              title: 'Artists',
+              title: '艺术家',
               padding: EdgeInsets.zero,
               cardSize: _isDesktop ? 160 : 140,
               children: artists.map((artist) {
@@ -654,7 +654,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     (artist.id.isNotEmpty ? 'ar-${artist.id}' : null);
                 return MediaCard(
                   title: artist.name,
-                  subtitle: 'Artist',
+                  subtitle: '艺术家',
                   coverArt: coverArt,
                   isRound: true,
                   size: _isDesktop ? 160 : 140,
@@ -670,7 +670,7 @@ class _SearchScreenState extends State<SearchScreen> {
           if ((_selectedFilter == 'All' || _selectedFilter == 'Albums') &&
               albums.isNotEmpty) ...[
             HorizontalScrollSection(
-              title: 'Albums',
+              title: '专辑',
               padding: EdgeInsets.zero,
               cardSize: _isDesktop ? 175 : 150,
               children: albums.map((album) {
@@ -691,14 +691,14 @@ class _SearchScreenState extends State<SearchScreen> {
           if ((_selectedFilter == 'All' || _selectedFilter == 'Playlists') &&
               playlists.isNotEmpty) ...[
             HorizontalScrollSection(
-              title: 'Playlists',
+              title: '歌单',
               padding: EdgeInsets.zero,
               cardSize: _isDesktop ? 175 : 150,
               children: playlists.map((playlist) {
                 final cardSize = _isDesktop ? 175.0 : 150.0;
                 return MediaCard(
                   title: playlist.name,
-                  subtitle: 'Playlist • Musly',
+                  subtitle: '歌单 • Musly',
                   coverArt: playlist.coverArt,
                   artwork: PlaylistArtwork(
                     playlist: playlist,
@@ -730,7 +730,7 @@ class _SearchScreenState extends State<SearchScreen> {
               icon: const Icon(Icons.auto_awesome_rounded, size: 18),
               label: Text(
                 AppLocalizations.of(context)?.searchOnline ??
-                    'Discover More Online (MusicBrainz & Lidarr)',
+                    '在线发现更多（MusicBrainz 与 Lidarr）',
               ),
               onPressed: () {
                 DiscoverySheet.show(
@@ -750,7 +750,7 @@ class _SearchScreenState extends State<SearchScreen> {
     return TopResultCard(
       title: song.title,
       subtitle: song.artist ?? 'Unknown Artist',
-      typeLabel: 'Song',
+      typeLabel: '歌曲',
       imageUrl: song.coverArt,
       onTap: () => _playSong(song),
       onPlayPressed: () => _playSong(song),
@@ -763,8 +763,8 @@ class _SearchScreenState extends State<SearchScreen> {
         (artist.id.isNotEmpty ? 'ar-${artist.id}' : null);
     return TopResultCard(
       title: artist.name,
-      subtitle: 'Artist',
-      typeLabel: 'Artist',
+      subtitle: '艺术家',
+      typeLabel: '艺术家',
       isArtist: true,
       imageUrl: coverArt,
       onTap: () => NavigationHelper.push(
@@ -781,8 +781,8 @@ class _SearchScreenState extends State<SearchScreen> {
   Widget _buildAlbumTopResult(Album album, SubsonicService subsonicService) {
     return TopResultCard(
       title: album.name,
-      subtitle: 'Album • ${album.artist}',
-      typeLabel: 'Album',
+      subtitle: '专辑 • ${album.artist}',
+      typeLabel: '专辑',
       imageUrl: album.coverArt,
       onTap: () => NavigationHelper.push(
         context,

@@ -123,7 +123,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
   Future<void> _connectYtStream() async {
     if (!kIsWeb && Platform.isIOS) {
       setState(() {
-        _errorMessage = 'Web Stream 在 iOS 上不可用。';
+        _errorMessage = '网络串流在 iOS 上不可用。';
       });
       return;
     }
@@ -137,7 +137,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
     if (hasYt) {
       setState(() {
         _errorMessage =
-            'Web Stream 已在音乐源中配置。';
+            '网络串流已在音乐源中配置。';
       });
       return;
     }
@@ -176,7 +176,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
         setState(() {
           _isConnecting = false;
           _errorMessage =
-              authProvider.error ?? '连接 Web Stream 失败';
+              authProvider.error ?? '连接网络串流失败';
         });
       }
     } catch (e) {
@@ -349,7 +349,7 @@ class _AddServerScreenState extends State<AddServerScreen> {
                   const SizedBox(height: 10),
                   _buildProviderCard(
                     family: 'youtube',
-                    title: 'Web Stream',
+                    title: '网络串流',
                     subtitle: hasYtStream
                         ? '已在音乐源中配置'
                         : '无需账号设置即可在线播放音乐',
@@ -661,8 +661,8 @@ class _AddServerScreenState extends State<AddServerScreen> {
                     )
                   : Text(
                       hasYtStream
-                          ? 'Web Stream 已添加'
-                          : '连接 Web Stream',
+                          ? '网络串流已添加'
+                          : '连接网络串流',
                       style: const TextStyle(
                           fontSize: 15, fontWeight: FontWeight.bold),
                     ),

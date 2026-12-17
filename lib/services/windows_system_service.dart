@@ -101,8 +101,8 @@ class WindowsSystemService {
           await _smtc?.updateMetadata(
             MusicMetadata(
               title: song.title,
-              artist: song.artist ?? 'Unknown Artist',
-              album: song.album ?? 'Unknown Album',
+              artist: song.artist ?? '未知艺术家',
+              album: song.album ?? '未知专辑',
               thumbnail: artworkUrl,
             ),
           );
@@ -161,7 +161,7 @@ class WindowsSystemService {
         _lyricsNotification = LocalNotification(
           title: _currentSong?.title ?? 'Now Playing',
           body: lyricsLine,
-          subtitle: _currentSong?.artist ?? 'Unknown Artist',
+          subtitle: _currentSong?.artist ?? '未知艺术家',
           silent: true,
         );
 

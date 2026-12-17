@@ -749,7 +749,7 @@ class _SearchScreenState extends State<SearchScreen> {
       Song song, List<Song> queue, SubsonicService subsonicService) {
     return TopResultCard(
       title: song.title,
-      subtitle: song.artist ?? 'Unknown Artist',
+      subtitle: song.artist ?? '未知艺术家',
       typeLabel: '歌曲',
       imageUrl: song.coverArt,
       onTap: () => _playSong(song),

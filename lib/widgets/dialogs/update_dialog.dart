@@ -144,7 +144,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       if (!mounted) return;
       setState(() {
         _downloadProgress = 1.0;
-        _downloadStatusText = 'Download completato!';
+        _downloadStatusText = '下载完成！';
       });
 
       await UpdateService.launchInstallerOrFile(
@@ -167,7 +167,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
       }
       setState(() {
         _isDownloading = false;
-        _errorMessage = 'Download non riuscito: $e';
+        _errorMessage = '下载失败：$e';
       });
     }
   }
@@ -348,7 +348,7 @@ class _UpdateDialogState extends State<UpdateDialog> {
                     child: Text(
                       _changelog.isNotEmpty
                           ? _changelog
-                          : 'Nuovi miglioramenti e correzioni di bug.',
+                          : '新功能改进与问题修复。',
                       style: TextStyle(
                         fontSize: 13,
                         height: 1.45,

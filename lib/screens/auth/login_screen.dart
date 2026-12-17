@@ -748,7 +748,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               const SizedBox(width: 10),
                               Expanded(
                                 child: Text(
-                                  'Web Stream 直接在线播放音乐，无需账号——点击“连接”即可开始。',
+                                  '网络串流可直接在线播放音乐，无需账号——点击“连接”即可开始。',
                                   style: TextStyle(
                                     fontSize: 13,
                                     color: Theme.of(context).brightness ==
@@ -1398,7 +1398,7 @@ class _ServerFamilyToggle extends StatelessWidget {
       ),
       if (!kIsWeb && !Platform.isIOS && !isTv)
         (
-          label: 'Web Stream',
+          label: '网络串流',
           family: 'youtube',
           icon: CupertinoIcons.play_rectangle_fill,
           activeColor: const Color(0xFFFF3B30),

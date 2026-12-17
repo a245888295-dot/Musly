@@ -76,7 +76,7 @@ class Song {
 
     return Song(
       id: json['id']?.toString() ?? '',
-      title: json['title'] ?? 'Unknown Title',
+      title: json['title'] ?? '未知曲目',
       album: json['album']?.toString(),
       albumId: json['albumId']?.toString(),
       artist: json['artist']?.toString(),

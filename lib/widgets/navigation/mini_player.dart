@@ -87,7 +87,7 @@ class MiniPlayer extends StatelessWidget {
 
         if (isPlayingRadio && currentRadioStation != null) {
           title = currentRadioStation.name;
-          subtitle = 'Internet Radio • LIVE';
+          subtitle = '网络电台 • 直播';
           coverArt = null;
         } else if (currentSong != null) {
           title = currentSong.title;
@@ -364,7 +364,7 @@ class _MiniPlayerRow extends StatelessWidget {
                             borderRadius: BorderRadius.circular(3),
                           ),
                           child: const Text(
-                            'LIVE',
+                            '直播',
                             style: TextStyle(
                               color: Colors.white,
                               fontSize: 8,
@@ -375,7 +375,7 @@ class _MiniPlayerRow extends StatelessWidget {
                       ],
                       Expanded(
                         child: Text(
-                          isPlayingRadio ? 'Internet Radio' : subtitle!,
+                          isPlayingRadio ? '网络电台' : subtitle!,
                           style: theme.textTheme.bodySmall,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,

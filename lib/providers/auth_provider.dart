@@ -428,7 +428,7 @@ class AuthProvider extends ChangeNotifier {
       username: 'Web Stream',
       password: 'youtube',
       serverFamily: 'youtube',
-      profileName: 'Web Stream',
+      profileName: '网络串流',
     );
   }
 

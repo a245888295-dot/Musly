@@ -256,7 +256,7 @@ class _TvSidebarPlayerState extends State<_TvSidebarPlayer> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               Text(
-                                song?.title ?? 'Radio',
+                                song?.title ?? '电台',
                                 style: TextStyle(
                                   color: _hasFocus ? Colors.black : Colors.white,
                                   fontWeight: FontWeight.bold,
@@ -266,7 +266,7 @@ class _TvSidebarPlayerState extends State<_TvSidebarPlayer> {
                                 overflow: TextOverflow.ellipsis,
                               ),
                               Text(
-                                song?.artist ?? 'Live',
+                                song?.artist ?? '直播',
                                 style: TextStyle(
                                   color: _hasFocus ? Colors.black54 : Colors.white54,
                                   fontSize: 12,

@@ -1,0 +1,12 @@
+name: macOS Runner Test 3
+on: workflow_dispatch
+jobs:
+  t15i:
+    runs-on: macos-15-intel
+    steps: [{run: "uname -a"}]
+  t26:
+    runs-on: macos-26
+    steps: [{run: "uname -a"}]
+  t26i:
+    runs-on: macos-26-intel
+    steps: [{run: "uname -a"}]

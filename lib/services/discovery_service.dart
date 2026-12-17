@@ -25,7 +25,7 @@ class DiscoveryRelease {
     final id = json['id']?.toString() ?? '';
     final title = json['title']?.toString() ?? 'Unknown';
 
-    var artistName = 'Unknown Artist';
+    var artistName = '未知艺术家';
     if (json['artist-credit'] is List &&
         (json['artist-credit'] as List).isNotEmpty) {
       final firstCredit = (json['artist-credit'] as List)[0];
@@ -71,7 +71,7 @@ class DiscoveryArtist {
 
   factory DiscoveryArtist.fromMusicBrainz(Map<String, dynamic> json) {
     final id = json['id']?.toString() ?? '';
-    final name = json['name']?.toString() ?? 'Unknown Artist';
+    final name = json['name']?.toString() ?? '未知艺术家';
     final disambiguation = json['disambiguation']?.toString();
     final country = json['country']?.toString();
 

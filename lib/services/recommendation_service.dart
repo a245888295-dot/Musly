@@ -462,19 +462,19 @@ class RecommendationService extends ChangeNotifier {
     final mixes = <String, List<Song>>{};
 
     final quick = getQuickPicks(allSongs, limit: 20);
-    if (quick.isNotEmpty) mixes['Quick Picks'] = quick;
+    if (quick.isNotEmpty) mixes['快速精选'] = quick;
 
     final discover = getDiscoverMix(allSongs, limit: 20);
-    if (discover.isNotEmpty) mixes['Discover Mix'] = discover;
+    if (discover.isNotEmpty) mixes['发现混音'] = discover;
 
     for (final artist in _getTopArtists(3)) {
       final mix = getArtistMix(allSongs, artist, limit: 15);
-      if (mix.length >= 5) mixes['$artist Mix'] = mix;
+      if (mix.length >= 5) mixes['$artist 混音'] = mix;
     }
 
     for (final genre in _getTopGenres(2)) {
       final mix = getGenreMix(allSongs, genre, limit: 15);
-      if (mix.length >= 5) mixes['$genre Mix'] = mix;
+      if (mix.length >= 5) mixes['$genre 混音'] = mix;
     }
 
     final hour = DateTime.now().hour;
@@ -488,7 +488,7 @@ class RecommendationService extends ChangeNotifier {
         limit: 15,
       );
       if (timeSongs.length >= 5) {
-        mixes['${_timeLabel(hour)} Vibes'] = timeSongs;
+        mixes['${_timeLabel(hour)}氛围'] = timeSongs;
       }
     }
 
@@ -662,10 +662,10 @@ class RecommendationService extends ChangeNotifier {
   }
 
   String _timeLabel(int hour) {
-    if (hour >= 5 && hour < 12) return 'Morning';
-    if (hour >= 12 && hour < 17) return 'Afternoon';
-    if (hour >= 17 && hour < 21) return 'Evening';
-    return 'Night';
+    if (hour >= 5 && hour < 12) return '清晨';
+    if (hour >= 12 && hour < 17) return '午后';
+    if (hour >= 17 && hour < 21) return '傍晚';
+    return '深夜';
   }
 
   void _scheduleSave() {

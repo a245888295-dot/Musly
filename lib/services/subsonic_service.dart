@@ -980,7 +980,7 @@ class SubsonicService {
 
   Future<void> setRating(String id, int rating) async {
     if (rating < 0 || rating > 5) {
-      throw ArgumentError('Rating must be between 0 and 5');
+      throw ArgumentError('评分必须在 0 到 5 之间');
     }
     await _request('setRating', {'id': id, 'rating': rating.toString()});
   }

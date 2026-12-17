@@ -247,7 +247,7 @@ class JellyfinService {
         : null;
     return Album(
       id: item['Id'] as String? ?? '',
-      name: item['Name'] as String? ?? 'Unknown Album',
+      name: item['Name'] as String? ?? '未知专辑',
       artist: item['AlbumArtist'] as String?,
       artistId: item['AlbumArtistId'] as String? ?? fallbackArtistId,
       coverArt: item['Id'] as String?,
@@ -261,7 +261,7 @@ class JellyfinService {
   Artist _artistFromItem(Map<String, dynamic> item) {
     return Artist(
       id: item['Id'] as String? ?? '',
-      name: item['Name'] as String? ?? 'Unknown Artist',
+      name: item['Name'] as String? ?? '未知艺术家',
       coverArt: item['Id'] as String?,
       albumCount: item['AlbumCount'] as int?,
     );

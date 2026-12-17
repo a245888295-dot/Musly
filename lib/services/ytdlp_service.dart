@@ -409,11 +409,11 @@ class YtDlpService {
             final id = json['id'] as String? ?? json['url'] as String?;
             if (id == null || id.isEmpty) continue;
 
-            final title = json['title'] as String? ?? 'Unknown Title';
+            final title = json['title'] as String? ?? '未知曲目';
             final uploader = json['uploader'] as String? ??
                 json['channel'] as String? ??
                 json['artist'] as String? ??
-                'Unknown Artist';
+                '未知艺术家';
             final durationSec = (json['duration'] is num)
                 ? (json['duration'] as num).toInt()
                 : null;
@@ -513,11 +513,11 @@ class YtDlpService {
             final id = json['id'] as String? ?? json['url'] as String?;
             if (id == null || id.isEmpty) continue;
 
-            final title = json['title'] as String? ?? 'Unknown Title';
+            final title = json['title'] as String? ?? '未知曲目';
             final uploader = json['uploader'] as String? ??
                 json['channel'] as String? ??
                 json['artist'] as String? ??
-                'Unknown Artist';
+                '未知艺术家';
             final durationSec = (json['duration'] is num)
                 ? (json['duration'] as num).toInt()
                 : null;
@@ -619,11 +619,11 @@ class YtDlpService {
               final id = json['id'] as String? ?? json['url'] as String?;
               if (id == null || id.isEmpty) continue;
 
-              final title = json['title'] as String? ?? 'Unknown Title';
+              final title = json['title'] as String? ?? '未知曲目';
               final uploader = json['uploader'] as String? ??
                   json['channel'] as String? ??
                   json['artist'] as String? ??
-                  'Unknown Artist';
+                  '未知艺术家';
               final durationSec = (json['duration'] is num)
                   ? (json['duration'] as num).toInt()
                   : null;
@@ -693,10 +693,10 @@ class YtDlpService {
       if (result != null && result.exitCode == 0) {
         final json =
             jsonDecode(result.stdout.toString().trim()) as Map<String, dynamic>;
-        final title = json['title'] as String? ?? 'Unknown Title';
+        final title = json['title'] as String? ?? '未知曲目';
         final artist = json['uploader'] as String? ??
             json['channel'] as String? ??
-            'Unknown Artist';
+            '未知艺术家';
         final duration = (json['duration'] is num)
             ? (json['duration'] as num).toInt()
             : null;

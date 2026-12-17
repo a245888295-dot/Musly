@@ -342,34 +342,34 @@ class AutoDjService extends ChangeNotifier {
   static String getModeDisplayName(AutoDjMode mode) {
     switch (mode) {
       case AutoDjMode.off:
-        return 'Off';
+        return '关闭';
       case AutoDjMode.shuffleLibrary:
-        return 'Shuffle Library';
+        return '随机播放音乐库';
       case AutoDjMode.similarSongs:
-        return 'Similar Songs';
+        return '相似歌曲';
       case AutoDjMode.sameGenre:
-        return 'Same Genre';
+        return '同曲风';
       case AutoDjMode.sameArtist:
-        return 'Same Artist';
+        return '同艺术家';
       case AutoDjMode.smartMix:
-        return 'Smart Mix';
+        return '智能混合';
     }
   }
 
   static String getModeDescription(AutoDjMode mode) {
     switch (mode) {
       case AutoDjMode.off:
-        return 'Playback stops when queue ends';
+        return '播放完队列后停止';
       case AutoDjMode.shuffleLibrary:
-        return 'Add random songs from your library';
+        return '从音乐库中随机添加歌曲';
       case AutoDjMode.similarSongs:
-        return 'Add songs similar to what\'s playing';
+        return '添加与当前歌曲相似的歌曲';
       case AutoDjMode.sameGenre:
-        return 'Add songs from the same genre';
+        return '添加同曲风的歌曲';
       case AutoDjMode.sameArtist:
-        return 'Add more songs by the same artist';
+        return '添加同一艺术家的更多歌曲';
       case AutoDjMode.smartMix:
-        return 'Intelligent mix based on tempo, genre, and listening habits';
+        return '根据节奏、曲风与聆听习惯智能混合';
     }
   }
 

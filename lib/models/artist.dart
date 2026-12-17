@@ -22,7 +22,7 @@ class Artist {
   factory Artist.fromJson(Map<String, dynamic> json) {
     return Artist(
       id: json['id']?.toString() ?? '',
-      name: json['name'] ?? 'Unknown Artist',
+      name: json['name'] ?? '未知艺术家',
       coverArt: json['coverArt']?.toString(),
       albumCount: json['albumCount'] as int?,
       artistImageUrl: json['artistImageUrl']?.toString(),

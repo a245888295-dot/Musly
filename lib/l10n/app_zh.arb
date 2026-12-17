@@ -20,7 +20,7 @@
   "@forYou": {
     "description": "For You section title"
   },
-  "quickPicks": "快速选择",
+  "quickPicks": "快速精选",
   "@quickPicks": {
     "description": "Quick Picks section title"
   },
@@ -64,7 +64,7 @@
   "@errorLoadingSongs": {
     "description": "Error message when songs fail to load"
   },
-  "noSongsInGenre": "该分类没有歌曲",
+  "noSongsInGenre": "该曲风下没有歌曲",
   "@noSongsInGenre": {
     "description": "Message when genre has no songs"
   },
@@ -141,7 +141,7 @@
   "@playlists": {
     "description": "Playlists section label"
   },
-  "genres": "分类",
+  "genres": "曲风",
   "@genres": {
     "description": "Genres section label"
   },
@@ -334,7 +334,7 @@
   "@noLyricsAvailable": {
     "description": "Message when lyrics are not available"
   },
-  "loading": "加载中...",
+  "loading": "加载中…",
   "@loading": {
     "description": "Loading message"
   },
@@ -350,7 +350,7 @@
   "@noResults": {
     "description": "No search results message"
   },
-  "searchHint": "搜索歌曲、专辑、艺术家...",
+  "searchHint": "搜索歌曲、专辑、艺术家…",
   "@searchHint": {
     "description": "Search field hint text"
   },
@@ -488,7 +488,7 @@
   "@clearListeningHistory": {
     "description": "Clear Listening History button label"
   },
-  "confirmClearHistory": "这将重置您的所有收听数据和推荐。确定吗？",
+  "confirmClearHistory": "这将重置你的所有收听数据和推荐。确定吗？",
   "@confirmClearHistory": {
     "description": "Confirmation dialog for clearing history"
   },
@@ -521,7 +521,7 @@
     "description": "Community translations credit subtitle"
   },
   "checkTranslationUpdates": "检查翻译更新",
-  "checkTranslationUpdatesSubtitle": "实时同步最新的社区翻译 (OTA)",
+  "checkTranslationUpdatesSubtitle": "实时获取最新的社区翻译（OTA）",
   "checkingTranslationUpdates": "正在检查翻译更新…",
   "translationsUpdated": "翻译更新成功！",
   "translationsUpToDate": "翻译已是最新版本",
@@ -601,14 +601,14 @@
   "browseCategories": "浏览分类",
   "liveSearchSection": "搜索",
   "liveSearch": "实时搜索",
-  "liveSearchSubtitle": "输入时即时更新结果，而不是显示下拉框",
+  "liveSearchSubtitle": "输入时实时显示搜索结果，而非弹出建议下拉列表",
   "homeSection": "首页",
   "showFavoritePlaylistsOnHome": "首页显示收藏歌单",
   "showFavoritePlaylistsOnHomeSubtitle": "在首页顶部将每个收藏歌单单独显示为一行",
   "categoryMadeForYou": "为你制作",
-  "categoryNewReleases": "新歌首发",
+  "categoryNewReleases": "最新发行",
   "categoryTopRated": "评分最高",
-  "categoryGenres": "分类",
+  "categoryGenres": "曲风",
   "categoryFavorites": "收藏",
   "categoryRadio": "电台",
   "@_SETTINGS_GENERAL": {},
@@ -686,7 +686,7 @@
   "allCacheCleared": "所有缓存已清除",
   "sectionOfflineDownloads": "离线下载",
   "downloadedSongs": "已下载歌曲",
-  "downloadingLibrary": "正在下载音乐库... {progress}/{total}",
+  "downloadingLibrary": "正在下载音乐库… {progress}/{total}",
   "@downloadingLibrary": {
     "placeholders": {
       "progress": {
@@ -698,7 +698,7 @@
     }
   },
   "downloadAllLibrary": "下载全部音乐库",
-  "downloadLibraryConfirm": "这将下载 {count} 首歌曲到您的设备。这可能需要一段时间并占用大量存储空间。\n\n是否继续？",
+  "downloadLibraryConfirm": "这将下载 {count} 首歌曲到你的设备。这可能需要一段时间并占用大量存储空间。\n\n是否继续？",
   "@downloadLibraryConfirm": {
     "placeholders": {
       "count": {
@@ -717,7 +717,7 @@
   "libraryDownloadStarted": "音乐库下载已开始",
   "deleteDownloads": "删除所有下载",
   "downloadsDeleted": "所有下载已删除",
-  "noSongsAvailable": "没有可用歌曲。请先加载您的音乐库。",
+  "noSongsAvailable": "没有可用歌曲。请先加载你的音乐库。",
   "sectionBpmAnalysis": "BPM 分析",
   "cachedBpms": "已缓存的 BPM",
   "cacheAllBpms": "缓存所有 BPM",
@@ -776,7 +776,7 @@
   },
   "removeRating": "移除评分",
   "downloaded": "已下载",
-  "downloading": "正在下载... {percent}%",
+  "downloading": "正在下载… {percent}%",
   "@downloading": {
     "placeholders": {
       "percent": {
@@ -946,7 +946,7 @@
   "@noListeningHistory": {
     "description": "Empty state headline on the history screen"
   },
-  "songsWillAppearHere": "您播放的歌曲将显示在这里",
+  "songsWillAppearHere": "你播放的歌曲将显示在这里",
   "@songsWillAppearHere": {
     "description": "Empty state subtitle on the history screen"
   },
@@ -1000,7 +1000,7 @@
   "@openHomepage": {
     "description": "Context menu option to open a radio station's homepage"
   },
-  "copyStreamUrl": "复制流地址",
+  "copyStreamUrl": "复制串流地址",
   "@copyStreamUrl": {
     "description": "Context menu option to copy a radio station stream URL"
   },
@@ -1012,12 +1012,12 @@
   "@noRadioStations": {
     "description": "Empty state headline on the radio screen"
   },
-  "noRadioStationsHint": "在您的 Navidrome 服务器设置中添加电台以在此处查看。",
+  "noRadioStationsHint": "在你的 Navidrome 服务器设置中添加电台以在此处查看。",
   "@noRadioStationsHint": {
     "description": "Empty state subtitle on the radio screen"
   },
   "@_LOGIN_SCREEN": {},
-  "connectToServerSubtitle": "连接到您的 Subsonic 服务器",
+  "connectToServerSubtitle": "连接到你的 Subsonic 服务器",
   "@connectToServerSubtitle": {
     "description": "Subtitle below the app name on the login screen"
   },
@@ -1106,7 +1106,7 @@
   "@useLocalFiles": {
     "description": "Button label to start local-files mode"
   },
-  "startingScan": "正在开始扫描...",
+  "startingScan": "正在开始扫描…",
   "@startingScan": {
     "description": "Initial status message when a local file scan begins"
   },
@@ -1114,7 +1114,7 @@
   "@storagePermissionRequired": {
     "description": "Snackbar when storage permission is denied"
   },
-  "noMusicFilesFound": "在您的设备上未找到音乐文件",
+  "noMusicFilesFound": "在你的设备上未找到音乐文件",
   "@noMusicFilesFound": {
     "description": "Snackbar when a local scan finds no audio files"
   },
@@ -1156,17 +1156,17 @@
   "importPlaylist": "导入歌单",
   "importPlaylistSubtitle": "从 Spotify 或 YouTube Music 导入（无需登录）",
   "checkForUpdates": "检查更新",
-  "checkingForUpdates": "正在检查更新...",
+  "checkingForUpdates": "正在检查更新…",
   "appUpToDate": "Musly 已是最新版本",
   "updateAvailable": "有可用更新",
   "@updateAvailable": {
     "description": "Title of the update available dialog"
   },
   "updateNow": "立即更新",
-  "downloadingUpdate": "正在下载更新...",
+  "downloadingUpdate": "正在下载更新…",
   "openOnGitHub": "在 GitHub 上打开",
   "skipThisVersion": "跳过此版本",
-  "updateDownloaded": "下载完成，正在开始安装...",
+  "updateDownloaded": "下载完成，正在开始安装…",
   "likedSongsSidebar": "喜欢的歌曲",
   "@likedSongsSidebar": {
     "description": "Liked Songs item label in the desktop sidebar"
@@ -1218,12 +1218,12 @@
   "@localFilesModeBanner": {
     "description": "Banner shown at the top of the screen in local-files mode"
   },
-  "offlineModeBanner": "离线模式 - 仅播放已下载的音乐",
+  "offlineModeBanner": "离线模式 · 仅播放已下载的音乐",
   "@offlineModeBanner": {
     "description": "Banner shown at the top of the screen in offline mode"
   },
   "@_UPDATE_DIALOG": {},
-  "updateAvailableSubtitle": "新版本的 Musly 已可用！",
+  "updateAvailableSubtitle": "Musly 有新版本可用！",
   "@updateAvailableSubtitle": {
     "description": "Subtitle in the update dialog"
   },
@@ -1269,12 +1269,12 @@
   "addedArtistToQueue": "已将艺术家添加到播放队列",
   "addedArtistToQueueError": "添加艺术家到播放队列失败",
   "@_CAST_DLNA": {},
-  "casting": "投射中",
+  "casting": "投屏中",
   "@casting": {
     "description": "Title shown in the Chromecast control dialog when actively casting"
   },
   "dlna": "DLNA",
-  "castDlnaBeta": "投射 / DLNA（测试版）",
+  "castDlnaBeta": "投屏 / DLNA（测试版）",
   "@castDlnaBeta": {
     "description": "Title of the Cast/DLNA device picker dialog"
   },
@@ -1288,7 +1288,7 @@
   "@searchingDevices": {
     "description": "Loading message in the device picker when no devices have been found yet"
   },
-  "castWifiHint": "请确保您的投射/DLNA设备\n处于同一 Wi-Fi 网络上",
+  "castWifiHint": "请确保你的投屏 / DLNA 设备与手机连接在同一 Wi-Fi 网络",
   "@castWifiHint": {
     "description": "Hint shown while searching for cast/DLNA devices"
   },
@@ -1348,15 +1348,15 @@
     }
   },
   "@_GENRE_SCREEN": {},
-  "errorLoadingGenres": "加载分类出错",
+  "errorLoadingGenres": "加载曲风出错",
   "@errorLoadingGenres": {
     "description": "Error message when the genre list fails to load"
   },
-  "noGenresFound": "未找到分类",
+  "noGenresFound": "未找到曲风",
   "@noGenresFound": {
     "description": "Empty state when no genres are returned from the server"
   },
-  "noAlbumsInGenre": "该分类中没有专辑",
+  "noAlbumsInGenre": "该曲风下没有专辑",
   "@noAlbumsInGenre": {
     "description": "Empty state on the Albums tab of the genre screen"
   },
@@ -1567,10 +1567,10 @@
   "smartTranscodingDetectedNetwork": "检测到的网络：",
   "smartTranscodingActiveBitrate": "当前码率：{bitrate}",
   "transcodingWifiQuality": "WiFi 音质",
-  "transcodingWifiQualitySubtitleSmart": "在 WiFi 下自动使用",
+  "transcodingWifiQualitySubtitleSmart": "WiFi 下自动使用",
   "transcodingWifiQualitySubtitle": "连接 WiFi 时使用的码率",
   "transcodingMobileQuality": "移动数据音质",
-  "transcodingMobileQualitySubtitleSmart": "在移动数据上自动使用",
+  "transcodingMobileQualitySubtitleSmart": "移动数据下自动使用",
   "@transcodingMobileQualitySubtitleSmart": {
     "description": "Mobile quality subtitle when smart mode is on"
   },
@@ -1633,7 +1633,7 @@
   "deviceIdAnonymous": "匿名 ID：{id}",
   "deviceIdDisabled": "启用分析后可查看匿名设备 ID",
   "aboutDeviceId": "关于设备 ID",
-  "aboutDeviceIdSubtitle": "这是由应用生成的匿名标识符，无法关联到您的个人身份，仅用于统计分析。",
+  "aboutDeviceIdSubtitle": "这是由应用生成的匿名标识符，无法关联到你的个人身份，仅用于统计分析。",
   "supportGreeting": "你好！",
   "supportParagraph1": "我是 Devid，Musly 的开发者。我开发这款应用是因为热爱音乐，并相信每个人都应该拥有一个美观、免费的音乐播放器。",
   "supportParagraph2": "Musly 完全免费且开源。没有广告，也没有订阅费用。我利用业余时间开发它，因为我真心喜欢为像你一样的用户打造实用的工具。",
@@ -1648,7 +1648,7 @@
   "supportWayShare": "向朋友推荐 Musly",
   "supportWayBugs": "报告问题或建议新功能",
   "supportWayEnjoy": "尽情享受音乐！",
-  "supportMadeWithLove": "用心打造于意大利",
+  "supportMadeWithLove": "在意大利用心打造",
   "playbackSpeed": "播放速度",
   "normalSpeed": "正常 (1×)",
   "preservePitch": "保持音调",
@@ -1688,7 +1688,7 @@
   "themeCodeMode": "代码",
   "themeAnimBadge": "动画",
   "themeAuthor": "作者：{author}",
-  "audioFocusDenied": "无法开始播放——其他应用占用音频焦点",
+  "audioFocusDenied": "无法开始播放：音频焦点被其他应用占用",
   "addToLibrary": "添加到音乐库",
   "alreadyInLibrary": "歌曲已在服务器音乐库中",
   "selectPlaylist": "选择歌单",
@@ -1696,7 +1696,7 @@
   "muslyConnect": "Musly Connect",
   "connectToDevice": "连接设备",
   "currentlyPlayingOn": "当前正在播放于",
-  "noDevicesFound": "在您的 Wi-Fi 网络中没有找到其他 Musly 设备。",
+  "noDevicesFound": "在你的 Wi-Fi 网络中没有找到其他 Musly 设备。",
   "transferPlaybackHere": "将播放转移到这里",
   "playbackTransferredTo": "播放已转移到 {device}",
   "muslyBeatSync": "Musly BeatSync",
@@ -1708,7 +1708,7 @@
   "phaseCalibrationSubtitle": "使用蓝牙耳机或外接音箱有延迟时可在此调整。",
   "partySpeakers": "派对音箱",
   "muslyWrapped": "Musly 年度回顾",
-  "wrappedSeasonal": "Musly 播放回顾为限时开放",
+  "wrappedSeasonal": "Musly 年度回顾限时开放",
   "playYourTopSongs": "播放你的年度最爱歌曲",
   "milestone50SongsTitle": "衷心感谢你！",
   "milestone50SongsBadge": "50 首歌曲里程碑",
@@ -1731,7 +1731,7 @@
   "lyricsTranslation": "翻译歌词",
   "lyricsTranslationSubtitle": "在原文歌词下方显示逐行翻译",
   "lyricsTranslationLanguage": "翻译语言",
-  "translatingLyrics": "正在翻译歌词...",
+  "translatingLyrics": "正在翻译歌词…",
   "translateLyricsTooltip": "切换歌词翻译",
   "lidarrDiscoverySection": "LIDARR 与音乐发现",
   "enableLidarr": "启用 Lidarr 集成",
@@ -1741,14 +1741,14 @@
   "lidarrQualityProfile": "音质配置",
   "lidarrRootFolder": "音乐根目录",
   "testConnection": "测试连接",
-  "testingConnection": "正在测试连接...",
+  "testingConnection": "正在测试连接…",
   "connectionSuccess": "连接成功！(v{version})",
   "connectionFailed": "连接失败",
   "discoverSimilar": "音乐发现",
   "discoverSimilarSubtitle": "通过 ListenBrainz 发现相似艺术家和新作品",
   "searchOnline": "在线发现",
   "sendToLidarr": "发送到 Lidarr",
-  "sentToLidarr": "已添加到 Lidarr！正在开始搜索...",
+  "sentToLidarr": "已添加到 Lidarr！正在开始搜索…",
   "failedToSendToLidarr": "添加到 Lidarr 失败",
   "similarArtists": "相似艺术家",
   "recommendedReleases": "推荐作品",
@@ -1784,8 +1784,8 @@
   "removeFolderTitle": "移除文件夹",
   "removeFolderConfirm": "从扫描路径中移除“{path}”？",
   "folderRemoved": "文件夹已移除",
-  "loadingLibrary": "正在加载音乐库...",
-  "libraryEmptyError": "音乐库似乎为空或加载失败。请确认您的服务器支持完整音乐库扫描。",
+  "loadingLibrary": "正在加载音乐库…",
+  "libraryEmptyError": "音乐库似乎为空或加载失败。请确认你的服务器支持完整音乐库扫描。",
   "serverStatusConnected": "已连接",
   "serverStatusConnecting": "连接中",
   "serverStatusOffline": "离线",
@@ -1797,24 +1797,24 @@
   "addServerOrService": "添加服务器 / 服务",
   "welcomeTourTitle": "欢迎导览",
   "welcomeTourSubtitle": "重新播放新手引导体验",
-  "muslyPlaybackDev": "播放回顾预览（测试模式）",
+  "muslyPlaybackDev": "年度回顾预览（测试模式）",
   "muslyPlaybackDevSubtitle": "无需等到 11 月，直接体验你的年度回顾预览",
   "muslyPlaybackAnnual": "Musly 年度回顾",
   "muslyPlaybackAnnualSubtitle": "每年 11 月下旬至次年 1 月中旬会自动解锁你的年度回顾。\n\n继续听歌，拓展你的音乐宇宙！",
   "sectionAboutSupport": "支持",
   "thanksForRating": "感谢评分！",
   "rateMusly": "评价 Musly",
-  "alreadyRatedSubtitle": "您已评价过此应用",
-  "shareFeedbackSubtitle": "分享您的反馈",
+  "alreadyRatedSubtitle": "你已评价过此应用",
+  "shareFeedbackSubtitle": "分享你的反馈",
   "supportMuslyTitle": "支持 Musly",
   "supportMuslySubtitle": "加入 Discord 或捐助",
   "rateMuslyDialogTitle": "评价 Musly",
-  "rateMuslyDialogQuestion": "您的使用体验如何？",
-  "optionalFeedbackHint": "可选反馈...",
+  "rateMuslyDialogQuestion": "你的使用体验如何？",
+  "optionalFeedbackHint": "可选反馈…",
   "submit": "提交",
-  "thankYouFeedback": "感谢您的反馈！",
-  "devPlaybackTapsAway": "再点击 {count} 次即可解锁开发者播放回顾预览",
-  "devPlaybackUnlocked": "开发者播放回顾预览已解锁！",
+  "thankYouFeedback": "感谢你的反馈！",
+  "devPlaybackTapsAway": "再点击 {count} 次即可解锁开发者年度回顾预览",
+  "devPlaybackUnlocked": "开发者年度回顾预览已解锁！",
   "craftedWith": "用",
   "inItaly": "在意大利倾心打造",
   "switchServerTitle": "切换服务器",
@@ -1829,7 +1829,7 @@
   "removeServerTitle": "移除服务器",
   "removeServerConfirm": "确定要从已保存的服务器中移除“{name}”吗？",
   "noPlaylistsFound": "未找到歌单",
-  "supportDialogDescription": "Musly 是一个免费开源项目，您的支持能帮助它持续发展！",
+  "supportDialogDescription": "Musly 是一个免费开源项目，你的支持能帮助它持续发展！",
   "supportDialogJoinDiscord": "加入我们的 Discord",
   "supportDialogDiscordSubtitle": "获取帮助、建议功能、和我们聊天",
   "supportDialogDonateTitle": "捐助支持",
@@ -1840,8 +1840,8 @@
   "songsAddedToQueue": "{count, plural, =1{已将 1 首歌曲添加到队列} other{已将 {count} 首歌曲添加到队列}}",
   "searchInAlbum": "在专辑中搜索",
   "searchInPlaylist": "在歌单中搜索",
-  "filterTracks": "筛选曲目...",
-  "filterSongs": "筛选歌曲...",
+  "filterTracks": "筛选曲目…",
+  "filterSongs": "筛选歌曲…",
   "noSongsInQueue": "队列中没有歌曲",
   "moreOptions": "更多选项",
   "upNext": "接下来播放",
@@ -1867,7 +1867,7 @@
   "alreadyInPlaylistConfirm": "“{title}”已在“{playlist}”中，仍要添加吗？",
   "addAnyway": "仍然添加",
   "offlineModeQuestion": "使用离线模式？",
-  "drumroll": "揭晓中...",
+  "drumroll": "揭晓中…",
   "readyToDiscoverTopSong": "准备好揭晓\n你的年度第一首歌了吗？",
   "tapToBegin": "点击开始",
   "minutesListened": "聆听分钟数",
@@ -1889,11 +1889,11 @@
   "minutes": "分钟",
   "nowPlayingHeader": "正在播放",
   "privacyFirstTitle": "隐私至上",
-  "privacyFirstSubtitle": "您的数据始终由您掌控。",
+  "privacyFirstSubtitle": "你的数据始终由你掌控。",
   "noDataSellingTitle": "不出售数据",
-  "noDataSellingDescription": "我们绝不向第三方出售、分享或转移您的个人数据。",
+  "noDataSellingDescription": "我们绝不向第三方出售、分享或转移你的个人数据。",
   "localFirstStorageTitle": "本地优先存储",
-  "localFirstStorageDescription": "您的音乐库和凭据始终保留在您的设备上。",
+  "localFirstStorageDescription": "你的音乐库和凭据始终保留在你的设备上。",
   "privateOpenTitle": "100% 私密且开放",
   "privateOpenDescription": "Musly 完全不包含遥测功能，不会收集任何个人标识、使用追踪或分析数据。",
   "readFullPrivacyPolicy": "阅读完整隐私政策",
@@ -1915,7 +1915,7 @@
   "downloads": "下载",
   "noDownloadedSongsYet": "还没有已下载的歌曲",
   "noDownloadedAlbumsYet": "还没有已下载的专辑",
-  "connectedToWebStream": "已连接到 Web Stream",
+  "connectedToWebStream": "已连接到网络串流",
   "allowSelfSignedCertificatesSubtitle": "适用于局域网或自定义自签名 SSL 证书",
   "legacyAuthenticationSubtitle": "旧版 Subsonic API 需要启用",
   "certificateFileSubtitle": ".crt、.pem 或 .cer 文件",
@@ -1929,7 +1929,7 @@
   "downloadAll": "全部下载",
   "createPlaylistSubtitle": "用你喜欢的曲目创建专属歌单",
   "addMusicSource": "添加音乐源",
-  "addMusicSourceSubtitle": "连接 Navidrome、Jellyfin 或 Web Stream",
+  "addMusicSourceSubtitle": "连接 Navidrome、Jellyfin 或网络串流",
   "removeFromFavoritesTitle": "取消收藏？",
   "removeFromFavoritesConfirm": "要将“{title}”从收藏中移除吗？",
   "failedToRemove": "移除失败：{error}",
@@ -1938,7 +1938,7 @@
   "sortDurationLongest": "时长（最长优先）",
   "connectToServer": "连接服务器",
   "renameProfile": "重命名配置",
-  "addWebStream": "添加 Web Stream",
+  "addWebStream": "添加网络串流",
   "addWebStreamSubtitle": "无需登录，即刻串流",
   "recentSearches": "最近搜索",
   "createPlaylistToGetStarted": "创建一个歌单开始使用吧",
@@ -1955,11 +1955,11 @@
   "onboardingSlide1Feature2Title": "支持本地音乐",
   "onboardingSlide1Feature2Desc": "无需设置服务器，直接播放你的离线音乐收藏。",
   "onboardingSlide1Feature3Title": "无损 Hi-Res 音频",
-  "onboardingSlide1Feature3Desc": "还原音质的 FLAC、ALAC、Opus 及无缝播放。",
+  "onboardingSlide1Feature3Desc": "支持无损 FLAC、ALAC、Opus 以及无缝播放。",
   "onboardingSlide2TitlePrefix": "智能混音，\n",
   "onboardingSlide2TitleHighlight": "为你而生。",
   "onboardingSlide2Description": "Musly 在设备端学习你的聆听习惯，打造动态每日混音，找回被遗忘的心头好。",
-  "onboardingSlide2Feature1Title": "算法化口味分析",
+  "onboardingSlide2Feature1Title": "算法驱动的口味分析",
   "onboardingSlide2Feature1Desc": "结合播放频率、跳过和评分，并随时间衰减权重。",
   "onboardingSlide2Feature2Title": "个性化每日混音",
   "onboardingSlide2Feature2Desc": "自动生成“为你制作”“再次聆听”和热门精选歌单。",
@@ -1967,11 +1967,11 @@
   "onboardingSlide2Feature3Desc": "你的听歌画像只保留在你自己的设备上。",
   "onboardingSlide3TitlePrefix": "完全私密。\n",
   "onboardingSlide3TitleHighlight": "无广告，无追踪。",
-  "onboardingSlide3Description": "零分析、零遥测。在完全私密的环境中享受时间同步歌词、离线下载和桌面同步。",
+  "onboardingSlide3Description": "零分析、零遥测。在完全私密的环境中享受逐行同步歌词、离线下载和桌面同步。",
   "onboardingSlide3Feature1Title": "零遥测与追踪",
   "onboardingSlide3Feature1Desc": "无第三方 SDK、无追踪器、无广告，完全开源。",
-  "onboardingSlide3Feature2Title": "时间同步歌词",
-  "onboardingSlide3Feature2Desc": "实时同步卡拉 OK 歌词，支持 LRCLIB 回退。",
+  "onboardingSlide3Feature2Title": "逐行同步歌词",
+  "onboardingSlide3Feature2Desc": "逐字高亮卡拉 OK 式歌词，支持 LRCLIB 备用来源。",
   "onboardingSlide3Feature3Title": "离线下载管理",
   "onboardingSlide3Feature3Desc": "批量下载并缓存整个歌单和专辑。",
   "finishTour": "完成导览",
@@ -1989,10 +1989,10 @@
   "dynamicColor": "Material You（动态取色）",
   "muslyPlayback": "Musly 年度回顾",
   "synthesizingUniverse": "正在合成你的聆听宇宙",
-  "getReadyForBeatDrop": "准备好迎接节奏高潮...",
+  "getReadyForBeatDrop": "准备好迎接节奏高潮…",
   "yourYearInSound": "你的 {year}\n音乐时光",
   "yourYearInSoundSubtitle": "你探索了声音的深度，重温了难忘时刻，用音乐编织了回忆。",
-  "yourMusicalChronotype": "你的音乐时间类型",
+  "yourMusicalChronotype": "你的音乐作息类型",
   "genreGalaxy": "曲风星系",
   "soundsThatGuidedYou": "那些陪伴你的声音",
   "yourMusicalAnchors": "你的音乐锚点",
@@ -2080,7 +2080,7 @@
   "androidAutoUseActiveServer": "使用应用当前服务器",
   "desktopOverlaySection": "桌面悬浮层",
   "spotverlayTitle": "Spotverlay",
-  "spotverlayDescription": "如果你想要一个美观轻量的“Made for Musly”桌面悬浮层，可以使用 Spotverlay（https://github.com/dddevid/Spotverlay）",
+  "spotverlayDescription": "如果你想要一个美观轻量的 Musly 桌面悬浮层，可以使用 Spotverlay（https://github.com/dddevid/Spotverlay）",
   "removeFromQueue": "从队列移除",
   "generateMoreSongs": "生成更多歌曲",
   "generatingSimilarSongs": "正在寻找相似歌曲…",

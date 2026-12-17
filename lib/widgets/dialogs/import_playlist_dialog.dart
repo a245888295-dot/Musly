@@ -580,7 +580,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ElevatedButton.icon(
           onPressed: _startImport,
           icon: const Icon(CupertinoIcons.cloud_download),
-          label: Text('导入 ${p.totalTracks} 首歌曲到 Web Stream'),
+          label: Text('导入 ${p.totalTracks} 首歌曲到网络串流'),
           style: ElevatedButton.styleFrom(
             backgroundColor: primaryColor,
             foregroundColor: Colors.white,
@@ -698,7 +698,7 @@ class _ImportPlaylistDialogState extends State<ImportPlaylistDialog> {
         ),
         const SizedBox(height: 6),
         Text(
-          '“${p?.name ?? '歌单'}”已可在 Web Stream 中收听',
+          '“${p?.name ?? '歌单'}”已可在网络串流中收听',
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: 13,

@@ -305,8 +305,8 @@ class YoutubeService {
 
     return Song(
       id: id,
-      title: d['title'] as String? ?? 'Unknown Title',
-      artist: d['artist'] as String? ?? 'Unknown Artist',
+      title: d['title'] as String? ?? '未知曲目',
+      artist: d['artist'] as String? ?? '未知艺术家',
       album: d['album'] as String?,
       duration: d['duration'] as int?,
       coverArt: coverArt,
@@ -571,7 +571,7 @@ class YoutubeService {
       final songs = items.map(_mapDictToSong).toList();
       return Playlist(
         id: id,
-        name: 'Web Stream 歌单',
+        name: '网络串流歌单',
         songCount: songs.length,
         songs: songs,
       );

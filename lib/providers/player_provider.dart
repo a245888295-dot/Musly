@@ -1640,7 +1640,7 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
         final success = await _castService.loadMedia(
           url: playUrl,
           title: song.title,
-          artist: song.artist ?? 'Unknown Artist',
+          artist: song.artist ?? '未知艺术家',
           imageUrl: coverUrl,
           albumName: song.album,
           trackNumber: song.track,
@@ -1703,7 +1703,7 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
           final success = await _upnpService.loadAndPlay(
             url: playUrl,
             title: song.title,
-            artist: song.artist ?? 'Unknown Artist',
+            artist: song.artist ?? '未知艺术家',
             album: song.album,
             albumArtUrl: song.coverArt != null
                 ? _subsonicService.getCoverArtUrl(song.coverArt, size: 800)
@@ -3172,12 +3172,12 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
   String _discordStateText() {
     switch (_discordRpcStateStyle) {
       case 'song_title':
-        return _currentSong?.title ?? 'Unknown Song';
+        return _currentSong?.title ?? '未知歌曲';
       case 'app_name':
         return 'Musly';
       case 'artist':
       default:
-        return _currentSong?.artist ?? 'Unknown Artist';
+        return _currentSong?.artist ?? '未知艺术家';
     }
   }
 
@@ -3223,7 +3223,7 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
           largeImageKey: 'musly_logo',
           largeImageText: _currentSong!.album ?? 'Musly',
           smallImageKey: 'musly_logo',
-          smallImageText: 'Paused',
+          smallImageText: '暂停',
           startTime: null,
           endTime: null,
         );
@@ -3240,7 +3240,7 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
           largeImageKey: 'musly_logo',
           largeImageText: _currentSong!.album ?? 'Musly',
           smallImageKey: 'musly_logo',
-          smallImageText: 'Playing',
+          smallImageText: '播放中',
           startTime: startTimestamp,
           endTime: endTimestamp,
         );
@@ -3396,7 +3396,7 @@ class PlayerProvider extends ChangeNotifier with WidgetsBindingObserver implemen
       await _upnpService.setNextUri(
         url: nextUrl,
         title: nextSong.title,
-        artist: nextSong.artist ?? 'Unknown Artist',
+        artist: nextSong.artist ?? '未知艺术家',
         album: nextSong.album,
         albumArtUrl: nextSong.coverArt != null
             ? _subsonicService.getCoverArtUrl(nextSong.coverArt, size: 800)

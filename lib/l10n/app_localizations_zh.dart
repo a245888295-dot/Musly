@@ -29,7 +29,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get forYou => '为你推荐';
 
   @override
-  String get quickPicks => '快速选择';
+  String get quickPicks => '快速精选';
 
   @override
   String get discoverMix => '发现混音';
@@ -71,7 +71,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get errorLoadingSongs => '加载歌曲出错';
 
   @override
-  String get noSongsInGenre => '该分类没有歌曲';
+  String get noSongsInGenre => '该曲风下没有歌曲';
 
   @override
   String get errorLoadingAlbums => '加载专辑出错';
@@ -127,7 +127,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get playlists => '歌单';
 
   @override
-  String get genres => '分类';
+  String get genres => '曲风';
 
   @override
   String get years => '年份';
@@ -274,7 +274,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noLyricsAvailable => '暂无歌词';
 
   @override
-  String get loading => '加载中...';
+  String get loading => '加载中…';
 
   @override
   String get error => '错误';
@@ -286,7 +286,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noResults => '无结果';
 
   @override
-  String get searchHint => '搜索歌曲、专辑、艺术家...';
+  String get searchHint => '搜索歌曲、专辑、艺术家…';
 
   @override
   String get allSongs => '全部歌曲';
@@ -408,7 +408,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get clearListeningHistory => '清除收听历史';
 
   @override
-  String get confirmClearHistory => '这将重置您的所有收听数据和推荐。确定吗？';
+  String get confirmClearHistory => '这将重置你的所有收听数据和推荐。确定吗？';
 
   @override
   String get historyCleared => '收听历史已清除';
@@ -435,7 +435,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get checkTranslationUpdates => '检查翻译更新';
 
   @override
-  String get checkTranslationUpdatesSubtitle => '实时同步最新的社区翻译 (OTA)';
+  String get checkTranslationUpdatesSubtitle => '实时获取最新的社区翻译（OTA）';
 
   @override
   String get checkingTranslationUpdates => '正在检查翻译更新…';
@@ -574,7 +574,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get liveSearch => '实时搜索';
 
   @override
-  String get liveSearchSubtitle => '输入时即时更新结果，而不是显示下拉框';
+  String get liveSearchSubtitle => '输入时实时显示搜索结果，而非弹出建议下拉列表';
 
   @override
   String get homeSection => '首页';
@@ -589,13 +589,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get categoryMadeForYou => '为你制作';
 
   @override
-  String get categoryNewReleases => '新歌首发';
+  String get categoryNewReleases => '最新发行';
 
   @override
   String get categoryTopRated => '评分最高';
 
   @override
-  String get categoryGenres => '分类';
+  String get categoryGenres => '曲风';
 
   @override
   String get categoryFavorites => '收藏';
@@ -763,7 +763,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String downloadingLibrary(int progress, int total) {
-    return '正在下载音乐库... $progress/$total';
+    return '正在下载音乐库… $progress/$total';
   }
 
   @override
@@ -771,7 +771,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String downloadLibraryConfirm(int count) {
-    return '这将下载 $count 首歌曲到您的设备。这可能需要一段时间并占用大量存储空间。\n\n是否继续？';
+    return '这将下载 $count 首歌曲到你的设备。这可能需要一段时间并占用大量存储空间。\n\n是否继续？';
   }
 
   @override
@@ -808,7 +808,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get downloadsDeleted => '所有下载已删除';
 
   @override
-  String get noSongsAvailable => '没有可用歌曲。请先加载您的音乐库。';
+  String get noSongsAvailable => '没有可用歌曲。请先加载你的音乐库。';
 
   @override
   String get sectionBpmAnalysis => 'BPM 分析';
@@ -896,7 +896,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String downloading(int percent) {
-    return '正在下载... $percent%';
+    return '正在下载… $percent%';
   }
 
   @override
@@ -1025,7 +1025,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noListeningHistory => '没有收听历史';
 
   @override
-  String get songsWillAppearHere => '您播放的歌曲将显示在这里';
+  String get songsWillAppearHere => '你播放的歌曲将显示在这里';
 
   @override
   String get sortByTitleAZ => '标题 (A-Z)';
@@ -1064,7 +1064,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get openHomepage => '打开首页';
 
   @override
-  String get copyStreamUrl => '复制流地址';
+  String get copyStreamUrl => '复制串流地址';
 
   @override
   String get failedToLoadRadioStations => '加载电台失败';
@@ -1073,10 +1073,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noRadioStations => '没有电台';
 
   @override
-  String get noRadioStationsHint => '在您的 Navidrome 服务器设置中添加电台以在此处查看。';
+  String get noRadioStationsHint => '在你的 Navidrome 服务器设置中添加电台以在此处查看。';
 
   @override
-  String get connectToServerSubtitle => '连接到您的 Subsonic 服务器';
+  String get connectToServerSubtitle => '连接到你的 Subsonic 服务器';
 
   @override
   String get pleaseEnterServerUrl => '请输入服务器地址';
@@ -1141,13 +1141,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get useLocalFiles => '使用本地文件';
 
   @override
-  String get startingScan => '正在开始扫描...';
+  String get startingScan => '正在开始扫描…';
 
   @override
   String get storagePermissionRequired => '需要存储权限才能扫描本地文件';
 
   @override
-  String get noMusicFilesFound => '在您的设备上未找到音乐文件';
+  String get noMusicFilesFound => '在你的设备上未找到音乐文件';
 
   @override
   String get remove => '移除';
@@ -1182,7 +1182,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get checkForUpdates => '检查更新';
 
   @override
-  String get checkingForUpdates => '正在检查更新...';
+  String get checkingForUpdates => '正在检查更新…';
 
   @override
   String get appUpToDate => 'Musly 已是最新版本';
@@ -1194,7 +1194,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get updateNow => '立即更新';
 
   @override
-  String get downloadingUpdate => '正在下载更新...';
+  String get downloadingUpdate => '正在下载更新…';
 
   @override
   String get openOnGitHub => '在 GitHub 上打开';
@@ -1203,7 +1203,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get skipThisVersion => '跳过此版本';
 
   @override
-  String get updateDownloaded => '下载完成，正在开始安装...';
+  String get updateDownloaded => '下载完成，正在开始安装…';
 
   @override
   String get likedSongsSidebar => '喜欢的歌曲';
@@ -1241,10 +1241,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get localFilesModeBanner => '本地文件模式';
 
   @override
-  String get offlineModeBanner => '离线模式 - 仅播放已下载的音乐';
+  String get offlineModeBanner => '离线模式 · 仅播放已下载的音乐';
 
   @override
-  String get updateAvailableSubtitle => '新版本的 Musly 已可用！';
+  String get updateAvailableSubtitle => 'Musly 有新版本可用！';
 
   @override
   String updateCurrentVersion(String version) {
@@ -1278,13 +1278,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addedArtistToQueueError => '添加艺术家到播放队列失败';
 
   @override
-  String get casting => '投射中';
+  String get casting => '投屏中';
 
   @override
   String get dlna => 'DLNA';
 
   @override
-  String get castDlnaBeta => '投射 / DLNA（测试版）';
+  String get castDlnaBeta => '投屏 / DLNA（测试版）';
 
   @override
   String get chromecast => 'Chromecast';
@@ -1299,7 +1299,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get searchingDevices => '正在搜索设备';
 
   @override
-  String get castWifiHint => '请确保您的投射/DLNA设备\n处于同一 Wi-Fi 网络上';
+  String get castWifiHint => '请确保你的投屏 / DLNA 设备与手机连接在同一 Wi-Fi 网络';
 
   @override
   String connectedToDevice(String name) {
@@ -1335,13 +1335,13 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get errorLoadingGenres => '加载分类出错';
+  String get errorLoadingGenres => '加载曲风出错';
 
   @override
-  String get noGenresFound => '未找到分类';
+  String get noGenresFound => '未找到曲风';
 
   @override
-  String get noAlbumsInGenre => '该分类中没有专辑';
+  String get noAlbumsInGenre => '该曲风下没有专辑';
 
   @override
   String genreTooltip(int songCount, int albumCount) {
@@ -1574,7 +1574,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get transcodingWifiQuality => 'WiFi 音质';
 
   @override
-  String get transcodingWifiQualitySubtitleSmart => '在 WiFi 下自动使用';
+  String get transcodingWifiQualitySubtitleSmart => 'WiFi 下自动使用';
 
   @override
   String get transcodingWifiQualitySubtitle => '连接 WiFi 时使用的码率';
@@ -1583,7 +1583,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get transcodingMobileQuality => '移动数据音质';
 
   @override
-  String get transcodingMobileQualitySubtitleSmart => '在移动数据上自动使用';
+  String get transcodingMobileQualitySubtitleSmart => '移动数据下自动使用';
 
   @override
   String get transcodingMobileQualitySubtitle => '使用移动数据时使用的码率';
@@ -1675,7 +1675,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get aboutDeviceId => '关于设备 ID';
 
   @override
-  String get aboutDeviceIdSubtitle => '这是由应用生成的匿名标识符，无法关联到您的个人身份，仅用于统计分析。';
+  String get aboutDeviceIdSubtitle => '这是由应用生成的匿名标识符，无法关联到你的个人身份，仅用于统计分析。';
 
   @override
   String get supportGreeting => '你好！';
@@ -1720,7 +1720,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get supportWayEnjoy => '尽情享受音乐！';
 
   @override
-  String get supportMadeWithLove => '用心打造于意大利';
+  String get supportMadeWithLove => '在意大利用心打造';
 
   @override
   String get playbackSpeed => '播放速度';
@@ -1856,7 +1856,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get audioFocusDenied => '无法开始播放——其他应用占用音频焦点';
+  String get audioFocusDenied => '无法开始播放：音频焦点被其他应用占用';
 
   @override
   String get addToLibrary => '添加到音乐库';
@@ -1880,7 +1880,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get currentlyPlayingOn => '当前正在播放于';
 
   @override
-  String get noDevicesFound => '在您的 Wi-Fi 网络中没有找到其他 Musly 设备。';
+  String get noDevicesFound => '在你的 Wi-Fi 网络中没有找到其他 Musly 设备。';
 
   @override
   String get transferPlaybackHere => '将播放转移到这里';
@@ -1918,7 +1918,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get muslyWrapped => 'Musly 年度回顾';
 
   @override
-  String get wrappedSeasonal => 'Musly 播放回顾为限时开放';
+  String get wrappedSeasonal => 'Musly 年度回顾限时开放';
 
   @override
   String get playYourTopSongs => '播放你的年度最爱歌曲';
@@ -1987,7 +1987,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get lyricsTranslationLanguage => '翻译语言';
 
   @override
-  String get translatingLyrics => '正在翻译歌词...';
+  String get translatingLyrics => '正在翻译歌词…';
 
   @override
   String get translateLyricsTooltip => '切换歌词翻译';
@@ -2017,7 +2017,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get testConnection => '测试连接';
 
   @override
-  String get testingConnection => '正在测试连接...';
+  String get testingConnection => '正在测试连接…';
 
   @override
   String connectionSuccess(String version) {
@@ -2040,7 +2040,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sendToLidarr => '发送到 Lidarr';
 
   @override
-  String get sentToLidarr => '已添加到 Lidarr！正在开始搜索...';
+  String get sentToLidarr => '已添加到 Lidarr！正在开始搜索…';
 
   @override
   String get failedToSendToLidarr => '添加到 Lidarr 失败';
@@ -2167,10 +2167,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get folderRemoved => '文件夹已移除';
 
   @override
-  String get loadingLibrary => '正在加载音乐库...';
+  String get loadingLibrary => '正在加载音乐库…';
 
   @override
-  String get libraryEmptyError => '音乐库似乎为空或加载失败。请确认您的服务器支持完整音乐库扫描。';
+  String get libraryEmptyError => '音乐库似乎为空或加载失败。请确认你的服务器支持完整音乐库扫描。';
 
   @override
   String get serverStatusConnected => '已连接';
@@ -2206,7 +2206,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get welcomeTourSubtitle => '重新播放新手引导体验';
 
   @override
-  String get muslyPlaybackDev => '播放回顾预览（测试模式）';
+  String get muslyPlaybackDev => '年度回顾预览（测试模式）';
 
   @override
   String get muslyPlaybackDevSubtitle => '无需等到 11 月，直接体验你的年度回顾预览';
@@ -2227,10 +2227,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get rateMusly => '评价 Musly';
 
   @override
-  String get alreadyRatedSubtitle => '您已评价过此应用';
+  String get alreadyRatedSubtitle => '你已评价过此应用';
 
   @override
-  String get shareFeedbackSubtitle => '分享您的反馈';
+  String get shareFeedbackSubtitle => '分享你的反馈';
 
   @override
   String get supportMuslyTitle => '支持 Musly';
@@ -2242,24 +2242,24 @@ class AppLocalizationsZh extends AppLocalizations {
   String get rateMuslyDialogTitle => '评价 Musly';
 
   @override
-  String get rateMuslyDialogQuestion => '您的使用体验如何？';
+  String get rateMuslyDialogQuestion => '你的使用体验如何？';
 
   @override
-  String get optionalFeedbackHint => '可选反馈...';
+  String get optionalFeedbackHint => '可选反馈…';
 
   @override
   String get submit => '提交';
 
   @override
-  String get thankYouFeedback => '感谢您的反馈！';
+  String get thankYouFeedback => '感谢你的反馈！';
 
   @override
   String devPlaybackTapsAway(int count) {
-    return '再点击 $count 次即可解锁开发者播放回顾预览';
+    return '再点击 $count 次即可解锁开发者年度回顾预览';
   }
 
   @override
-  String get devPlaybackUnlocked => '开发者播放回顾预览已解锁！';
+  String get devPlaybackUnlocked => '开发者年度回顾预览已解锁！';
 
   @override
   String get craftedWith => '用';
@@ -2310,7 +2310,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noPlaylistsFound => '未找到歌单';
 
   @override
-  String get supportDialogDescription => 'Musly 是一个免费开源项目，您的支持能帮助它持续发展！';
+  String get supportDialogDescription => 'Musly 是一个免费开源项目，你的支持能帮助它持续发展！';
 
   @override
   String get supportDialogJoinDiscord => '加入我们的 Discord';
@@ -2350,10 +2350,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get searchInPlaylist => '在歌单中搜索';
 
   @override
-  String get filterTracks => '筛选曲目...';
+  String get filterTracks => '筛选曲目…';
 
   @override
-  String get filterSongs => '筛选歌曲...';
+  String get filterSongs => '筛选歌曲…';
 
   @override
   String get noSongsInQueue => '队列中没有歌曲';
@@ -2447,7 +2447,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get offlineModeQuestion => '使用离线模式？';
 
   @override
-  String get drumroll => '揭晓中...';
+  String get drumroll => '揭晓中…';
 
   @override
   String get readyToDiscoverTopSong => '准备好揭晓\n你的年度第一首歌了吗？';
@@ -2527,19 +2527,19 @@ class AppLocalizationsZh extends AppLocalizations {
   String get privacyFirstTitle => '隐私至上';
 
   @override
-  String get privacyFirstSubtitle => '您的数据始终由您掌控。';
+  String get privacyFirstSubtitle => '你的数据始终由你掌控。';
 
   @override
   String get noDataSellingTitle => '不出售数据';
 
   @override
-  String get noDataSellingDescription => '我们绝不向第三方出售、分享或转移您的个人数据。';
+  String get noDataSellingDescription => '我们绝不向第三方出售、分享或转移你的个人数据。';
 
   @override
   String get localFirstStorageTitle => '本地优先存储';
 
   @override
-  String get localFirstStorageDescription => '您的音乐库和凭据始终保留在您的设备上。';
+  String get localFirstStorageDescription => '你的音乐库和凭据始终保留在你的设备上。';
 
   @override
   String get privateOpenTitle => '100% 私密且开放';
@@ -2605,7 +2605,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noDownloadedAlbumsYet => '还没有已下载的专辑';
 
   @override
-  String get connectedToWebStream => '已连接到 Web Stream';
+  String get connectedToWebStream => '已连接到网络串流';
 
   @override
   String get allowSelfSignedCertificatesSubtitle => '适用于局域网或自定义自签名 SSL 证书';
@@ -2649,7 +2649,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addMusicSource => '添加音乐源';
 
   @override
-  String get addMusicSourceSubtitle => '连接 Navidrome、Jellyfin 或 Web Stream';
+  String get addMusicSourceSubtitle => '连接 Navidrome、Jellyfin 或网络串流';
 
   @override
   String get removeFromFavoritesTitle => '取消收藏？';
@@ -2682,7 +2682,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get renameProfile => '重命名配置';
 
   @override
-  String get addWebStream => '添加 Web Stream';
+  String get addWebStream => '添加网络串流';
 
   @override
   String get addWebStreamSubtitle => '无需登录，即刻串流';
@@ -2733,7 +2733,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingSlide1Feature3Title => '无损 Hi-Res 音频';
 
   @override
-  String get onboardingSlide1Feature3Desc => '还原音质的 FLAC、ALAC、Opus 及无缝播放。';
+  String get onboardingSlide1Feature3Desc => '支持无损 FLAC、ALAC、Opus 以及无缝播放。';
 
   @override
   String get onboardingSlide2TitlePrefix => '智能混音，\n';
@@ -2745,7 +2745,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingSlide2Description => 'Musly 在设备端学习你的聆听习惯，打造动态每日混音，找回被遗忘的心头好。';
 
   @override
-  String get onboardingSlide2Feature1Title => '算法化口味分析';
+  String get onboardingSlide2Feature1Title => '算法驱动的口味分析';
 
   @override
   String get onboardingSlide2Feature1Desc => '结合播放频率、跳过和评分，并随时间衰减权重。';
@@ -2769,7 +2769,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingSlide3TitleHighlight => '无广告，无追踪。';
 
   @override
-  String get onboardingSlide3Description => '零分析、零遥测。在完全私密的环境中享受时间同步歌词、离线下载和桌面同步。';
+  String get onboardingSlide3Description => '零分析、零遥测。在完全私密的环境中享受逐行同步歌词、离线下载和桌面同步。';
 
   @override
   String get onboardingSlide3Feature1Title => '零遥测与追踪';
@@ -2778,10 +2778,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingSlide3Feature1Desc => '无第三方 SDK、无追踪器、无广告，完全开源。';
 
   @override
-  String get onboardingSlide3Feature2Title => '时间同步歌词';
+  String get onboardingSlide3Feature2Title => '逐行同步歌词';
 
   @override
-  String get onboardingSlide3Feature2Desc => '实时同步卡拉 OK 歌词，支持 LRCLIB 回退。';
+  String get onboardingSlide3Feature2Desc => '逐字高亮卡拉 OK 式歌词，支持 LRCLIB 备用来源。';
 
   @override
   String get onboardingSlide3Feature3Title => '离线下载管理';
@@ -2837,7 +2837,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get synthesizingUniverse => '正在合成你的聆听宇宙';
 
   @override
-  String get getReadyForBeatDrop => '准备好迎接节奏高潮...';
+  String get getReadyForBeatDrop => '准备好迎接节奏高潮…';
 
   @override
   String yourYearInSound(int year) {
@@ -2848,7 +2848,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get yourYearInSoundSubtitle => '你探索了声音的深度，重温了难忘时刻，用音乐编织了回忆。';
 
   @override
-  String get yourMusicalChronotype => '你的音乐时间类型';
+  String get yourMusicalChronotype => '你的音乐作息类型';
 
   @override
   String get genreGalaxy => '曲风星系';
@@ -3112,7 +3112,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get spotverlayTitle => 'Spotverlay';
 
   @override
-  String get spotverlayDescription => '如果你想要一个美观轻量的“Made for Musly”桌面悬浮层，可以使用 Spotverlay（https://github.com/dddevid/Spotverlay）';
+  String get spotverlayDescription => '如果你想要一个美观轻量的 Musly 桌面悬浮层，可以使用 Spotverlay（https://github.com/dddevid/Spotverlay）';
 
   @override
   String get removeFromQueue => '从队列移除';

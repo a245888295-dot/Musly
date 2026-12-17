@@ -139,7 +139,7 @@ class _ArtistCardState extends State<ArtistCard> {
                 ),
                 if (widget.artist.albumCount != null)
                   Text(
-                    '${widget.artist.albumCount} albums',
+                    '${widget.artist.albumCount} 张专辑',
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: isDark
                           ? AppTheme.darkSecondaryText

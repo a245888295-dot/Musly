@@ -1375,7 +1375,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                       const SizedBox(height: 3),
                       Text(
                         topSong.song.artist ??
-                            (l10n?.unknownArtist ?? 'Unknown Artist'),
+                            (l10n?.unknownArtist ?? '未知艺术家'),
                         style: TextStyle(
                             fontSize: 13,
                             color: Colors.white.withValues(alpha: 0.7)),
@@ -1443,7 +1443,7 @@ class _WrappedScreenState extends State<WrappedScreen>
                           ),
                           Text(
                             rank.song.artist ??
-                                (l10n?.unknownArtist ?? 'Unknown Artist'),
+                                (l10n?.unknownArtist ?? '未知艺术家'),
                             style: TextStyle(
                                 fontSize: 12,
                                 color: Colors.white.withValues(alpha: 0.6)),

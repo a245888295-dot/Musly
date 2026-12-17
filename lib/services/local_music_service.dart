@@ -285,14 +285,14 @@ class LocalMusicService extends ChangeNotifier {
 
     final hasPermission = await requestPermission();
     if (!hasPermission) {
-      _scanStatus = 'Permission denied';
+      _scanStatus = '未授予访问权限';
       notifyListeners();
       return;
     }
 
     _isScanning = true;
     _scanProgress = 0.0;
-    _scanStatus = 'Scanning for music...';
+    _scanStatus = '正在扫描音乐…';
     notifyListeners();
 
     try {
@@ -306,7 +306,7 @@ class LocalMusicService extends ChangeNotifier {
         }
       }
 
-      _scanStatus = 'Found ${audioFiles.length} files, processing...';
+      _scanStatus = '找到 ${audioFiles.length} 个文件，正在处理…';
       notifyListeners();
 
       _songs.clear();
@@ -325,7 +325,7 @@ class LocalMusicService extends ChangeNotifier {
 
         _scanProgress = totalFiles > 0 ? (i + 1) / totalFiles : 1.0;
         if (i % 3 == 0 || i == totalFiles - 1) {
-          _scanStatus = 'Processing: ${i + 1} / $totalFiles';
+          _scanStatus = '正在处理：${i + 1} / $totalFiles';
           notifyListeners();
           await Future<void>.delayed(const Duration(milliseconds: 1));
         }
@@ -335,9 +335,9 @@ class LocalMusicService extends ChangeNotifier {
 
       await _cacheLibrary();
 
-      _scanStatus = 'Found ${_songs.length} songs';
+      _scanStatus = '找到 ${_songs.length} 首歌曲';
     } catch (e) {
-      _scanStatus = 'Error: $e';
+      _scanStatus = '出错：$e';
       debugPrint('Scan error: $e');
     } finally {
       _isScanning = false;
@@ -511,7 +511,7 @@ class LocalMusicService extends ChangeNotifier {
         .trim();
     if (title.isEmpty) title = fileName;
 
-    final resolvedArtist = artist ?? 'Unknown Artist';
+    final resolvedArtist = artist ?? '未知艺术家';
     final albumId = 'local_album_${albumName.hashCode.abs()}';
     final artistId = 'local_artist_${resolvedArtist.hashCode.abs()}';
 
@@ -562,8 +562,8 @@ class LocalMusicService extends ChangeNotifier {
       _albums.add(
         Album(
           id: entry.key,
-          name: firstSong.album ?? 'Unknown Album',
-          artist: firstSong.artist ?? 'Unknown Artist',
+          name: firstSong.album ?? '未知专辑',
+          artist: firstSong.artist ?? '未知艺术家',
           artistId: firstSong.artistId,
           songCount: songs.length,
           year: firstSong.year,
@@ -579,7 +579,7 @@ class LocalMusicService extends ChangeNotifier {
       _artists.add(
         Artist(
           id: entry.key,
-          name: firstSong.artist ?? 'Unknown Artist',
+          name: firstSong.artist ?? '未知艺术家',
           albumCount: uniqueAlbums.length,
           isLocal: true,
         ),
@@ -624,7 +624,7 @@ class LocalMusicService extends ChangeNotifier {
   String getStreamUrl(String songId) {
     final song = _songs.firstWhere(
       (s) => s.id == songId,
-      orElse: () => throw Exception('Local song not found'),
+      orElse: () => throw Exception('未找到本地歌曲'),
     );
     return 'file://${song.path}';
   }

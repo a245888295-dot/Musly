@@ -226,7 +226,7 @@ class PlaylistImportService {
     for (final raw in rawTracks) {
       if (raw is! Map<String, dynamic>) continue;
       final trackTitle = raw['title'] as String? ?? 'Unknown';
-      final trackArtist = raw['subtitle'] as String? ?? 'Unknown Artist';
+      final trackArtist = raw['subtitle'] as String? ?? '未知艺术家';
       final durMs = raw['duration'] as int?;
       final duration = durMs != null ? durMs ~/ 1000 : null;
       final uri = raw['uri'] as String?;
@@ -282,8 +282,8 @@ class PlaylistImportService {
             thumb = '${thumb.split('=')[0]}=w800-h800-l90-rj';
           }
           return PlaylistImportTrack(
-            title: item['title'] as String? ?? 'Unknown Title',
-            artist: item['artist'] as String? ?? 'Unknown Artist',
+            title: item['title'] as String? ?? '未知曲目',
+            artist: item['artist'] as String? ?? '未知艺术家',
             album: item['album'] as String?,
             duration: item['duration'] as int?,
             coverArt: thumb ?? 'https://i.ytimg.com/vi/$id/hq720.jpg',
@@ -637,10 +637,10 @@ class PlaylistImportService {
               _normalizeThumbnailUrl(preview.coverArtUrl) ??
               'https://i.ytimg.com/vi/$songId/hq720.jpg',
         ));
-        onProgress?.call(i + 1, total, 'Aggiunto: ${t.title}');
+        onProgress?.call(i + 1, total, '已添加：${t.title}');
       }
     } else {
-      onProgress?.call(0, total, 'Inizio corrispondenza tracce...');
+      onProgress?.call(0, total, '正在匹配曲目…');
 
       const concurrency = 4;
       var processed = 0;
@@ -689,7 +689,7 @@ class PlaylistImportService {
         onProgress?.call(
           processed,
           total,
-          'Corrispondenza ($processed/$total): ${lastTrack.title}',
+          '正在匹配（$processed/$total）：${lastTrack.title}',
         );
       }
     }
@@ -705,9 +705,9 @@ class PlaylistImportService {
       id: newPlaylistId,
       name: finalName,
       comment: preview.source == PlaylistImportSource.spotify
-          ? 'Imported from Spotify'
-          : 'Imported from YouTube Music',
-      owner: 'Web Stream',
+          ? '从 Spotify 导入'
+          : '从 YouTube Music 导入',
+      owner: '网络串流',
       songCount: resolvedSongs.length,
       created: DateTime.now(),
       changed: DateTime.now(),

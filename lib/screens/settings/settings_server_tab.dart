@@ -272,7 +272,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
         ? (
             CupertinoIcons.play_rectangle_fill,
             const [Color(0xFFFF3B30), Color(0xFFFF453A)],
-            'Web Stream'
+            '网络串流'
           )
         : config?.isJellyfin == true
             ? (
@@ -289,7 +289,7 @@ class _SettingsServerTabState extends State<SettingsServerTab> {
     final l10n = AppLocalizations.of(context)!;
     final serverName = config?.displayServerName ?? serviceLabel;
     final displayUrl = config?.displayUrl ??
-        (isYoutube ? 'Web Stream' : l10n.serverStatusNotConnected);
+        (isYoutube ? '网络串流' : l10n.serverStatusNotConnected);
 
     final isConnected = authProvider.state == AuthState.authenticated;
     final isAuthenticating = authProvider.state == AuthState.authenticating;

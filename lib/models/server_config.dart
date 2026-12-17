@@ -41,15 +41,15 @@ class ServerConfig {
 
   String get displayServerName {
     if (name != null && name!.trim().isNotEmpty) return name!.trim();
-    if (isYoutube) return 'Web Stream';
+    if (isYoutube) return '网络串流';
     if (isJellyfin) return 'Jellyfin';
     if (serverType != null && serverType!.isNotEmpty) return serverType!;
     return 'Navidrome / Subsonic';
   }
 
   String get displayUrl {
-    if (isYoutube) return 'Web Stream';
-    if (serverUrl.isEmpty) return 'Not configured';
+    if (isYoutube) return '网络串流';
+    if (serverUrl.isEmpty) return '未配置';
     try {
       final uri = Uri.parse(serverUrl);
       if (uri.host.isNotEmpty) return uri.host;

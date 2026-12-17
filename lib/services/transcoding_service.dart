@@ -21,7 +21,7 @@ class TranscodeBitrate {
   ];
 
   static String getLabel(int bitrate) {
-    if (bitrate == original) return 'Original (No Transcoding)';
+    if (bitrate == original) return '原始音质（不转码）';
     return '$bitrate kbps';
   }
 }
@@ -37,7 +37,7 @@ class TranscodeFormat {
   static String getLabel(String format) {
     switch (format) {
       case original:
-        return 'Original';
+        return '原始格式';
       case mp3:
         return 'MP3';
       case opus:

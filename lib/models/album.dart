@@ -34,7 +34,7 @@ class Album {
   factory Album.fromJson(Map<String, dynamic> json) {
     return Album(
       id: json['id']?.toString() ?? '',
-      name: json['name'] ?? json['album'] ?? 'Unknown Album',
+      name: json['name'] ?? json['album'] ?? '未知专辑',
       artist: json['artist']?.toString(),
       artistId: json['artistId']?.toString(),
       coverArt: json['coverArt']?.toString(),

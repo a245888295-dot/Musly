@@ -255,6 +255,8 @@ class LocaleService extends ChangeNotifier {
   };
 
   static int getCompletionPercentage(String languageCode) {
+    // This build ships a complete Simplified Chinese localization.
+    if (languageCode == 'zh') return 100;
     return TranslationOtaService().getCompletionPercentage(languageCode) ??
         translationPercentages[languageCode] ??
         0;

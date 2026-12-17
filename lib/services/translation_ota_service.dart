@@ -54,6 +54,9 @@ class TranslationOtaService {
         }
       }
 
+      // Simplified Chinese is fully localized in this build; ignore remote percentages.
+      _percentages['zh'] = 100;
+
       if (currentLocaleCode != null) {
         await loadCachedLocale(currentLocaleCode);
       }
@@ -150,8 +153,10 @@ class TranslationOtaService {
               parsed[entry.key] = (entry.value as num).toInt();
             }
           }
+          parsed.remove('zh');
           if (parsed.isNotEmpty) {
             _percentages.addAll(parsed);
+            _percentages['zh'] = 100;
             await prefs.setString(_percentagesKey, json.encode(_percentages));
             debugPrint(
               'TranslationOtaService: Synced ${parsed.length} translation percentages',

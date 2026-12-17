@@ -65,7 +65,7 @@ class Playlist {
 
     return Playlist(
       id: json['id']?.toString() ?? '',
-      name: json['name'] ?? 'Unknown Playlist',
+      name: json['name'] ?? '未知歌单',
       comment: json['comment']?.toString(),
       owner: json['owner']?.toString(),
       public: json['public'] as bool?,

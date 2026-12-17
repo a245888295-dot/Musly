@@ -1299,7 +1299,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get searchingDevices => '正在搜索设备';
 
   @override
-  String get castWifiHint => '请确保你的投屏 / DLNA 设备与手机连接在同一 Wi-Fi 网络';
+  String get castWifiHint => '请确保你的投屏 / DLNA 设备\n与手机连接在同一 Wi-Fi 网络';
 
   @override
   String connectedToDevice(String name) {

@@ -115,7 +115,7 @@ class LidarrService {
 
       if (response.statusCode == 200 && response.data is Map) {
         final data = response.data as Map<String, dynamic>;
-        final version = data['version']?.toString() ?? 'Unknown';
+        final version = data['version']?.toString() ?? '未知';
         final appName = data['appName']?.toString() ?? 'Lidarr';
         return {
           'success': true,

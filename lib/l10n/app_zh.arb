@@ -1288,7 +1288,7 @@
   "@searchingDevices": {
     "description": "Loading message in the device picker when no devices have been found yet"
   },
-  "castWifiHint": "请确保你的投屏 / DLNA 设备与手机连接在同一 Wi-Fi 网络",
+  "castWifiHint": "请确保你的投屏 / DLNA 设备\n与手机连接在同一 Wi-Fi 网络",
   "@castWifiHint": {
     "description": "Hint shown while searching for cast/DLNA devices"
   },

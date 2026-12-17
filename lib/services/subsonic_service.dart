@@ -476,7 +476,7 @@ class SubsonicService {
           .map(
             (l) => MusicFolder(
               id: l['Id']?.toString() ?? '',
-              name: l['Name']?.toString() ?? 'Music',
+              name: l['Name']?.toString() ?? '音乐',
             ),
           )
           .toList();

@@ -263,7 +263,7 @@ class UpnpService extends ChangeNotifier {
     final response = await _dio.get<String>(location);
     final xml = response.data ?? '';
 
-    final friendlyName = _xmlText(xml, 'friendlyName') ?? 'Unknown Device';
+    final friendlyName = _xmlText(xml, 'friendlyName') ?? '未知设备';
     final manufacturer = _xmlText(xml, 'manufacturer') ?? '';
     final modelName = _xmlText(xml, 'modelName') ?? '';
 

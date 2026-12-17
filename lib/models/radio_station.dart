@@ -14,7 +14,7 @@ class RadioStation {
   factory RadioStation.fromJson(Map<String, dynamic> json) {
     return RadioStation(
       id: json['id']?.toString() ?? '',
-      name: json['name'] ?? 'Unknown Station',
+      name: json['name'] ?? '未知电台',
       streamUrl: json['streamUrl'] ?? '',
       homePageUrl: json['homePageUrl']?.toString(),
     );

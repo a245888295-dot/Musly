@@ -10,7 +10,7 @@ class MusicFolder {
   factory MusicFolder.fromJson(Map<String, dynamic> json) {
     return MusicFolder(
       id: json['id']?.toString() ?? '',
-      name: json['name'] ?? 'Unknown Folder',
+      name: json['name'] ?? '未知文件夹',
     );
   }
 

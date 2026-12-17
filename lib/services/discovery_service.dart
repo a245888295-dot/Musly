@@ -23,7 +23,7 @@ class DiscoveryRelease {
 
   factory DiscoveryRelease.fromMusicBrainz(Map<String, dynamic> json) {
     final id = json['id']?.toString() ?? '';
-    final title = json['title']?.toString() ?? 'Unknown';
+    final title = json['title']?.toString() ?? '未知曲目';
 
     var artistName = '未知艺术家';
     if (json['artist-credit'] is List &&

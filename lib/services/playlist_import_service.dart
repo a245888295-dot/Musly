@@ -210,7 +210,7 @@ class PlaylistImportService {
       throw Exception('在 Spotify 上未找到该歌单');
     }
 
-    final title = entity['name'] as String? ?? 'Spotify Playlist';
+    final title = entity['name'] as String? ?? 'Spotify 歌单';
     final author = entity['subtitle'] as String? ?? 'Spotify';
 
     String? coverArtUrl;
@@ -225,7 +225,7 @@ class PlaylistImportService {
 
     for (final raw in rawTracks) {
       if (raw is! Map<String, dynamic>) continue;
-      final trackTitle = raw['title'] as String? ?? 'Unknown';
+      final trackTitle = raw['title'] as String? ?? '未知曲目';
       final trackArtist = raw['subtitle'] as String? ?? '未知艺术家';
       final durMs = raw['duration'] as int?;
       final duration = durMs != null ? durMs ~/ 1000 : null;

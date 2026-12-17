@@ -1,0 +1,15 @@
+name: macOS Runner Test
+on: workflow_dispatch
+jobs:
+  t13:
+    runs-on: macos-13
+    steps: [{run: "uname -a"}]
+  t14:
+    runs-on: macos-14
+    steps: [{run: "uname -a"}]
+  t15:
+    runs-on: macos-15
+    steps: [{run: "uname -a"}]
+  tlatest:
+    runs-on: macos-latest
+    steps: [{run: "uname -a"}]
